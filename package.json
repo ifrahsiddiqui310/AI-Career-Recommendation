@@ -1,0 +1,54 @@
+{
+  "name": "tracepath",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.21.3",
+  "description": "Degree-aware career recommendation for University of Lahore students",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "eslint .",
+    "typecheck": "turbo typecheck",
+    "test": "node --test tests/*.test.mjs && npm run build --workspace @tracepath/shared && npm run build --workspace @tracepath/engine && npm run test --workspace @tracepath/engine && npm run test --workspace @tracepath/api",
+    "test:e2e": "npm run test:e2e --workspace @tracepath/web",
+    "data:validate": "node scripts/data-validate.mjs",
+    "data:report": "node scripts/data-report.mjs",
+    "data:harvest": "node scripts/data-harvest.mjs",
+    "evaluation:export": "npm run build --workspace @tracepath/engine && node scripts/evaluation-export.mjs",
+    "seed": "node scripts/seed.mjs",
+    "admin:create": "tsx scripts/create-admin.ts",
+    "format": "prettier --write .",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0",
+    "prettier": "^3.3.0",
+    "turbo": "^2.0.0",
+    "typescript": "^5.6.0",
+    "typescript-eslint": "^8.0.0",
+    "husky": "^9.0.0",
+    "lint-staged": "^15.0.0",
+    "vitest": "^2.0.0",
+    "zod": "^3.23.0",
+    "mongodb": "^6.8.0",
+    "tsx": "^4.0.0",
+    "@types/node": "^22.0.0"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,mjs,json,md}": "prettier --write"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true,
+    "esbuild@0.28.2": true,
+    "esbuild@0.21.5": true
+  }
+}

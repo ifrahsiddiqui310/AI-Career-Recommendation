@@ -1,0 +1,109 @@
+{
+  "slug": "bs-information-engineering-technology",
+  "university": "university-of-lahore",
+  "department": {
+    "slug": "department-of-technology",
+    "name": "Department of Technology",
+    "faculty": "Engineering & Technology",
+    "siteUrl": "https://tech.uol.edu.pk/"
+  },
+  "name": "BS Information Engineering Technology",
+  "shortName": "BSIET",
+  "level": "BS",
+  "durationSemesters": 8,
+  "totalCreditHours": 138,
+  "sourceUrl": "https://tech.uol.edu.pk/",
+  "verifiedAt": "2026-12-17",
+  "dataConfidence": "partial",
+  "courses": [
+    {
+      "title": "Basic Electrical and Electronics",
+      "semester": 1,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Basic Mathematics (for Pre-Medical)",
+      "semester": 1,
+      "creditHours": 0,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "English Composition and Comprehension",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Entrepreneurship",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Introduction to ICT",
+      "semester": 1,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Islamic Studies",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Pakistan Studies",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Communication and Presentation Skills",
+      "semester": 2,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Digital Electronics",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Discrete Structures",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Programming Fundamentals",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    }
+  ],
+  "electivePools": []
+}

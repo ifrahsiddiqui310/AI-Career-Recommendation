@@ -1,0 +1,2347 @@
+[
+  {
+    "slug": "embedded-firmware-engineer",
+    "title": "Embedded Firmware Engineer",
+    "family": "technology",
+    "summary": "Embedded Firmware Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "c_cpp",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "microcontrollers",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "embedded_firmware",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "comm_protocols",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "digital_logic",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "rtos",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "device_drivers",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "circuit_analysis",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "python",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "low_power_design",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "git_version_control",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "embedded_security",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in embedded firmware engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Embedded Firmware Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "c_cpp",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Embedded Firmware Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "microcontrollers",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Embedded Firmware Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "embedded_firmware",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "rtos-embedded-software-engineer",
+    "title": "Rtos Embedded Software Engineer",
+    "family": "technology",
+    "summary": "Rtos Embedded Software Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "c_cpp",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "rtos",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "operating_systems",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "embedded_firmware",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "data_structures_algorithms",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "device_drivers",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "computer_architecture",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "comm_protocols",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "software_engineering",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "embedded_linux",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "testing_qa",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "git_version_control",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in rtos embedded software engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Rtos Embedded Software Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "c_cpp",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Rtos Embedded Software Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "rtos",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Rtos Embedded Software Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "operating_systems",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "embedded-linux-engineer",
+    "title": "Embedded Linux Engineer",
+    "family": "technology",
+    "summary": "Embedded Linux Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "linux",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "c_cpp",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "operating_systems",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "device_drivers",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "embedded_linux",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "computer_architecture",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "comm_protocols",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "git_version_control",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "devops_ci_cd",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "python",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "networking",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "embedded_security",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in embedded linux engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Embedded Linux Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "linux",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Embedded Linux Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "c_cpp",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Embedded Linux Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "operating_systems",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "iot-solutions-engineer",
+    "title": "Iot Solutions Engineer",
+    "family": "technology",
+    "summary": "Iot Solutions Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "iot_connectivity",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "microcontrollers",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "sensors_actuators",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "comm_protocols",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "python",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "cloud_basics",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "networking",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "web_backend",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "iot_security",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "databases",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "web_frontend",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "tinyml_edge_ai",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in iot solutions engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Iot Solutions Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "iot_connectivity",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Iot Solutions Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "microcontrollers",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Iot Solutions Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "sensors_actuators",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "edge-ai-tinyml-engineer",
+    "title": "Edge Ai Tinyml Engineer",
+    "family": "technology",
+    "summary": "Edge Ai Tinyml Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "tinyml_edge_ai",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "ml_fundamentals",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "deep_learning",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "c_cpp",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "python",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "microcontrollers",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "numerical_computing",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "computer_vision",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "mlops",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "math_foundations",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "rtos",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "low_power_design",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "embedded_firmware",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in edge ai tinyml engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Edge Ai Tinyml Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "tinyml_edge_ai",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Edge Ai Tinyml Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "ml_fundamentals",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Edge Ai Tinyml Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "deep_learning",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "computer-vision-engineer",
+    "title": "Computer Vision Engineer",
+    "family": "technology",
+    "summary": "Computer Vision Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "computer_vision",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "deep_learning",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "python",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "ml_fundamentals",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "math_foundations",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "c_cpp",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "numerical_computing",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "mlops",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "linux",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "tinyml_edge_ai",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "robotics_fundamentals",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "ros",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in computer vision engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Computer Vision Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "computer_vision",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Computer Vision Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "deep_learning",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Computer Vision Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "python",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "machine-learning-engineer",
+    "title": "Machine Learning Engineer",
+    "family": "technology",
+    "summary": "Machine Learning Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "ml_fundamentals",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "python",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "deep_learning",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "math_foundations",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "data_structures_algorithms",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "mlops",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "databases",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "numerical_computing",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "software_engineering",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "nlp",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "cloud_basics",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "generative_ai_agents",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in machine learning engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Machine Learning Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "ml_fundamentals",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Machine Learning Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "python",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Machine Learning Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "deep_learning",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "mlops-engineer",
+    "title": "Mlops Engineer",
+    "family": "technology",
+    "summary": "Mlops Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "mlops",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "python",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "devops_ci_cd",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "linux",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "cloud_basics",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "ml_fundamentals",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "databases",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "software_engineering",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "networking",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "deep_learning",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "git_version_control",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in mlops engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Mlops Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "mlops",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Mlops Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "python",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Mlops Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "devops_ci_cd",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "ai-agents-developer",
+    "title": "Ai Agents Developer",
+    "family": "technology",
+    "summary": "Ai Agents Developer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "generative_ai_agents",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "python",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "software_engineering",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "nlp",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "javascript",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "web_backend",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "databases",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "ml_fundamentals",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "cloud_basics",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "mlops",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "web_frontend",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in ai agents developer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Ai Agents Developer starter project 1",
+        "skills": [
+          {
+            "skillId": "generative_ai_agents",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Ai Agents Developer starter project 2",
+        "skills": [
+          {
+            "skillId": "python",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Ai Agents Developer starter project 3",
+        "skills": [
+          {
+            "skillId": "software_engineering",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "robotics-software-engineer",
+    "title": "Robotics Software Engineer",
+    "family": "technology",
+    "summary": "Robotics Software Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "robotics_fundamentals",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "ros",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "c_cpp",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "control_systems",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "python",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "computer_vision",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "linux",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "modeling_simulation",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "sensors_actuators",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "math_foundations",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "rtos",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "ml_fundamentals",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "embedded_firmware",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in robotics software engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Robotics Software Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "robotics_fundamentals",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Robotics Software Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "ros",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Robotics Software Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "c_cpp",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "control-systems-engineer",
+    "title": "Control Systems Engineer",
+    "family": "technology",
+    "summary": "Control Systems Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "control_systems",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "modeling_simulation",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "math_foundations",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "signal_processing",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "circuit_analysis",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "microcontrollers",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "python",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "sensors_actuators",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "numerical_computing",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "robotics_fundamentals",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "embedded_firmware",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in control systems engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Control Systems Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "control_systems",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Control Systems Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "modeling_simulation",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Control Systems Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "math_foundations",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "fpga-rtl-design-engineer",
+    "title": "Fpga Rtl Design Engineer",
+    "family": "technology",
+    "summary": "Fpga Rtl Design Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "hdl_verilog",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "fpga_design",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "digital_system_design",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "digital_logic",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "computer_architecture",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "soc_design",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "signal_processing",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "c_cpp",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "python",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "linux",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "soc_verification",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in fpga rtl design engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Fpga Rtl Design Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "hdl_verilog",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Fpga Rtl Design Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "fpga_design",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Fpga Rtl Design Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "digital_system_design",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "soc-design-verification-engineer",
+    "title": "Soc Design Verification Engineer",
+    "family": "technology",
+    "summary": "Soc Design Verification Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "soc_verification",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "hdl_verilog",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "soc_design",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "digital_system_design",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "computer_architecture",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "python",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "c_cpp",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "testing_qa",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "linux",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "fpga_design",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in soc design verification engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Soc Design Verification Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "soc_verification",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Soc Design Verification Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "hdl_verilog",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Soc Design Verification Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "soc_design",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "pcb-hardware-design-engineer",
+    "title": "Pcb Hardware Design Engineer",
+    "family": "technology",
+    "summary": "Pcb Hardware Design Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "pcb_design",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "analog_electronics",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "circuit_analysis",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "digital_logic",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "sensors_actuators",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "microcontrollers",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "low_power_design",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "signal_processing",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "embedded_firmware",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "comm_protocols",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in pcb hardware design engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Pcb Hardware Design Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "pcb_design",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Pcb Hardware Design Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "analog_electronics",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Pcb Hardware Design Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "circuit_analysis",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "embedded-security-engineer",
+    "title": "Embedded Security Engineer",
+    "family": "technology",
+    "summary": "Embedded Security Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "embedded_security",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "iot_security",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "cybersecurity_basics",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "c_cpp",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "embedded_firmware",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "operating_systems",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "computer_architecture",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "networking",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "comm_protocols",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "linux",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "python",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "soc_design",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in embedded security engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Embedded Security Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "embedded_security",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Embedded Security Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "iot_security",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Embedded Security Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "cybersecurity_basics",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "automotive-embedded-engineer",
+    "title": "Automotive Embedded Engineer",
+    "family": "technology",
+    "summary": "Automotive Embedded Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "c_cpp",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "embedded_firmware",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "comm_protocols",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "rtos",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "microcontrollers",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "control_systems",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "testing_qa",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "computer_architecture",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "software_engineering",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "embedded_security",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "modeling_simulation",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in automotive embedded engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Automotive Embedded Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "c_cpp",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Automotive Embedded Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "embedded_firmware",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Automotive Embedded Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "comm_protocols",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "embedded-test-automation-engineer",
+    "title": "Embedded Test Automation Engineer",
+    "family": "technology",
+    "summary": "Embedded Test Automation Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "testing_qa",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "python",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "embedded_firmware",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "microcontrollers",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "git_version_control",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "comm_protocols",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "c_cpp",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "devops_ci_cd",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "software_engineering",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "linux",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "rtos",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in embedded test automation engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Embedded Test Automation Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "testing_qa",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Embedded Test Automation Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "python",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Embedded Test Automation Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "embedded_firmware",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "iot-backend-developer",
+    "title": "Iot Backend Developer",
+    "family": "technology",
+    "summary": "Iot Backend Developer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "web_backend",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "javascript",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "databases",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "iot_connectivity",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "networking",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "cloud_basics",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "software_engineering",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "web_frontend",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "iot_security",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "python",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "devops_ci_cd",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "git_version_control",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in iot backend developer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Iot Backend Developer starter project 1",
+        "skills": [
+          {
+            "skillId": "web_backend",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Iot Backend Developer starter project 2",
+        "skills": [
+          {
+            "skillId": "javascript",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Iot Backend Developer starter project 3",
+        "skills": [
+          {
+            "skillId": "databases",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "technical-solutions-engineer",
+    "title": "Technical Solutions Engineer",
+    "family": "technology",
+    "summary": "Technical Solutions Engineer applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "technical_communication",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "microcontrollers",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "circuit_analysis",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "embedded_firmware",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "python",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "project_management",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "iot_connectivity",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "sensors_actuators",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      },
+      {
+        "skillId": "entrepreneurship",
+        "tier": "bonus",
+        "weight": 1,
+        "requiredLevel": 0.4
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in technical solutions engineer.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Technical Solutions Engineer starter project 1",
+        "skills": [
+          {
+            "skillId": "technical_communication",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Technical Solutions Engineer starter project 2",
+        "skills": [
+          {
+            "skillId": "microcontrollers",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Technical Solutions Engineer starter project 3",
+        "skills": [
+          {
+            "skillId": "circuit_analysis",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "slug": "graduate-studies-research",
+    "title": "Graduate Studies and Research",
+    "family": "research",
+    "summary": "Graduate Studies and Research applies skills from the degree to practical work in its field. The match is an estimate based on the listed skill requirements.",
+    "requirements": [
+      {
+        "skillId": "research_methods",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "math_foundations",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "technical_communication",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "python",
+        "tier": "core",
+        "weight": 5,
+        "requiredLevel": 0.6
+      },
+      {
+        "skillId": "numerical_computing",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "ml_fundamentals",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      },
+      {
+        "skillId": "signal_processing",
+        "tier": "important",
+        "weight": 3,
+        "requiredLevel": 0.5
+      }
+    ],
+    "pathSteps": [
+      "Build foundations in graduate studies and research.",
+      "Practise with a guided technical exercise.",
+      "Complete a portfolio project related to the role.",
+      "Review role requirements and seek feedback from a mentor."
+    ],
+    "projectIdeas": [
+      {
+        "title": "Graduate Studies and Research starter project 1",
+        "skills": [
+          {
+            "skillId": "research_methods",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Graduate Studies and Research starter project 2",
+        "skills": [
+          {
+            "skillId": "math_foundations",
+            "uplift": 0.1
+          }
+        ]
+      },
+      {
+        "title": "Graduate Studies and Research starter project 3",
+        "skills": [
+          {
+            "skillId": "technical_communication",
+            "uplift": 0.1
+          }
+        ]
+      }
+    ],
+    "resources": [],
+    "evidenceNotes": [],
+    "evidenceNotesTodo": true,
+    "reviewStatus": "draft",
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "conditionalBonus": "highest_domain_skill"
+  }
+]

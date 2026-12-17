@@ -1,0 +1,394 @@
+[
+  {
+    "label": "No completed courses",
+    "input": {
+      "programSlug": "bs-embedded-systems",
+      "currentSemester": 1,
+      "courseStatus": {},
+      "selectedElectives": [],
+      "selfSkills": [],
+      "interests": []
+    },
+    "expectedCareerSlug": "embedded-firmware-engineer",
+    "expectedMatchPercent": 0
+  },
+  {
+    "label": "Semester 1 completed",
+    "input": {
+      "programSlug": "bs-embedded-systems",
+      "currentSemester": 2,
+      "courseStatus": {
+        "calculus-and-analytical-geometry": "completed",
+        "linear-circuit-and-network-analysis": "completed",
+        "english-composition-and-comprehension": "completed",
+        "ict-and-prompt-engineering": "completed",
+        "ideology-and-constitution-of-pakistan": "completed",
+        "islamic-studies": "completed",
+        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed"
+      },
+      "selectedElectives": [],
+      "selfSkills": [],
+      "interests": []
+    },
+    "expectedCareerSlug": "embedded-firmware-engineer",
+    "expectedMatchPercent": 8
+  },
+  {
+    "label": "Semester 1 completed, Semester 2 in progress",
+    "input": {
+      "programSlug": "bs-embedded-systems",
+      "currentSemester": 2,
+      "courseStatus": {
+        "calculus-and-analytical-geometry": "completed",
+        "linear-circuit-and-network-analysis": "completed",
+        "english-composition-and-comprehension": "completed",
+        "ict-and-prompt-engineering": "completed",
+        "ideology-and-constitution-of-pakistan": "completed",
+        "islamic-studies": "completed",
+        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
+        "programming-fundamentals": "in_progress",
+        "digital-logic-design": "in_progress",
+        "civics-and-community-engagement": "in_progress",
+        "functional-english": "in_progress",
+        "pakistan-studies": "in_progress",
+        "linear-algebra-and-differential-equations": "in_progress"
+      },
+      "selectedElectives": [],
+      "selfSkills": [],
+      "interests": [],
+      "gradeBand": {
+        "calculus-and-analytical-geometry": "A",
+        "linear-circuit-and-network-analysis": "A"
+      }
+    },
+    "expectedCareerSlug": "control-systems-engineer",
+    "expectedMatchPercent": 23
+  },
+  {
+    "label": "Through Semester 3",
+    "input": {
+      "programSlug": "bs-embedded-systems",
+      "currentSemester": 4,
+      "courseStatus": {
+        "calculus-and-analytical-geometry": "completed",
+        "linear-circuit-and-network-analysis": "completed",
+        "english-composition-and-comprehension": "completed",
+        "ict-and-prompt-engineering": "completed",
+        "ideology-and-constitution-of-pakistan": "completed",
+        "islamic-studies": "completed",
+        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
+        "programming-fundamentals": "completed",
+        "digital-logic-design": "completed",
+        "civics-and-community-engagement": "completed",
+        "functional-english": "completed",
+        "pakistan-studies": "completed",
+        "linear-algebra-and-differential-equations": "completed",
+        "digital-system-design": "completed",
+        "electronic-devices-and-applications": "completed",
+        "introduction-to-embedded-systems": "completed",
+        "object-oriented-design": "completed",
+        "numerical-computing-systems": "completed"
+      },
+      "selectedElectives": [],
+      "selfSkills": [],
+      "interests": []
+    },
+    "expectedCareerSlug": "embedded-firmware-engineer",
+    "expectedMatchPercent": 45
+  },
+  {
+    "label": "Through Semester 4",
+    "input": {
+      "programSlug": "bs-embedded-systems",
+      "currentSemester": 5,
+      "courseStatus": {
+        "calculus-and-analytical-geometry": "completed",
+        "linear-circuit-and-network-analysis": "completed",
+        "english-composition-and-comprehension": "completed",
+        "ict-and-prompt-engineering": "completed",
+        "ideology-and-constitution-of-pakistan": "completed",
+        "islamic-studies": "completed",
+        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
+        "programming-fundamentals": "completed",
+        "digital-logic-design": "completed",
+        "civics-and-community-engagement": "completed",
+        "functional-english": "completed",
+        "pakistan-studies": "completed",
+        "linear-algebra-and-differential-equations": "completed",
+        "digital-system-design": "completed",
+        "electronic-devices-and-applications": "completed",
+        "introduction-to-embedded-systems": "completed",
+        "object-oriented-design": "completed",
+        "numerical-computing-systems": "completed",
+        "data-structures-and-algorithms": "completed",
+        "embedded-software-system-lab": "completed",
+        "remaining-semester-4-courses-not-read": "completed"
+      },
+      "selectedElectives": [],
+      "selfSkills": [],
+      "interests": []
+    },
+    "expectedCareerSlug": "rtos-embedded-software-engineer",
+    "expectedMatchPercent": 45
+  },
+  {
+    "label": "Through Semester 6",
+    "input": {
+      "programSlug": "bs-embedded-systems",
+      "currentSemester": 7,
+      "courseStatus": {
+        "calculus-and-analytical-geometry": "completed",
+        "linear-circuit-and-network-analysis": "completed",
+        "english-composition-and-comprehension": "completed",
+        "ict-and-prompt-engineering": "completed",
+        "ideology-and-constitution-of-pakistan": "completed",
+        "islamic-studies": "completed",
+        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
+        "programming-fundamentals": "completed",
+        "digital-logic-design": "completed",
+        "civics-and-community-engagement": "completed",
+        "functional-english": "completed",
+        "pakistan-studies": "completed",
+        "linear-algebra-and-differential-equations": "completed",
+        "digital-system-design": "completed",
+        "electronic-devices-and-applications": "completed",
+        "introduction-to-embedded-systems": "completed",
+        "object-oriented-design": "completed",
+        "numerical-computing-systems": "completed",
+        "data-structures-and-algorithms": "completed",
+        "embedded-software-system-lab": "completed",
+        "remaining-semester-4-courses-not-read": "completed",
+        "embedded-system-architecture": "completed",
+        "embedded-system-development": "completed",
+        "operating-systems": "completed",
+        "system-on-chip-design": "completed",
+        "intelligent-database-systems": "completed",
+        "python-for-embedded-systems": "completed",
+        "system-on-chip-design-verification": "completed",
+        "secure-embedded-systems": "completed",
+        "machine-learning-operations": "completed"
+      },
+      "selectedElectives": [],
+      "selfSkills": [],
+      "interests": []
+    },
+    "expectedCareerSlug": "embedded-linux-engineer",
+    "expectedMatchPercent": 60
+  },
+  {
+    "label": "Through Semester 6 with TinyML evidence",
+    "input": {
+      "programSlug": "bs-embedded-systems",
+      "currentSemester": 7,
+      "courseStatus": {
+        "calculus-and-analytical-geometry": "completed",
+        "linear-circuit-and-network-analysis": "completed",
+        "english-composition-and-comprehension": "completed",
+        "ict-and-prompt-engineering": "completed",
+        "ideology-and-constitution-of-pakistan": "completed",
+        "islamic-studies": "completed",
+        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
+        "programming-fundamentals": "completed",
+        "digital-logic-design": "completed",
+        "civics-and-community-engagement": "completed",
+        "functional-english": "completed",
+        "pakistan-studies": "completed",
+        "linear-algebra-and-differential-equations": "completed",
+        "digital-system-design": "completed",
+        "electronic-devices-and-applications": "completed",
+        "introduction-to-embedded-systems": "completed",
+        "object-oriented-design": "completed",
+        "numerical-computing-systems": "completed",
+        "data-structures-and-algorithms": "completed",
+        "embedded-software-system-lab": "completed",
+        "remaining-semester-4-courses-not-read": "completed",
+        "embedded-system-architecture": "completed",
+        "embedded-system-development": "completed",
+        "operating-systems": "completed",
+        "system-on-chip-design": "completed",
+        "intelligent-database-systems": "completed",
+        "python-for-embedded-systems": "completed",
+        "system-on-chip-design-verification": "completed",
+        "secure-embedded-systems": "completed",
+        "machine-learning-operations": "completed"
+      },
+      "selectedElectives": [],
+      "selfSkills": [
+        {
+          "skillId": "tinyml_edge_ai",
+          "level": "strong",
+          "evidence": [
+            "project"
+          ]
+        },
+        {
+          "skillId": "ml_fundamentals",
+          "level": "working",
+          "evidence": [
+            "project"
+          ]
+        }
+      ],
+      "interests": []
+    },
+    "expectedCareerSlug": "edge-ai-tinyml-engineer",
+    "expectedMatchPercent": 70
+  },
+  {
+    "label": "Strong ML self-skills, no completed hardware courses",
+    "input": {
+      "programSlug": "bs-embedded-systems",
+      "currentSemester": 1,
+      "courseStatus": {},
+      "selectedElectives": [],
+      "selfSkills": [
+        {
+          "skillId": "ml_fundamentals",
+          "level": "strong",
+          "evidence": [
+            "project"
+          ]
+        },
+        {
+          "skillId": "python",
+          "level": "strong",
+          "evidence": [
+            "project"
+          ]
+        },
+        {
+          "skillId": "deep_learning",
+          "level": "working",
+          "evidence": [
+            "project"
+          ]
+        },
+        {
+          "skillId": "math_foundations",
+          "level": "working",
+          "evidence": [
+            "project"
+          ]
+        },
+        {
+          "skillId": "data_structures_algorithms",
+          "level": "working",
+          "evidence": [
+            "project"
+          ]
+        }
+      ],
+      "interests": []
+    },
+    "expectedCareerSlug": "machine-learning-engineer",
+    "expectedMatchPercent": 63
+  },
+  {
+    "label": "Hardware evidence and interest in IoT",
+    "input": {
+      "programSlug": "bs-embedded-systems",
+      "currentSemester": 4,
+      "courseStatus": {
+        "calculus-and-analytical-geometry": "completed",
+        "linear-circuit-and-network-analysis": "completed",
+        "english-composition-and-comprehension": "completed",
+        "ict-and-prompt-engineering": "completed",
+        "ideology-and-constitution-of-pakistan": "completed",
+        "islamic-studies": "completed",
+        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
+        "programming-fundamentals": "completed",
+        "digital-logic-design": "completed",
+        "civics-and-community-engagement": "completed",
+        "functional-english": "completed",
+        "pakistan-studies": "completed",
+        "linear-algebra-and-differential-equations": "completed",
+        "digital-system-design": "completed",
+        "electronic-devices-and-applications": "completed",
+        "introduction-to-embedded-systems": "completed",
+        "object-oriented-design": "completed",
+        "numerical-computing-systems": "completed"
+      },
+      "selectedElectives": [],
+      "selfSkills": [
+        {
+          "skillId": "microcontrollers",
+          "level": "working",
+          "evidence": [
+            "internship"
+          ]
+        },
+        {
+          "skillId": "iot_connectivity",
+          "level": "aware",
+          "evidence": [
+            "project"
+          ]
+        }
+      ],
+      "interests": [
+        {
+          "careerFamily": "technology",
+          "weight": 1
+        },
+        {
+          "skillId": "iot_connectivity",
+          "weight": 3
+        }
+      ]
+    },
+    "expectedCareerSlug": "iot-solutions-engineer",
+    "expectedMatchPercent": 34
+  },
+  {
+    "label": "Through Semester 6 with Introduction to Embedded Systems skipped",
+    "input": {
+      "programSlug": "bs-embedded-systems",
+      "currentSemester": 7,
+      "courseStatus": {
+        "calculus-and-analytical-geometry": "completed",
+        "linear-circuit-and-network-analysis": "completed",
+        "english-composition-and-comprehension": "completed",
+        "ict-and-prompt-engineering": "completed",
+        "ideology-and-constitution-of-pakistan": "completed",
+        "islamic-studies": "completed",
+        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
+        "programming-fundamentals": "completed",
+        "digital-logic-design": "completed",
+        "civics-and-community-engagement": "completed",
+        "functional-english": "completed",
+        "pakistan-studies": "completed",
+        "linear-algebra-and-differential-equations": "completed",
+        "digital-system-design": "completed",
+        "electronic-devices-and-applications": "completed",
+        "introduction-to-embedded-systems": "skipped",
+        "object-oriented-design": "completed",
+        "numerical-computing-systems": "completed",
+        "data-structures-and-algorithms": "completed",
+        "embedded-software-system-lab": "completed",
+        "remaining-semester-4-courses-not-read": "completed",
+        "embedded-system-architecture": "completed",
+        "embedded-system-development": "completed",
+        "operating-systems": "completed",
+        "system-on-chip-design": "completed",
+        "intelligent-database-systems": "completed",
+        "python-for-embedded-systems": "completed",
+        "system-on-chip-design-verification": "completed",
+        "secure-embedded-systems": "completed",
+        "machine-learning-operations": "completed"
+      },
+      "selectedElectives": [],
+      "selfSkills": [],
+      "interests": []
+    },
+    "expectedCareerSlug": "embedded-firmware-engineer",
+    "expectedMatchPercent": 91
+  }
+]

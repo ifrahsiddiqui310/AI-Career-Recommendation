@@ -1,0 +1,947 @@
+[
+  {
+    "id": "c_cpp",
+    "name": "C Cpp",
+    "category": "Programming",
+    "description": "C cpp as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "Programming",
+    "description": "Python as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "javascript",
+    "name": "Javascript",
+    "category": "Programming",
+    "description": "Javascript as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "oop",
+    "name": "Oop",
+    "category": "Programming",
+    "description": "Oop as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "data_structures_algorithms",
+    "name": "Data Structures Algorithms",
+    "category": "Programming",
+    "description": "Data structures algorithms as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "git_version_control",
+    "name": "Git Version Control",
+    "category": "Programming",
+    "description": "Git version control as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "linux",
+    "name": "Linux",
+    "category": "Programming",
+    "description": "Linux as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "math_foundations",
+    "name": "Math Foundations (Calculus",
+    "category": "Mathematics",
+    "description": "Math foundations (calculus as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "linear_algebra",
+    "name": "Linear Algebra",
+    "category": "Mathematics",
+    "description": "Linear algebra as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "probability",
+    "name": "Probability)",
+    "category": "Mathematics",
+    "description": "Probability) as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "numerical_computing",
+    "name": "Numerical Computing",
+    "category": "Mathematics",
+    "description": "Numerical computing as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "circuit_analysis",
+    "name": "Circuit Analysis",
+    "category": "Electronics and digital",
+    "description": "Circuit analysis as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "analog_electronics",
+    "name": "Analog Electronics",
+    "category": "Electronics and digital",
+    "description": "Analog electronics as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "digital_logic",
+    "name": "Digital Logic",
+    "category": "Electronics and digital",
+    "description": "Digital logic as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "digital_system_design",
+    "name": "Digital System Design",
+    "category": "Electronics and digital",
+    "description": "Digital system design as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "hdl_verilog",
+    "name": "Hdl Verilog",
+    "category": "Electronics and digital",
+    "description": "Hdl verilog as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "fpga_design",
+    "name": "Fpga Design",
+    "category": "Electronics and digital",
+    "description": "Fpga design as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "soc_design",
+    "name": "Soc Design",
+    "category": "Electronics and digital",
+    "description": "Soc design as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "soc_verification",
+    "name": "Soc Verification",
+    "category": "Electronics and digital",
+    "description": "Soc verification as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "pcb_design",
+    "name": "Pcb Design",
+    "category": "Electronics and digital",
+    "description": "Pcb design as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "computer_architecture",
+    "name": "Computer Architecture",
+    "category": "Electronics and digital",
+    "description": "Computer architecture as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "signal_processing",
+    "name": "Signal Processing",
+    "category": "Electronics and digital",
+    "description": "Signal processing as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "microcontrollers",
+    "name": "Microcontrollers",
+    "category": "Embedded",
+    "description": "Microcontrollers as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "embedded_firmware",
+    "name": "Embedded Firmware",
+    "category": "Embedded",
+    "description": "Embedded firmware as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "rtos",
+    "name": "Rtos",
+    "category": "Embedded",
+    "description": "Rtos as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "device_drivers",
+    "name": "Device Drivers",
+    "category": "Embedded",
+    "description": "Device drivers as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "comm_protocols",
+    "name": "Comm Protocols (Uart",
+    "category": "Embedded",
+    "description": "Comm protocols (uart as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "spi",
+    "name": "Spi",
+    "category": "Embedded",
+    "description": "Spi as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "i2c",
+    "name": "I2C",
+    "category": "Embedded",
+    "description": "I2c as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "can",
+    "name": "Can)",
+    "category": "Embedded",
+    "description": "Can) as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "low_power_design",
+    "name": "Low Power Design",
+    "category": "Embedded",
+    "description": "Low power design as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "embedded_linux",
+    "name": "Embedded Linux",
+    "category": "Embedded",
+    "description": "Embedded linux as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "sensors_actuators",
+    "name": "Sensors Actuators",
+    "category": "Embedded",
+    "description": "Sensors actuators as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "iot_connectivity",
+    "name": "Iot Connectivity (Mqtt",
+    "category": "Embedded",
+    "description": "Iot connectivity (mqtt as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "ble",
+    "name": "Ble",
+    "category": "Embedded",
+    "description": "Ble as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "wifi",
+    "name": "Wi-Fi)",
+    "category": "Embedded",
+    "description": "Wi-fi) as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "ml_fundamentals",
+    "name": "Ml Fundamentals",
+    "category": "AI and data",
+    "description": "Ml fundamentals as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "deep_learning",
+    "name": "Deep Learning",
+    "category": "AI and data",
+    "description": "Deep learning as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "computer_vision",
+    "name": "Computer Vision",
+    "category": "AI and data",
+    "description": "Computer vision as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "tinyml_edge_ai",
+    "name": "Tinyml Edge Ai",
+    "category": "AI and data",
+    "description": "Tinyml edge ai as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "mlops",
+    "name": "Mlops",
+    "category": "AI and data",
+    "description": "Mlops as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "nlp",
+    "name": "Nlp",
+    "category": "AI and data",
+    "description": "Nlp as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "generative_ai_agents",
+    "name": "Generative Ai Agents",
+    "category": "AI and data",
+    "description": "Generative ai agents as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "databases",
+    "name": "Databases",
+    "category": "AI and data",
+    "description": "Databases as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "operating_systems",
+    "name": "Operating Systems",
+    "category": "Systems and software",
+    "description": "Operating systems as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "networking",
+    "name": "Networking",
+    "category": "Systems and software",
+    "description": "Networking as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "cloud_basics",
+    "name": "Cloud Basics",
+    "category": "Systems and software",
+    "description": "Cloud basics as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "devops_ci_cd",
+    "name": "Devops Ci Cd",
+    "category": "Systems and software",
+    "description": "Devops ci cd as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "software_engineering",
+    "name": "Software Engineering",
+    "category": "Systems and software",
+    "description": "Software engineering as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "testing_qa",
+    "name": "Testing Qa",
+    "category": "Systems and software",
+    "description": "Testing qa as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "web_backend",
+    "name": "Web Backend",
+    "category": "Systems and software",
+    "description": "Web backend as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "web_frontend",
+    "name": "Web Frontend",
+    "category": "Systems and software",
+    "description": "Web frontend as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "embedded_security",
+    "name": "Embedded Security",
+    "category": "Security",
+    "description": "Embedded security as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "iot_security",
+    "name": "Iot Security",
+    "category": "Security",
+    "description": "Iot security as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "cybersecurity_basics",
+    "name": "Cybersecurity Basics",
+    "category": "Security",
+    "description": "Cybersecurity basics as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "control_systems",
+    "name": "Control Systems",
+    "category": "Control and robotics",
+    "description": "Control systems as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "modeling_simulation",
+    "name": "Modeling Simulation",
+    "category": "Control and robotics",
+    "description": "Modeling simulation as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "robotics_fundamentals",
+    "name": "Robotics Fundamentals",
+    "category": "Control and robotics",
+    "description": "Robotics fundamentals as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "ros",
+    "name": "Ros",
+    "category": "Control and robotics",
+    "description": "Ros as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "technical_communication",
+    "name": "Technical Communication",
+    "category": "Professional",
+    "description": "Technical communication as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "project_management",
+    "name": "Project Management",
+    "category": "Professional",
+    "description": "Project management as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "entrepreneurship",
+    "name": "Entrepreneurship",
+    "category": "Professional",
+    "description": "Entrepreneurship as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  },
+  {
+    "id": "research_methods",
+    "name": "Research Methods",
+    "category": "Professional",
+    "description": "Research methods as applied to technical and professional work.",
+    "rubric": {
+      "aware": 0.3,
+      "working": 0.6,
+      "strong": 0.9
+    },
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial",
+    "reviewStatus": "draft"
+  }
+]

@@ -1,0 +1,197 @@
+{
+  "slug": "bs-data-science",
+  "university": "university-of-lahore",
+  "department": {
+    "slug": "department-of-computer-science-it",
+    "name": "Department of Computer Science & IT",
+    "faculty": "Information Technology",
+    "siteUrl": "https://cs.uol.edu.pk/"
+  },
+  "name": "BS Data Science",
+  "shortName": "BSDS",
+  "level": "BS",
+  "durationSemesters": 8,
+  "totalCreditHours": 137,
+  "sourceUrl": "https://cs.uol.edu.pk/",
+  "verifiedAt": "2026-12-17",
+  "dataConfidence": "partial",
+  "courses": [
+    {
+      "title": "Application of Information and Communication Technologies",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Applied Physics",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Discrete Structures",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Functional English",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Ideology and Constitution of Pakistan",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Islamic Studies/Ethics",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Pre-Calculus I",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Arts and Humanities (Professional Practices)",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Digital Logic Design",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Probability and Statistics",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Programming Fundamentals",
+      "semester": 2,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Analysis of Algorithms",
+      "semester": 5,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Artificial Intelligence",
+      "semester": 5,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Data Warehousing and Business Intelligence",
+      "semester": 5,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Domain Elective 1",
+      "semester": 5,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Introduction to Data Science",
+      "semester": 5,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Operating Systems",
+      "semester": 5,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Advanced Statistics",
+      "semester": 6,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Data Mining",
+      "semester": 6,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Data Visualization",
+      "semester": 6,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Domain Elective 2",
+      "semester": 6,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Multivariable Calculus",
+      "semester": 6,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    }
+  ],
+  "electivePools": []
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "bs-robotics-and-ai",
+  "university": "university-of-lahore",
+  "department": {
+    "slug": "department-of-intelligent-systems",
+    "name": "Department of Intelligent Systems",
+    "faculty": "Information Technology",
+    "siteUrl": "https://is.uol.edu.pk/"
+  },
+  "name": "BS Robotics and Artificial Intelligence",
+  "shortName": "BSRAI",
+  "level": "BS",
+  "durationSemesters": 8,
+  "totalCreditHours": 140,
+  "sourceUrl": "https://is.uol.edu.pk/",
+  "verifiedAt": "2026-12-17",
+  "dataConfidence": "partial",
+  "courses": [
+    {
+      "title": "Calculus and Analytical Geometry",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "English Language Proficiency",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "ICT and Programming",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Ideology and Constitution of Pakistan",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Islamic Studies/Ethics",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Linear Circuit and Network Analysis",
+      "semester": 1,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Pre-Calculus",
+      "semester": 1,
+      "creditHours": 0,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Translation/Understanding of Holy Quran",
+      "semester": 1,
+      "creditHours": 0,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Digital Electronics",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Programming Fundamentals",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Modeling of Dynamic Systems",
+      "semester": 3,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Embedded Software Systems",
+      "semester": 5,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Embedded Systems Development",
+      "semester": 6,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Robotic Systems and Simulations",
+      "semester": 6,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    }
+  ],
+  "electivePools": []
+}

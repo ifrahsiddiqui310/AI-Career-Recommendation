@@ -1,0 +1,165 @@
+{
+  "slug": "bs-computer-engineering",
+  "university": "university-of-lahore",
+  "department": {
+    "slug": "department-of-computer-engineering",
+    "name": "Department of Computer Engineering",
+    "faculty": "Engineering",
+    "siteUrl": "https://dce.uol.edu.pk/"
+  },
+  "name": "BS Computer Engineering",
+  "shortName": "BSCE",
+  "level": "BS",
+  "durationSemesters": 8,
+  "totalCreditHours": 138,
+  "sourceUrl": "https://dce.uol.edu.pk/",
+  "verifiedAt": "2026-12-17",
+  "dataConfidence": "partial",
+  "courses": [
+    {
+      "title": "Applied Physics",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Calculus and Analytical Geometry",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Chemistry",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Functional English",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Information and Communications Technologies",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Islamic Studies",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Occupational Health and Safety",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Pakistan Studies",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Circuit Analysis",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Complex Variables and Transforms",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Computer Programming",
+      "semester": 2,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Digital Logic Design",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Computer Architecture and Organization",
+      "semester": 5,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Computer Communication Networks",
+      "semester": 5,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Microprocessors and Interfacing",
+      "semester": 5,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Operating Systems",
+      "semester": 5,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Database Management Systems",
+      "semester": 6,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Digital Signal Processing",
+      "semester": 6,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    }
+  ],
+  "electivePools": []
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "associate-degree-embedded-systems",
+  "university": "university-of-lahore",
+  "department": {
+    "slug": "department-of-intelligent-systems",
+    "name": "Department of Intelligent Systems",
+    "faculty": "Information Technology",
+    "siteUrl": "https://is.uol.edu.pk/"
+  },
+  "name": "Associate Degree in Embedded Systems",
+  "shortName": "ADP",
+  "level": "ADP",
+  "durationSemesters": 5,
+  "totalCreditHours": null,
+  "sourceUrl": "https://is.uol.edu.pk/",
+  "verifiedAt": "2026-12-17",
+  "dataConfidence": "needs_review",
+  "courses": [],
+  "electivePools": [],
+  "needsReview": true
+}

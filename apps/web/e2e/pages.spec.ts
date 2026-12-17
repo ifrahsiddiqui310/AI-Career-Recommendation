@@ -1,0 +1,123 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test, type Page } from "@playwright/test";
+import { mkdirSync, readFileSync } from "node:fs";
+import { resolve } from "node:path";
+
+const seedRoot = resolve(process.cwd(), "../../data/seed");
+const program = JSON.parse(readFileSync(resolve(seedRoot, "programs/bs-embedded-systems.json"), "utf8"));
+const skills = JSON.parse(readFileSync(resolve(seedRoot, "skills.json"), "utf8"));
+const careers = JSON.parse(readFileSync(resolve(seedRoot, "careers.json"), "utf8"));
+const recommendationId = "0123456789abcdef01234567";
+const recommendation = {
+  id: recommendationId,
+  programSlug: program.slug,
+  profileSnapshot: { programSlug: program.slug, currentSemester: 1, courseStatus: {}, selectedElectives: [], selfSkills: [], interests: [] },
+  engineVersion: "1.0.0",
+  dataVersion: "phase4-test",
+  results: careers.slice(0, 3).map((career: { slug: string; title: string; requirements: { skillId: string; requiredLevel: number; tier: "core" | "important" | "bonus" }[] }) => ({
+    careerSlug: career.slug,
+    title: career.title,
+    matchPercent: 32,
+    projectedPercent: 58,
+    deltaPercent: 26,
+    confidence: "low",
+    strengths: [],
+    partial: [],
+    gaps: career.requirements.map((item) => ({ skillId: item.skillId, level: 0, required: item.requiredLevel, tier: item.tier })),
+    gateApplied: true,
+    nextBestActions: [],
+  })),
+};
+
+async function mockCatalogue(page: Page) {
+  await page.route("**/api/v1/**", async (route) => {
+    const pathname = new URL(route.request().url()).pathname;
+    if (pathname.endsWith("/features")) return route.fulfill({ json: { whatIf: true, electiveAdvisor: true, llmExplanations: false, semanticSkills: false, pdfExport: true, feedback: true, adminConsole: true } });
+    if (pathname.endsWith("/auth/me")) return route.fulfill({ status: 401, json: { error: { code: "UNAUTHENTICATED", message: "Sign in to continue." } } });
+    if (pathname.endsWith("/recommendations/simulate")) return route.fulfill({ json: { deltas: careers.slice(0, 3).map((career: { slug: string }) => ({ careerSlug: career.slug, beforePercent: 32, afterPercent: 40, deltaPercent: 8 })) } });
+    if (pathname.endsWith(`/recommendations/${recommendationId}/explain`)) return route.fulfill({ json: { summary: Array.from({ length: 120 }, () => "Evidence").join(" "), fourWeekPlan: ["Review the listed requirement descriptions and note what you already know.", "Choose one course or project idea that gives you useful practice.", "Build a small example and ask someone to review your approach.", "Update your evidence and revisit the comparison when your work changes."], mode: "template", cached: false } });
+    if (pathname.endsWith("/feedback")) return route.fulfill({ status: 201, json: { saved: true } });
+    if (pathname.endsWith("/programs")) return route.fulfill({ json: [program] });
+    if (pathname.endsWith(`/programs/${program.slug}`)) return route.fulfill({ json: program });
+    if (pathname.endsWith("/skills")) return route.fulfill({ json: skills });
+    if (pathname.endsWith("/careers")) return route.fulfill({ json: careers });
+    const career = careers.find((item: { slug: string }) => pathname.endsWith(`/careers/${item.slug}`));
+    if (career) return route.fulfill({ json: career });
+    if (pathname.endsWith(`/recommendations/${recommendationId}`)) return route.fulfill({ json: recommendation });
+    if (pathname.endsWith("/recommendations/ffffffffffffffffffffffff")) return route.fulfill({ status: 404, json: { error: { code: "NOT_FOUND", message: "Recommendation not found." } } });
+    return route.fulfill({ status: 404, json: { error: { code: "NOT_FOUND", message: "Not found." } } });
+  });
+}
+
+const pages = [
+  ["home", "/", "See what your degree adds up to."],
+  ["intake", "/start", "Build a picture from what you know."],
+  ["programs", "/programs", "Degrees, laid out as roadmaps."],
+  ["program", `/programs/${program.slug}`, program.name],
+  ["career", `/careers/${careers[0].slug}`, careers[0].title],
+  ["compare", "/compare", "Put career requirements side by side."],
+  ["method", "/method", "How Tracepath reads the roadmap."],
+  ["profile", "/me", "Your saved progress."],
+  ["admin", "/admin", "Sign in to review the knowledge base."],
+  ["design", "/design", "Tracepath interface parts."],
+  ["results", `/results/${recommendationId}`, "Here’s where your evidence points."],
+  ["not-found", "/missing-route", "This path isn’t on the map."],
+] as const;
+
+test.describe("student page accessibility", () => {
+  for (const [name, path, heading] of pages) {
+    test(`${name} has its page heading and no serious or critical axe findings`, async ({ page }) => {
+      await mockCatalogue(page);
+      await page.goto(path);
+      await expect(page.getByRole("heading", { name: heading, exact: true })).toBeVisible();
+      const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
+      expect(results.violations.filter((item) => ["serious", "critical"].includes(item.impact ?? ""))).toEqual([]);
+    });
+  }
+
+  test("results error is announced accessibly", async ({ page }) => {
+    await mockCatalogue(page);
+    await page.goto("/results/ffffffffffffffffffffffff");
+    await expect(page.getByRole("alert")).toContainText("We couldn’t load your results.");
+    const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
+    expect(results.violations.filter((item) => ["serious", "critical"].includes(item.impact ?? ""))).toEqual([]);
+  });
+
+  test("student can preview a course what-if without changing the saved result", async ({ page }) => {
+    await mockCatalogue(page);
+    await page.goto(`/results/${recommendationId}`);
+    const course = program.courses.find((item: { semester: number | null }) => item.semester !== null);
+    await page.getByLabel("Course or elective").selectOption({ label: course.title });
+    await page.getByRole("button", { name: "Add course" }).click();
+    await page.getByRole("button", { name: "Calculate scenario" }).click();
+    await expect(page.getByRole("heading", { name: "Estimated change by career" })).toBeVisible();
+    await expect(page.getByRole("status")).toContainText("40%");
+  });
+
+  test("student can request a template explanation and submit ranking feedback", async ({ page }) => {
+    await mockCatalogue(page);
+    await page.goto(`/results/${recommendationId}`);
+    await page.getByRole("button", { name: "Explain this comparison" }).first().click();
+    await expect(page.getByText("TEMPLATE SUMMARY OF THE SCORES ABOVE").first()).toBeVisible();
+    await page.getByRole("button", { name: "Send feedback" }).first().click();
+    await expect(page.getByRole("button", { name: "Feedback received" }).first()).toBeVisible();
+  });
+});
+
+test.describe("responsive screenshots", () => {
+  for (const width of [320, 768, 1440]) {
+    for (const colorScheme of ["light", "dark"] as const) {
+      test(`${width}px ${colorScheme}`, async ({ browser }) => {
+        const context = await browser.newContext({ viewport: { width, height: 1000 }, colorScheme });
+        const page = await context.newPage();
+        await mockCatalogue(page);
+        await page.goto("/");
+        await expect(page.getByRole("heading", { name: "See what your degree adds up to." })).toBeVisible();
+        const output = resolve(process.cwd(), "../../docs/phase-4-screenshots");
+        mkdirSync(output, { recursive: true });
+        await page.screenshot({ path: resolve(output, `home-${width}-${colorScheme}.png`), fullPage: true });
+        await context.close();
+      });
+    }
+  }
+});

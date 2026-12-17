@@ -1,0 +1,109 @@
+{
+  "slug": "bs-software-engineering",
+  "university": "university-of-lahore",
+  "department": {
+    "slug": "department-of-software-engineering",
+    "name": "Department of Software Engineering",
+    "faculty": "Information Technology",
+    "siteUrl": "https://se.uol.edu.pk/"
+  },
+  "name": "BS Software Engineering",
+  "shortName": "BSSE",
+  "level": "BS",
+  "durationSemesters": 8,
+  "totalCreditHours": 137,
+  "sourceUrl": "https://se.uol.edu.pk/",
+  "verifiedAt": "2026-12-17",
+  "dataConfidence": "partial",
+  "courses": [
+    {
+      "title": "Applications of Information and Communication Technology",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Functional English",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Ideology and Constitution of Pakistan",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Islamic Studies/Ethics",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Natural Sciences (for example Applied Physics)",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Pre-Calculus I",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "QR1 (Discrete Structures)",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Arts and Humanities (for example Professional Practices)",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Digital Logic Design",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Expository Writing",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Programming Fundamentals",
+      "semester": 2,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    }
+  ],
+  "electivePools": []
+}

@@ -1,0 +1,248 @@
+import { randomBytes } from "node:crypto";
+import bcrypt from "bcryptjs";
+import jwt from "jsonwebtoken";
+import request from "supertest";
+import { describe, expect, it } from "vitest";
+import { config } from "../src/config.js";
+import { createApp } from "../src/app.js";
+import { containsOnlyEngineNumbers } from "../src/routes/intelligence.js";
+import { buildTemplateExplanation } from "../src/routes/intelligence.js";
+import { ExplanationSchema } from "@tracepath/shared";
+import type { AuthUser, DataRepository, JsonRecord, ProfileRecord } from "../src/types.js";
+import type { EngineDataset, StudentInput } from "@tracepath/engine";
+
+class MemoryRepository implements DataRepository {
+  readonly programs: JsonRecord[] = [
+    { slug: "bs-embedded-systems", name: "Bachelor of Science in Embedded Systems" },
+  ];
+  readonly skills: JsonRecord[] = [{ id: "c_cpp", name: "C/C++" }];
+  readonly careers: JsonRecord[] = [
+    { slug: "embedded-firmware-engineer", title: "Embedded Firmware Engineer" },
+  ];
+  readonly users = new Map<string, AuthUser>();
+  readonly profiles = new Map<string, ProfileRecord>();
+  readonly recommendations = new Map<string, JsonRecord>();
+  readonly engineDataset: EngineDataset = {
+    program: { slug: "bs-embedded-systems", dataConfidence: "verified", courses: [{ title: "Course One", semester: 1, creditHours: 3, kind: "core", placementVerified: true }], electivePools: [] },
+    skills: [{ id: "skill_one", name: "Skill One" }],
+    courseSkills: [{ courseId: "course-one", skillId: "skill_one", contribution: 0.5 }],
+    careers: [{ slug: "career-one", title: "Career One", family: "engineering", requirements: [{ skillId: "skill_one", tier: "core", weight: 1, requiredLevel: 0.5 }], projectIdeas: [], resources: [] }],
+  };
+
+  async getPrograms() { return this.programs; }
+  async getProgram(slug: string) { return this.programs.find((item) => item.slug === slug) ?? null; }
+  async getSkills() { return this.skills; }
+  async getCareers() { return this.careers; }
+  async getCareer(slug: string) { return this.careers.find((item) => item.slug === slug) ?? null; }
+  async getDataVersion() { return "test-data-version"; }
+  async getEngineDataset(programSlug: string) { return programSlug === this.engineDataset.program.slug ? this.engineDataset : null; }
+  async createRecommendation(input: { profileSnapshot: StudentInput; engineVersion: string; dataVersion: string; results: unknown[]; expiresAt: Date }) {
+    const id = randomBytes(12).toString("hex");
+    this.recommendations.set(id, { ...input, id, createdAt: new Date() });
+    return id;
+  }
+  async getRecommendation(id: string) { return this.recommendations.get(id) ?? null; }
+  async deleteRecommendation(id: string) { return this.recommendations.delete(id); }
+  async findUserByEmail(email: string) {
+    return [...this.users.values()].find((user) => user.email === email.toLowerCase()) ?? null;
+  }
+  async findUserById(id: string) { return this.users.get(id) ?? null; }
+  async createUser(input: { email: string; passwordHash: string; name: string }) {
+    if (await this.findUserByEmail(input.email)) {
+      throw Object.assign(new Error("duplicate"), { code: 11000 });
+    }
+    const user: AuthUser = { id: randomBytes(8).toString("hex"), ...input, role: "student" };
+    this.users.set(user.id, user);
+    return user;
+  }
+  async getProfile(owner: { userId?: string; anonymousToken?: string }) {
+    return this.profiles.get(owner.userId ?? owner.anonymousToken ?? "") ?? null;
+  }
+  async saveProfile(
+    owner: { userId?: string; anonymousToken?: string },
+    profile: Omit<ProfileRecord, "id" | "updatedAt" | "userId" | "anonymousToken">,
+  ) {
+    const record = {
+      ...profile,
+      ...owner,
+      id: randomBytes(8).toString("hex"),
+      updatedAt: new Date(),
+    };
+    this.profiles.set(owner.userId ?? owner.anonymousToken ?? "", record);
+    return record;
+  }
+}
+
+const createHarness = () => {
+  const repository = new MemoryRepository();
+  return { repository, app: createApp(repository) };
+};
+
+describe("Tracepath API Phase 2", () => {
+  it("serves catalogue data with cache headers and request IDs", async () => {
+    const { app } = createHarness();
+    const response = await request(app).get("/api/v1/programs").expect(200);
+    expect(response.body).toHaveLength(1);
+    expect(response.headers["cache-control"]).toContain("max-age=300");
+    expect(response.headers["x-request-id"]).toBeTruthy();
+    await request(app).get("/api/v1/programs/bs-embedded-systems").expect(200);
+    await request(app).get("/api/v1/careers/embedded-firmware-engineer").expect(200);
+    await request(app).get("/api/v1/careers/not-a-career").expect(404);
+    await request(app).get("/api/v1/skills").expect(200);
+    await request(app).get("/api/v1/health").expect(200, {
+      status: "ok",
+      dataVersion: "test-data-version",
+    });
+  });
+
+  it("returns standard errors for malformed parameters and Mongo operators", async () => {
+    const { app } = createHarness();
+    const invalid = await request(app).get("/api/v1/programs/%24where").expect(400);
+    expect(invalid.body.error.code).toBe("VALIDATION_ERROR");
+    const operator = await request(app)
+      .post("/api/v1/auth/login")
+      .send({ email: "a@example.com", password: { $ne: "" } })
+      .expect(400);
+    expect(operator.body.error.code).toBe("INVALID_INPUT");
+    expect(operator.body.error).not.toHaveProperty("stack");
+  });
+
+  it("registers students, rejects duplicates, and blocks role escalation", async () => {
+    const { app } = createHarness();
+    const denied = await request(app)
+      .post("/api/v1/auth/register")
+      .send({ email: "admin@example.com", password: "long-enough-password", name: "Admin", role: "admin" })
+      .expect(400);
+    expect(denied.body.error.code).toBe("VALIDATION_ERROR");
+    const registered = await request(app)
+      .post("/api/v1/auth/register")
+      .send({ email: "student@example.com", password: "long-enough-password", name: "Student" })
+      .expect(201);
+    expect(registered.body.user.role).toBe("student");
+    const sessionCookie = registered.headers["set-cookie"][0] as string;
+    expect(sessionCookie).toContain("HttpOnly");
+    await request(app).get("/api/v1/auth/me").set("Cookie", sessionCookie).expect(200);
+    await request(app).post("/api/v1/auth/logout").set("Cookie", sessionCookie).expect(204);
+    await request(app).get("/api/v1/auth/me").expect(401);
+    await request(app)
+      .post("/api/v1/auth/register")
+      .send({ email: "student@example.com", password: "long-enough-password", name: "Student" })
+      .expect(409);
+  });
+
+  it("uses generic credential failures and rejects expired sessions", async () => {
+    const { app, repository } = createHarness();
+    const passwordHash = await bcrypt.hash("correct-horse-battery", 4);
+    const user = await repository.createUser({
+      email: "student@example.com",
+      name: "Student",
+      passwordHash,
+    });
+    const failed = await request(app)
+      .post("/api/v1/auth/login")
+      .send({ email: "student@example.com", password: "incorrect-password" })
+      .expect(401);
+    expect(failed.body.error.message).toBe("Email or password is incorrect.");
+    const signedIn = await request(app)
+      .post("/api/v1/auth/login")
+      .send({ email: "student@example.com", password: "correct-horse-battery" })
+      .expect(200);
+    expect(signedIn.body.user.email).toBe("student@example.com");
+    const expired = jwt.sign({ email: user.email, name: user.name }, config.JWT_SECRET, {
+      subject: user.id,
+      issuer: "tracepath",
+      expiresIn: -1,
+    });
+    await request(app).get("/api/v1/auth/me").set("Cookie", `tracepath_session=${expired}`).expect(401);
+  });
+
+  it("saves an anonymous profile under an opaque HttpOnly token", async () => {
+    const { app } = createHarness();
+    const saved = await request(app)
+      .put("/api/v1/me/profile")
+      .send({
+        programId: "bs-embedded-systems",
+        currentSemester: 1,
+        courseStatus: [],
+        selectedElectives: [],
+        selfSkills: [],
+        interests: [],
+      })
+      .expect(200);
+    const cookie = saved.headers["set-cookie"][0] as string;
+    expect(cookie).toContain("HttpOnly");
+    expect(saved.body.profile).not.toHaveProperty("anonymousToken");
+    const loaded = await request(app).get("/api/v1/me/profile").set("Cookie", cookie).expect(200);
+    expect(loaded.body.profile.programId).toBe("bs-embedded-systems");
+  });
+
+  it("publishes the generated OpenAPI document", async () => {
+    const { app } = createHarness();
+    const docs = await request(app).get("/api/docs/openapi.json").expect(200);
+    expect(docs.body.openapi).toBe("3.1.0");
+    expect(docs.body.paths["/auth/register"]).toBeTruthy();
+    expect(docs.body.paths["/recommendations"]).toBeTruthy();
+    await request(app).get("/api/docs").expect(200);
+  });
+
+  it("creates, reopens, and simulates deterministic recommendation results", async () => {
+    const { app } = createHarness();
+    const student = {
+      programSlug: "bs-embedded-systems",
+      currentSemester: 1,
+      courseStatus: {},
+      selectedElectives: [],
+      selfSkills: [],
+    };
+    await request(app)
+      .post("/api/v1/recommendations")
+      .send({ ...student, selfSkills: [{ skillId: "misspelled_skill", level: "working", evidence: ["project"] }] })
+      .expect(400);
+    const saved = await request(app).post("/api/v1/recommendations").send(student).expect(201);
+    expect(saved.body.results[0].careerSlug).toBe("career-one");
+    expect(saved.body.results[0].matchPercent).toBe(0);
+    const reopened = await request(app).get(`/api/v1/recommendations/${saved.body.id}`).expect(200);
+    expect(reopened.body.dataVersion).toBe("test-data-version");
+    expect(reopened.body.profileSnapshot.programSlug).toBe("bs-embedded-systems");
+    await request(app).delete(`/api/v1/recommendations/${saved.body.id}`).expect(204);
+    await request(app).get(`/api/v1/recommendations/${saved.body.id}`).expect(404);
+    const simulated = await request(app)
+      .post("/api/v1/recommendations/simulate")
+      .send({ student, actions: [{ type: "course", courseId: "course-one" }] })
+      .expect(200);
+    expect(simulated.body.deltas[0].deltaPercent).toBeGreaterThan(0);
+  });
+
+  it("rate limits authentication attempts", async () => {
+    const { app } = createHarness();
+    for (let i = 0; i < 10; i += 1) {
+      await request(app)
+        .post("/api/v1/auth/login")
+        .send({ email: "a@example.com", password: "wrong-password" });
+    }
+    const limited = await request(app)
+      .post("/api/v1/auth/login")
+      .send({ email: "a@example.com", password: "wrong-password" })
+      .expect(429);
+    expect(limited.body.error.code).toBe("RATE_LIMITED");
+  });
+
+  it("publishes feature flags and protects the admin routes by role", async () => {
+    const { app } = createHarness();
+    const flags = await request(app).get("/api/v1/features").expect(200);
+    expect(typeof flags.body.whatIf).toBe("boolean");
+    await request(app).get("/api/v1/admin/data-report").expect(401);
+    const student = await request(app).post("/api/v1/auth/register").send({ email: "phase5@example.com", password: "a-long-test-password", name: "Student" }).expect(201);
+    await request(app).get("/api/v1/admin/data-report").set("Cookie", student.headers["set-cookie"][0] as string).expect(403);
+  });
+
+  it("rejects narrative numbers that are absent from engine output", () => {
+    expect(containsOnlyEngineNumbers("The estimate is 72 percent.", { matchPercent: 72 })).toBe(true);
+    expect(containsOnlyEngineNumbers("The estimate is 91 percent.", { matchPercent: 72 })).toBe(false);
+    expect(containsOnlyEngineNumbers("The estimate is ninety one percent.", { matchPercent: 72 })).toBe(false);
+    const result = { title: "Embedded Firmware Engineer", matchPercent: 72, projectedPercent: 88, strengths: [{ skillId: "c_cpp" }], gaps: [{ skillId: "rtos" }] };
+    const template = buildTemplateExplanation(result);
+    expect(ExplanationSchema.safeParse(template).success).toBe(true);
+    expect(containsOnlyEngineNumbers(`${template.summary} ${template.fourWeekPlan.join(" ")}`, result)).toBe(true);
+  });
+});

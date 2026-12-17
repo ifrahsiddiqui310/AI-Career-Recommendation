@@ -1,0 +1,87 @@
+@base = http://localhost:4000
+@json = application/json
+
+### Liveness and loaded dataset version
+GET {{base}}/api/v1/health
+
+### Browse the program catalogue
+GET {{base}}/api/v1/programs
+
+### Read one degree and its roadmap
+GET {{base}}/api/v1/programs/bs-embedded-systems
+
+### Read skills and careers
+GET {{base}}/api/v1/skills
+GET {{base}}/api/v1/careers
+GET {{base}}/api/v1/careers/embedded-firmware-engineer
+
+### Register. The session cookie is returned as HttpOnly and can be reused by a REST client.
+POST {{base}}/api/v1/auth/register
+Content-Type: {{json}}
+
+{
+  "email": "student@example.com",
+  "password": "a-long-development-password",
+  "name": "Tracepath Student"
+}
+
+### Sign in
+POST {{base}}/api/v1/auth/login
+Content-Type: {{json}}
+
+{
+  "email": "student@example.com",
+  "password": "a-long-development-password"
+}
+
+### Current account and sign out
+GET {{base}}/api/v1/auth/me
+POST {{base}}/api/v1/auth/logout
+
+### Save an anonymous or account profile. Anonymous mode receives an opaque httpOnly cookie.
+PUT {{base}}/api/v1/me/profile
+Content-Type: {{json}}
+
+{
+  "programId": "bs-embedded-systems",
+  "currentSemester": 1,
+  "courseStatus": [],
+  "selectedElectives": [],
+  "selfSkills": [],
+  "interests": []
+}
+
+GET {{base}}/api/v1/me/profile
+
+### Request a deterministic career ranking
+POST {{base}}/api/v1/recommendations
+Content-Type: {{json}}
+
+{
+  "programSlug": "bs-embedded-systems",
+  "currentSemester": 1,
+  "courseStatus": {},
+  "selectedElectives": [],
+  "selfSkills": [],
+  "interests": []
+}
+
+### Simulate one hypothetical completed course and receive percentage deltas
+POST {{base}}/api/v1/recommendations/simulate
+Content-Type: {{json}}
+
+{
+  "student": {
+    "programSlug": "bs-embedded-systems",
+    "currentSemester": 1,
+    "courseStatus": {},
+    "selectedElectives": [],
+    "selfSkills": [],
+    "interests": []
+  },
+  "actions": [{ "type": "course", "courseId": "digital-logic-design" }]
+}
+
+### Read or delete a snapshot by its opaque ID from the recommendation response
+GET {{base}}/api/v1/recommendations/{{recommendationId}}
+DELETE {{base}}/api/v1/recommendations/{{recommendationId}}

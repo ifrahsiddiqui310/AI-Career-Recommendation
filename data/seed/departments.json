@@ -1,0 +1,62 @@
+[
+  {
+    "university": "university-of-lahore",
+    "slug": "department-of-intelligent-systems",
+    "name": "Department of Intelligent Systems",
+    "faculty": "Information Technology",
+    "siteUrl": "https://is.uol.edu.pk/",
+    "sourceUrl": "https://is.uol.edu.pk/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "university": "university-of-lahore",
+    "slug": "department-of-technology",
+    "name": "Department of Technology",
+    "faculty": "Engineering & Technology",
+    "siteUrl": "https://tech.uol.edu.pk/",
+    "sourceUrl": "https://tech.uol.edu.pk/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "university": "university-of-lahore",
+    "slug": "department-of-computer-science-it",
+    "name": "Department of Computer Science & IT",
+    "faculty": "Information Technology",
+    "siteUrl": "https://cs.uol.edu.pk/",
+    "sourceUrl": "https://cs.uol.edu.pk/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "university": "university-of-lahore",
+    "slug": "department-of-computer-engineering",
+    "name": "Department of Computer Engineering",
+    "faculty": "Engineering",
+    "siteUrl": "https://dce.uol.edu.pk/",
+    "sourceUrl": "https://dce.uol.edu.pk/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "university": "university-of-lahore",
+    "slug": "department-of-electrical-engineering",
+    "name": "Department of Electrical Engineering",
+    "faculty": "Engineering",
+    "siteUrl": "https://ee.uol.edu.pk/",
+    "sourceUrl": "https://ee.uol.edu.pk/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "university": "university-of-lahore",
+    "slug": "department-of-software-engineering",
+    "name": "Department of Software Engineering",
+    "faculty": "Information Technology",
+    "siteUrl": "https://se.uol.edu.pk/",
+    "sourceUrl": "https://se.uol.edu.pk/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  }
+]

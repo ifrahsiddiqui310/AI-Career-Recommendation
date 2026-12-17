@@ -1,0 +1,21 @@
+{
+  "slug": "bs-artificial-intelligence",
+  "university": "university-of-lahore",
+  "department": {
+    "slug": "department-of-computer-science-it",
+    "name": "Department of Computer Science & IT",
+    "faculty": "Information Technology",
+    "siteUrl": "https://cs.uol.edu.pk/"
+  },
+  "name": "BS Artificial Intelligence",
+  "shortName": "BSAI",
+  "level": "BS",
+  "durationSemesters": 8,
+  "totalCreditHours": null,
+  "sourceUrl": "https://cs.uol.edu.pk/",
+  "verifiedAt": "2026-12-17",
+  "dataConfidence": "needs_review",
+  "courses": [],
+  "electivePools": [],
+  "needsReview": true
+}

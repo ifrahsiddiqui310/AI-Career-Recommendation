@@ -1,0 +1,772 @@
+[
+  {
+    "courseTitle": "Calculus and Analytical Geometry",
+    "mappings": [
+      {
+        "skillId": "math_foundations",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Linear Algebra and Differential Equations",
+    "mappings": [
+      {
+        "skillId": "math_foundations",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Linear Circuit and Network Analysis",
+    "mappings": [
+      {
+        "skillId": "circuit_analysis",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "ICT and Prompt Engineering",
+    "mappings": [
+      {
+        "skillId": "generative_ai_agents",
+        "contribution": 0.1,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Programming Fundamentals",
+    "mappings": [
+      {
+        "skillId": "c_cpp",
+        "contribution": 0.35,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "data_structures_algorithms",
+        "contribution": 0.1,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Digital Logic Design",
+    "mappings": [
+      {
+        "skillId": "digital_logic",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Digital System Design",
+    "mappings": [
+      {
+        "skillId": "digital_system_design",
+        "contribution": 0.5,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "hdl_verilog",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Electronic Devices and Applications",
+    "mappings": [
+      {
+        "skillId": "analog_electronics",
+        "contribution": 0.5,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "circuit_analysis",
+        "contribution": 0.1,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Introduction to Embedded Systems",
+    "mappings": [
+      {
+        "skillId": "microcontrollers",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "embedded_firmware",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Object-Oriented Design",
+    "mappings": [
+      {
+        "skillId": "oop",
+        "contribution": 0.5,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "c_cpp",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "software_engineering",
+        "contribution": 0.15,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Numerical Computing Systems",
+    "mappings": [
+      {
+        "skillId": "numerical_computing",
+        "contribution": 0.5,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "python",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Data Structures and Algorithms",
+    "mappings": [
+      {
+        "skillId": "data_structures_algorithms",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Embedded Software System Lab",
+    "mappings": [
+      {
+        "skillId": "embedded_firmware",
+        "contribution": 0.4,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "microcontrollers",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "device_drivers",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "comm_protocols",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Embedded System Architecture",
+    "mappings": [
+      {
+        "skillId": "computer_architecture",
+        "contribution": 0.4,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "microcontrollers",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "low_power_design",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Embedded System Development",
+    "mappings": [
+      {
+        "skillId": "embedded_firmware",
+        "contribution": 0.4,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "rtos",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "device_drivers",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "comm_protocols",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "sensors_actuators",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Operating Systems",
+    "mappings": [
+      {
+        "skillId": "operating_systems",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "linux",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "rtos",
+        "contribution": 0.1,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "System on Chip Design",
+    "mappings": [
+      {
+        "skillId": "soc_design",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "hdl_verilog",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "fpga_design",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "System on Chip Design Verification",
+    "mappings": [
+      {
+        "skillId": "soc_verification",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "hdl_verilog",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Intelligent Database Systems",
+    "mappings": [
+      {
+        "skillId": "databases",
+        "contribution": 0.5,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "ml_fundamentals",
+        "contribution": 0.15,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Python for Embedded Systems",
+    "mappings": [
+      {
+        "skillId": "python",
+        "contribution": 0.5,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "iot_connectivity",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "microcontrollers",
+        "contribution": 0.15,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Secure Embedded Systems",
+    "mappings": [
+      {
+        "skillId": "embedded_security",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Machine Learning Operations",
+    "mappings": [
+      {
+        "skillId": "mlops",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "ml_fundamentals",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "devops_ci_cd",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Intelligent Vision Systems",
+    "mappings": [
+      {
+        "skillId": "computer_vision",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "deep_learning",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Cybersecurity for IoT Systems",
+    "mappings": [
+      {
+        "skillId": "iot_security",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "cybersecurity_basics",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Architecture of AI Agents",
+    "mappings": [
+      {
+        "skillId": "generative_ai_agents",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Career Development Workshop",
+    "mappings": [
+      {
+        "skillId": "technical_communication",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Intelligent Control",
+    "mappings": [
+      {
+        "skillId": "control_systems",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "modeling_simulation",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Real-Time AI Systems",
+    "mappings": [
+      {
+        "skillId": "tinyml_edge_ai",
+        "contribution": 0.5,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "rtos",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Multi-Agent AI Systems",
+    "mappings": [
+      {
+        "skillId": "generative_ai_agents",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "ml_fundamentals",
+        "contribution": 0.15,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Signals and Systems",
+    "mappings": [
+      {
+        "skillId": "signal_processing",
+        "contribution": 0.5,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "math_foundations",
+        "contribution": 0.1,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Machine Learning (elective)",
+    "mappings": [
+      {
+        "skillId": "ml_fundamentals",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Deep Learning (elective)",
+    "mappings": [
+      {
+        "skillId": "deep_learning",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "ml_fundamentals",
+        "contribution": 0.15,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Artificial Intelligence (elective)",
+    "mappings": [
+      {
+        "skillId": "ml_fundamentals",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Generative AI (elective)",
+    "mappings": [
+      {
+        "skillId": "generative_ai_agents",
+        "contribution": 0.5,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "nlp",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Natural Language Processing (elective)",
+    "mappings": [
+      {
+        "skillId": "nlp",
+        "contribution": 0.6,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Final-year project",
+    "mappings": [
+      {
+        "skillId": "project_management",
+        "contribution": 0.3,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      },
+      {
+        "skillId": "technical_communication",
+        "contribution": 0.2,
+        "rationale": "Expert-estimated seed prior; faculty review pending.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "English Composition and Comprehension",
+    "mappings": [
+      {
+        "skillId": "technical_communication",
+        "contribution": 0.1,
+        "rationale": "General education language course contribution specified in the seed brief.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Functional English",
+    "mappings": [
+      {
+        "skillId": "technical_communication",
+        "contribution": 0.1,
+        "rationale": "General education language course contribution specified in the seed brief.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "Communication and Presentation Skills",
+    "mappings": [
+      {
+        "skillId": "technical_communication",
+        "contribution": 0.1,
+        "rationale": "General education language course contribution specified in the seed brief.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  },
+  {
+    "courseTitle": "English Language Proficiency",
+    "mappings": [
+      {
+        "skillId": "technical_communication",
+        "contribution": 0.1,
+        "rationale": "General education language course contribution specified in the seed brief.",
+        "reviewStatus": "draft"
+      }
+    ],
+    "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
+    "verifiedAt": "2026-12-17",
+    "dataConfidence": "partial"
+  }
+]

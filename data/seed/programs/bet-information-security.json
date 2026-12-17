@@ -1,0 +1,109 @@
+{
+  "slug": "bet-information-security",
+  "university": "university-of-lahore",
+  "department": {
+    "slug": "department-of-technology",
+    "name": "Department of Technology",
+    "faculty": "Engineering & Technology",
+    "siteUrl": "https://tech.uol.edu.pk/"
+  },
+  "name": "Bachelor of Engineering Technology in Information Security",
+  "shortName": "BET",
+  "level": "BET",
+  "durationSemesters": 8,
+  "totalCreditHours": 138,
+  "sourceUrl": "https://tech.uol.edu.pk/",
+  "verifiedAt": "2026-12-17",
+  "dataConfidence": "partial",
+  "courses": [
+    {
+      "title": "Digital Electronics",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Introduction to Information Security",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Programming Fundamentals",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Web Technologies",
+      "semester": 1,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Applied Mathematics I and II",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Artificial Intelligence",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Data and Computer Networks I",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Fundamentals of Economics and Management",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Information Security",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Object-Oriented Programming",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Software Engineering",
+      "semester": 2,
+      "creditHours": null,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    }
+  ],
+  "electivePools": []
+}
