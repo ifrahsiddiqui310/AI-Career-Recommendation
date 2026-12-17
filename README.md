@@ -8,7 +8,7 @@ The student-facing experience includes the landing page, four-step intake with a
 
 ## Local development
 
-Use Node.js 22 or newer. Start MongoDB with `docker compose up -d`, then install workspace dependencies with `npm install`. Run `npm run dev` to start the workspaces. Validate seed data with `npm run data:validate`.
+Use Node.js 22 or newer and install workspace dependencies with `npm install`. Copy `.env.example` to an untracked root `.env`, then set a unique local `JWT_SECRET` and the local `MONGODB_URI` and `WEB_ORIGIN` values. Start MongoDB with `docker compose up -d`, seed the catalogue with `npm run seed`, and run `npm run dev` to start the workspaces. The API loads the root `.env` file. Validate seed data with `npm run data:validate`.
 
 The web app expects the API at `http://localhost:4000/api/v1` by default. Set `VITE_API_BASE` to override it. Playwright accessibility and screenshot checks are available through `npm run test:e2e --workspace @tracepath/web` after installing the Playwright Chromium browser.
 
