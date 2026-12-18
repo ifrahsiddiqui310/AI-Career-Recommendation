@@ -20,6 +20,6 @@ Phase 5 adds optional explanations and semantic skill suggestions behind API fea
 
 ## Phase 6 delivery and deployment
 
-The delivery overview is in [docs/delivery-pack.md](docs/delivery-pack.md), with hosting setup in [docs/deployment.md](docs/deployment.md). `render.yaml` prepares Render web and API services; MongoDB Atlas and production environment values still need to be provisioned. The evaluation export command is `npm run evaluation:export`; it exports de-identified feedback and compares current engine rankings against human rankings entered in `data/evaluation/human-rankings.csv`.
+The delivery overview is in [docs/delivery-pack.md](docs/delivery-pack.md), with hosting setup in [docs/deployment.md](docs/deployment.md). The web app is deployed on Vercel (`vercel.json`) and the API plus MongoDB on Railway (`Dockerfile`, `.railway/railway.ts`). The evaluation export command is `npm run evaluation:export`; it exports de-identified feedback and compares current engine rankings against human rankings entered in `data/evaluation/human-rankings.csv`.
 
 Data gaps are fully itemized in [docs/open-data-items.md](docs/open-data-items.md). Phase notes are in `docs/phase-1-notes.md` through `docs/phase-6-notes.md`.

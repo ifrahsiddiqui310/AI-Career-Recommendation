@@ -55,3 +55,35 @@
 - Account deletion and ownership semantics are implemented in the API and profile page, but the cascade still needs a hosted database smoke test.
 - Confirm same-origin cookie behavior through the Vercel proxy, pass the enforced landing-route bundle budget, measure Lighthouse/API performance, and run production browser/accessibility smoke tests before public release.
 - Deployment acceptance remains open until the external setup and release checks above are complete.
+
+## Deployment to Vercel and Railway (2026-12-18)
+
+### What is live
+
+- Web: https://tracepath-plum.vercel.app (Vercel project `tracepath`, Hobby). `/api/*` is rewritten to the Railway API, so the browser only ever talks to the Vercel origin and session cookies stay first-party.
+- API: Railway project `tracepath`, service `tracepath-api`, built from the root `Dockerfile` and configured by `.railway/railway.ts`; health check `/api/v1/health`.
+- Database: Railway MongoDB template on the private network only. The API connects as `tracepath_app`, a user with `readWrite` on `tracepath` only, not the root user. The catalogue was seeded from inside the API container (1053 records, dataVersion `4d1c361f…`). No Atlas data was migrated.
+
+### Fixes made while deploying
+
+- `vercel.json` used a `proxy` property that Vercel's documentation does not describe. Replaced it with a documented external rewrite placed before the SPA fallback, and removed `proxy.ts`, `proxy-handler.mjs` and their tests.
+- Vercel read `render.yaml` as two container services and refused the build. Render is no longer a target, so the file was removed.
+- `trust proxy` was hard-coded to one hop. Behind Vercel plus Railway's edge, that would have keyed every rate limit on Vercel's egress address, letting one person's 10 failed sign-ins lock out every student. It is now `TRUST_PROXY_HOPS` (default 1, set to 2 on Railway), with a schema test.
+- Production web builds fall back to `/api/v1` instead of `http://localhost:4000/api/v1` when `VITE_API_BASE` is unset.
+- Added a multi-stage `Dockerfile`. It includes `data/`, which the API reads at runtime (`data/suggestions/course-ideas.json`); the previous Render and Railway build commands would also have failed under `NODE_ENV=production`, because `npm ci` skips the TypeScript dev dependency.
+- The `mongodb` driver used by `scripts/seed.mjs` moved from a root dev dependency to an API dependency. Mongoose pins its own nested copy, so without this the seed could not run in the production image.
+- The admin bootstrap moved from `scripts/create-admin.ts` (needed `tsx` and API sources) to `apps/api/src/scripts/create-admin.ts`. It now compiles to `apps/api/dist/scripts/create-admin.js` and can run inside the container; `npm run admin:create` still works locally.
+- Railway stops reading `railway.json` on 2027-01-01, so the service is managed through Railway infrastructure-as-code (`.railway/railway.ts`, `railway` SDK as a root dev dependency). Variables are deliberately unmanaged so secrets stay out of the repository.
+
+### Verified on the live deployment
+
+Through https://tracepath-plum.vercel.app: SPA home and deep links return 200; `/api/v1/health` reports the seeded dataVersion; the catalogue returns 12 programs; register sets an HTTP-only session cookie; `/auth/me` returns the account; a recommendation is produced; a foreign `Origin` gets 403; `DELETE /auth/me` returns 204, after which `/auth/me` is 401. The smoke-test account was deleted.
+
+### Trade-offs and known gaps
+
+- Catalogue responses carry `Cache-Control: public, max-age=300, stale-while-revalidate=600`, so Vercel's edge can serve pre-seed or pre-edit catalogue data for up to about 15 minutes after a reseed or admin change.
+- With `TRUST_PROXY_HOPS=2`, a client calling the Railway URL directly can choose its own rate-limit key by forging one `X-Forwarded-For` entry. Origin checks and authentication are unaffected. Closing this needs a shared-secret header from Vercel or a private Railway endpoint.
+- Vercel preview deployments use other origins and are rejected by the API until they are added to `WEB_ORIGIN`.
+- The administrator account has not been bootstrapped; that needs the owner's credentials (see the deployment guide).
+- Lighthouse, API p95, backups of the Railway volume, monitoring and alerting remain open. Railway Free credits and sleep behaviour make this a demo/staging deployment, not a production-grade one.
+- An SSH key (`tracepath-deploy`) is registered on the owner's Railway account for operating tasks; remove it with `railway ssh keys remove` when no longer needed.

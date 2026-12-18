@@ -10,7 +10,11 @@ import {
   SkillSchema,
 } from '@tracepath/shared';
 
-const base = import.meta.env.VITE_API_BASE ?? 'http://localhost:4000/api/v1';
+// Production builds default to the same-origin path that Vercel rewrites to the
+// Railway API, so a missing VITE_API_BASE cannot point visitors at localhost.
+const base =
+  import.meta.env.VITE_API_BASE ??
+  (import.meta.env.PROD ? '/api/v1' : 'http://localhost:4000/api/v1');
 
 export class ApiError extends Error {
   constructor(

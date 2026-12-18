@@ -1,13 +1,14 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
   "installCommand": "npm ci",
   "buildCommand": "npm run build --workspace @tracepath/shared && npm run build --workspace @tracepath/web",
   "outputDirectory": "apps/web/dist",
-  "proxy": {
-    "entrypoint": "proxy.ts",
-    "matcher": "/api/:path*"
-  },
   "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://tracepath-api-production.up.railway.app/api/:path*"
+    },
     {
       "source": "/(.*)",
       "destination": "/index.html"

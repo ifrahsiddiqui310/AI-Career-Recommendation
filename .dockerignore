@@ -1,0 +1,14 @@
+**/node_modules
+**/dist
+**/.turbo
+**/*.tsbuildinfo
+.env
+.env.*
+.git
+.github
+.husky
+docs
+coverage
+playwright-report
+test-results
+apps/web/e2e

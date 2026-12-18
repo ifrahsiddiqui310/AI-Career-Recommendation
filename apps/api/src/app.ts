@@ -30,9 +30,10 @@ const logger = pino({
 
 export function createApp(repository: DataRepository = mongooseRepository): express.Express {
   const app = express();
-  // Production hosting runs behind one trusted reverse proxy (Render). This lets
-  // rate limiting use the client address supplied by that proxy.
-  if (config.NODE_ENV === 'production') app.set('trust proxy', 1);
+  // Production hosting runs behind trusted reverse proxies (Vercel's rewrite, then
+  // Railway's edge). Trusting exactly that many hops lets rate limiting key on the
+  // student's address instead of the shared Vercel egress address.
+  if (config.NODE_ENV === 'production') app.set('trust proxy', config.TRUST_PROXY_HOPS);
   app.disable('x-powered-by');
   app.use(assignRequestId);
   app.use(

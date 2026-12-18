@@ -494,6 +494,8 @@ export const ConfigSchema = z.object({
   COOKIE_DOMAIN: z.string().optional(),
   RATE_LIMIT_WINDOW_MS: z.coerce.number().positive().default(900000),
   RATE_LIMIT_MAX: z.coerce.number().positive().default(300),
+  // Number of reverse proxies in front of the API (Vercel rewrite + Railway edge = 2).
+  TRUST_PROXY_HOPS: z.coerce.number().int().min(0).max(5).default(1),
   NVIDIA_API_KEY: z.string().optional(),
   LLM_MODEL: z.string().default('nvidia/llama-3.1-nemotron-70b-instruct'),
   ENABLE_WHAT_IF: featureFlag('true'),

@@ -1,38 +1,51 @@
 # Deployment guide
 
-The target deployment is a Railway API and single-node MongoDB service with a Vercel-hosted static Vite frontend. `vercel.json` configures the frontend build and SPA fallback; `proxy.ts` forwards API requests through Vercel to Railway, preserving same-origin session cookies. The existing `render.yaml` is retained but is not part of this deployment.
+Tracepath runs as a static Vite frontend on Vercel and an Express API with a private single-node MongoDB on Railway. Browsers only ever talk to the Vercel origin: `vercel.json` rewrites `/api/*` to the Railway API before the SPA fallback, so the `SameSite=Lax`, HTTP-only session cookies stay first-party.
 
-## Current readiness
+## Live services
 
-Atlas remains untouched. The user has deferred copying its data, so a new Railway database must be initialized with the project seed data only; existing Atlas accounts and records will not be present there. Atlas last showed 142.28 MB used of 512 MB, and its only listed database user has the broad `atlasAdmin` role. No Railway or Vercel service has been deployed and no live connection has been verified. Railway currently shows a temporary Trial workspace ($5 or 30 days); the user approved temporary use without adding a card or upgrading.
+| Piece    | Where                                                                                                 | Configured by                       |
+| -------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------- |
+| Web      | Vercel project `tracepath`, https://tracepath-plum.vercel.app                                         | `vercel.json`                       |
+| API      | Railway project `tracepath`, service `tracepath-api`, https://tracepath-api-production.up.railway.app | `Dockerfile`, `.railway/railway.ts` |
+| Database | Railway service `MongoDB` (private network only, no public TCP proxy)                                 | Railway MongoDB template            |
 
-## Setup
+Railway's `railway.json` (Config as Code) stops being read on 2027-01-01, so the API service is managed through Railway infrastructure-as-code in `.railway/railway.ts`. It declares only the build and health check; variables are deliberately unmanaged so secrets never enter the repository. Preview changes with `railway config plan` and apply them with `railway config apply`.
 
-1. Keep the Atlas cluster unchanged. Before migration, create a dedicated Atlas migration user with `read` access scoped to the `tracepath` database. Do not use the existing `atlasAdmin` account. Back up the source database before copying it, and keep Atlas available until Railway data and the hosted app have been verified.
-2. In Railway, stay on the **Free** plan. Create one project with the MongoDB template and API service. Keep MongoDB private to the project, mount its persistent volume at `/data/db`, and use a database volume no larger than the Free plan's 0.5 GB limit. Do not add a card, enable a public TCP proxy, or upgrade. Connect the API service to the public GitHub repository at the repository root. Build with `npm run build --workspace @tracepath/shared && npm run build --workspace @tracepath/engine && npm run build --workspace @tracepath/api`; start with `npm run start --workspace @tracepath/api`, and set the health-check path to `/api/v1/health`.
-3. Use a least-privilege MongoDB application user with `readWrite` access only to `tracepath`. Set the API's `MONGODB_URI` privately in Railway to the Railway MongoDB service's internal connection string and the `tracepath` database. Do not use the MongoDB root/admin URI as the application's permanent credential.
-4. Atlas data migration is deferred. Initialize the Railway database with `npm run seed`; this loads the project catalogue, not Atlas user accounts or existing user records. If migration is requested later, first create a dedicated Atlas migration user with `read` access scoped to `tracepath`, verify a backup, and migrate through a trusted environment. Keep URIs private and do not expose Railway MongoDB publicly.
-5. In Vercel, import the same GitHub repository with the repository root as the project root. Set `RAILWAY_API_ORIGIN` to the API's HTTPS origin (for example, `https://<api-service>.up.railway.app`) and `VITE_API_BASE` to `/api/v1`. The `proxy.ts` middleware forwards `/api/*` requests to Railway before the SPA fallback. This keeps browser API requests on the Vercel origin so the existing `SameSite=Lax` cookies work without cross-site-cookie reliance.
-6. Set the API's `WEB_ORIGIN` to the exact Vercel HTTPS origin and `JWT_SECRET` privately in Railway. Railway supplies `PORT`; do not set a fixed port. Keep `COOKIE_DOMAIN` unset. `NVIDIA_API_KEY` is optional and LLM features remain disabled unless intentionally configured.
-7. From a trusted environment connected to the Railway database, run `npm run seed` to initialize the project catalogue, then bootstrap the initial administrator with `ADMIN_EMAIL`, `ADMIN_NAME`, and `ADMIN_PASSWORD` and run `npm run admin:create`. Keep all credentials private and do not enable public administrator registration.
-8. Verify `/api/v1/health`, `/api/docs`, API proxying, CORS/origin checks, cookie-backed sign-in, account deletion, and data ownership in a real browser using the deployed Vercel URL. Keep Atlas intact until these checks pass.
+## How it fits together
 
-### Environment variables
+- **Web build.** Vercel runs `npm ci`, builds `@tracepath/shared`, then the web app into `apps/web/dist`. Production builds call `/api/v1` unless `VITE_API_BASE` overrides it; the Vercel project also sets `VITE_API_BASE=/api/v1` explicitly.
+- **API image.** The multi-stage `Dockerfile` compiles shared, engine and API with dev dependencies, then installs production dependencies only for those three workspaces. The image includes `data/` because the API reads `data/suggestions/course-ideas.json` at runtime, and `scripts/seed*.mjs` so the catalogue can be seeded from inside the private network.
+- **Client addresses.** Requests pass through two proxies (Vercel, then Railway's edge), so the API sets `TRUST_PROXY_HOPS=2`. With one hop every student would share Vercel's egress address and the 10-per-window auth limiter would lock everyone out together. Trade-off: a client calling the Railway URL directly can forge one `X-Forwarded-For` entry and choose its own rate-limit key; it still cannot bypass origin checks or authentication.
+- **Origins.** `WEB_ORIGIN` is the exact production Vercel origin. Vercel preview deployments use other origins and are rejected by the API's origin guard; add their origins to the comma-separated list if previews need a working API.
 
-| Variable                                                                                                                                                         | Where/how to configure                                                                                                                        |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| `MONGODB_URI`                                                                                                                                                    | Required API secret. Set privately in Railway to the private Railway MongoDB URL scoped to `tracepath`; use the same value for trusted tasks. |
-| `WEB_ORIGIN`                                                                                                                                                     | Required API setting. Set to the exact HTTPS origin of the Vercel site.                                                                       |
-| `JWT_SECRET`                                                                                                                                                     | Required API secret. Generate and enter it privately in Railway; never copy it to GitHub or Vercel.                                           |
-| `PORT`                                                                                                                                                           | Railway supplies the runtime port. Do not set a fixed value. Locally it defaults to `4000`.                                                   |
-| `VITE_API_BASE`                                                                                                                                                  | Set in Vercel to `/api/v1`; Vercel proxies this path to Railway. It is not a secret.                                                          |
-| `RAILWAY_API_ORIGIN`                                                                                                                                             | Set in Vercel to the API's HTTPS origin, without a path. Used by `proxy.ts` for runtime API forwarding.                                       |
-| `NODE_ENV`                                                                                                                                                       | Set to `production` in Railway.                                                                                                               |
-| `ENABLE_LLM_EXPLANATIONS`, `ENABLE_SEMANTIC_SKILLS`, `ENABLE_WHAT_IF`, `ENABLE_ELECTIVE_ADVISOR`, `ENABLE_PDF_EXPORT`, `ENABLE_FEEDBACK`, `ENABLE_ADMIN_CONSOLE` | Set in Railway. LLM and semantic-skill features default off; other listed features default on.                                                |
-| `NVIDIA_API_KEY`, `LLM_MODEL`                                                                                                                                    | Optional. LLM explanations are disabled by default; only set the private key if intentionally enabling that feature.                          |
-| `ADMIN_EMAIL`, `ADMIN_NAME`, `ADMIN_PASSWORD`                                                                                                                    | One-time admin bootstrap inputs for a trusted environment; do not commit or expose them in frontend code.                                     |
+## Environment variables
 
-`COOKIE_DOMAIN`, `RATE_LIMIT_WINDOW_MS`, and `RATE_LIMIT_MAX` are optional; leave the cookie domain unset and use the application's rate-limit defaults. The root `.gitignore` excludes `.env` files while allowing the placeholder `.env.example`.
+| Variable                                      | Service       | Value                                                                                                                                                                      |
+| --------------------------------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `NODE_ENV`                                    | Railway       | `production` (also baked into the image)                                                                                                                                   |
+| `MONGODB_URI`                                 | Railway       | `mongodb://tracepath_app:<password>@${{MongoDB.RAILWAY_PRIVATE_DOMAIN}}:27017/tracepath?authSource=tracepath`, a `readWrite`-only user on `tracepath`, never the root user |
+| `JWT_SECRET`                                  | Railway       | 64-character random value, generated at setup and stored only in Railway                                                                                                   |
+| `WEB_ORIGIN`                                  | Railway       | `https://tracepath-plum.vercel.app`                                                                                                                                        |
+| `TRUST_PROXY_HOPS`                            | Railway       | `2`                                                                                                                                                                        |
+| `PORT`                                        | Railway       | Supplied by Railway; do not set                                                                                                                                            |
+| `ENABLE_*` flags                              | Railway       | LLM explanations and semantic skills `false`; the other features `true`                                                                                                    |
+| `NVIDIA_API_KEY`, `LLM_MODEL`                 | Railway       | Unset. Only add the key if intentionally enabling LLM explanations                                                                                                         |
+| `VITE_API_BASE`                               | Vercel        | `/api/v1`                                                                                                                                                                  |
+| `ADMIN_EMAIL`, `ADMIN_NAME`, `ADMIN_PASSWORD` | One-off shell | Admin bootstrap inputs; never stored in either service                                                                                                                     |
+
+`COOKIE_DOMAIN` stays unset. `RATE_LIMIT_WINDOW_MS` and `RATE_LIMIT_MAX` use the defaults.
+
+## Operating tasks
+
+These run inside Railway's private network, through `railway ssh` (which needs an SSH key registered with `railway ssh keys add`).
+
+- **Create the application database user** (once, on the `MongoDB` service, using the root credentials the template provides there):
+  `mongosh -u "$MONGO_INITDB_ROOT_USERNAME" -p "$MONGO_INITDB_ROOT_PASSWORD" --authenticationDatabase admin --eval "db.getSiblingDB('tracepath').createUser({user:'tracepath_app',pwd:'<password from MONGODB_URI>',roles:[{role:'readWrite',db:'tracepath'}]})"`
+- **Seed the catalogue** (on `tracepath-api`): `node scripts/seed.mjs`. Seeding replaces catalogue records wholesale, including any review-status edits made in the admin console, so it is run deliberately and never as part of each deploy.
+- **Bootstrap the administrator** (on `tracepath-api`): set `ADMIN_EMAIL`, `ADMIN_NAME` and `ADMIN_PASSWORD` in the shell only, then run `node apps/api/dist/scripts/create-admin.js` (locally: `npm run admin:create`). Public administrator registration stays disabled.
+- **After reseeding or admin edits**, expect cached catalogue responses at the Vercel edge for up to about 15 minutes (`max-age=300, stale-while-revalidate=600`).
+- **Redeploy.** API: `railway up --service tracepath-api`. Web: `vercel deploy --prod`. If the Railway domain ever changes, update the `/api/:path*` destination in `vercel.json` (Vercel rewrites cannot read environment variables).
 
 ### Railway Free and Vercel Hobby limitations
 

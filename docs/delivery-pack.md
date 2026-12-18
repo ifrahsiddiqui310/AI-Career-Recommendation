@@ -38,15 +38,15 @@ Collections are implemented in `apps/api/src/models/index.ts`. Recommendation re
 
 The OpenAPI document is served at `/api/docs/openapi.json` and the readable index at `/api/docs`.
 
-| Route | Purpose |
-|---|---|
-| `GET /api/v1/health` | API and data-version health check |
-| `GET /api/v1/programs`, `/skills`, `/careers` | Read catalogue data |
-| `POST /api/v1/recommendations` | Calculate and save a recommendation |
-| `GET` or `DELETE /api/v1/recommendations/:id` | Read or delete an expiring snapshot |
-| `POST /api/v1/recommendations/simulate` | Calculate hypothetical marginal changes |
-| `/api/v1/auth/*`, `/api/v1/me/profile` | Optional account and saved profile routes |
-| `/api/v1/admin/*` | Admin-only knowledge-base and review routes |
+| Route                                         | Purpose                                     |
+| --------------------------------------------- | ------------------------------------------- |
+| `GET /api/v1/health`                          | API and data-version health check           |
+| `GET /api/v1/programs`, `/skills`, `/careers` | Read catalogue data                         |
+| `POST /api/v1/recommendations`                | Calculate and save a recommendation         |
+| `GET` or `DELETE /api/v1/recommendations/:id` | Read or delete an expiring snapshot         |
+| `POST /api/v1/recommendations/simulate`       | Calculate hypothetical marginal changes     |
+| `/api/v1/auth/*`, `/api/v1/me/profile`        | Optional account and saved profile routes   |
+| `/api/v1/admin/*`                             | Admin-only knowledge-base and review routes |
 
 ## Demo script
 
@@ -79,4 +79,4 @@ Do not present the current seeded career ranking as faculty-validated; the evide
 
 ## Deployment
 
-See [deployment guide](deployment.md) for the Render blueprint, MongoDB Atlas configuration, required secrets, and release checks.
+See [deployment guide](deployment.md) for the Vercel and Railway setup, MongoDB configuration, required secrets, and release checks.

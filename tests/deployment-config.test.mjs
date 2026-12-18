@@ -2,59 +2,29 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 
-import { forwardApiRequest, parseApiOrigin } from '../proxy-handler.mjs';
+const readJson = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
 
-test('Vercel routes API traffic through the proxy before the SPA fallback', async () => {
-  const config = JSON.parse(await readFile(new URL('../vercel.json', import.meta.url), 'utf8'));
+test('Vercel rewrites API traffic to Railway before the SPA fallback', async () => {
+  const config = await readJson('../vercel.json');
 
-  assert.equal(config.proxy.entrypoint, 'proxy.ts');
-  assert.equal(config.proxy.matcher, '/api/:path*');
-  assert.deepEqual(config.rewrites, [{ source: '/(.*)', destination: '/index.html' }]);
   assert.equal(config.outputDirectory, 'apps/web/dist');
+  assert.equal(config.rewrites.length, 2);
+  const [api, spa] = config.rewrites;
+  assert.equal(api.source, '/api/:path*');
+  assert.match(api.destination, /^https:\/\/[a-z0-9-]+\.up\.railway\.app\/api\/:path\*$/);
+  assert.deepEqual(spa, { source: '/(.*)', destination: '/index.html' });
+  assert.equal('proxy' in config, false, 'vercel.json has no "proxy" property');
 });
 
-test('API proxy forwards path, query, method, cookies, and body to Railway', async () => {
-  const previousFetch = globalThis.fetch;
-  let forwarded;
+test('Railway builds the API image and checks the health endpoint', async () => {
+  const iac = await readFile(new URL('../.railway/railway.ts', import.meta.url), 'utf8');
+  assert.match(iac, /service\(['"]tracepath-api['"]/);
+  assert.match(iac, /builder: ['"]DOCKERFILE['"]/);
+  assert.match(iac, /healthcheck: ['"]\/api\/v1\/health['"]/);
+  assert.match(iac, /variables: \{ managed: false \}/, 'secrets stay out of the repository');
 
-  globalThis.fetch = async (url, init) => {
-    forwarded = { url: new URL(url), init };
-    return new Response('created', {
-      status: 201,
-      headers: { 'set-cookie': 'session=token; HttpOnly; SameSite=Lax' },
-    });
-  };
-
-  try {
-    const request = new Request('https://tracepath.vercel.app/api/v1/profile?include=skills', {
-      method: 'POST',
-      headers: {
-        cookie: 'session=existing',
-        'content-type': 'application/json',
-      },
-      body: JSON.stringify({ name: 'Student' }),
-    });
-    const response = await forwardApiRequest(request, 'https://tracepath-api.up.railway.app');
-
-    assert.equal(
-      forwarded.url.href,
-      'https://tracepath-api.up.railway.app/api/v1/profile?include=skills',
-    );
-    assert.equal(forwarded.init.method, 'POST');
-    assert.equal(forwarded.init.headers.get('cookie'), 'session=existing');
-    assert.equal(await new Response(forwarded.init.body).text(), '{"name":"Student"}');
-    assert.equal(response.status, 201);
-    assert.equal(response.headers.get('set-cookie'), 'session=token; HttpOnly; SameSite=Lax');
-  } finally {
-    globalThis.fetch = previousFetch;
-  }
-});
-
-test('API proxy rejects missing, non-HTTPS, and non-origin URLs', () => {
-  assert.throws(() => parseApiOrigin(undefined), /Set RAILWAY_API_ORIGIN/);
-  assert.throws(() => parseApiOrigin('http://tracepath-api.up.railway.app'), /HTTPS origin/);
-  assert.throws(
-    () => parseApiOrigin('https://tracepath-api.up.railway.app/api'),
-    /without a path or credentials/,
-  );
+  const dockerfile = await readFile(new URL('../Dockerfile', import.meta.url), 'utf8');
+  assert.match(dockerfile, /npm ci --include=dev/, 'build stage needs TypeScript');
+  assert.match(dockerfile, /COPY data \.\/data/, 'API reads data/suggestions at runtime');
+  assert.match(dockerfile, /CMD \["node", "apps\/api\/dist\/index\.js"\]/);
 });

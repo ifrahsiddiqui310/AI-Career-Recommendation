@@ -34,6 +34,18 @@ describe('configuration schema', () => {
       }).ENABLE_WHAT_IF,
     ).toBe(false);
   });
+
+  it('defaults to one trusted proxy hop and accepts the Vercel-to-Railway chain', () => {
+    const base = {
+      NODE_ENV: 'production',
+      WEB_ORIGIN: 'https://tracepath.vercel.app',
+      MONGODB_URI: 'mongodb://mongo.railway.internal:27017/tracepath',
+      JWT_SECRET: 'test-secret-with-more-than-thirty-two-characters',
+    };
+    expect(ConfigSchema.parse(base).TRUST_PROXY_HOPS).toBe(1);
+    expect(ConfigSchema.parse({ ...base, TRUST_PROXY_HOPS: '2' }).TRUST_PROXY_HOPS).toBe(2);
+    expect(ConfigSchema.safeParse({ ...base, TRUST_PROXY_HOPS: '-1' }).success).toBe(false);
+  });
 });
 
 class MemoryRepository implements DataRepository {
