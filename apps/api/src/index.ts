@@ -1,10 +1,10 @@
-import { createApp } from "./app.js";
-import { connectDatabase, disconnectDatabase } from "./db/connect.js";
-import { config } from "./config.js";
+import { createApp } from './app.js';
+import { connectDatabase, disconnectDatabase } from './db/connect.js';
+import { config } from './config.js';
 
 await connectDatabase();
 const app = createApp();
-const server = app.listen(config.PORT, () => {
+const server = app.listen(config.PORT, '0.0.0.0', () => {
   console.info(`Tracepath API listening on port ${config.PORT}`);
 });
 
@@ -15,5 +15,5 @@ const shutdown = async (): Promise<void> => {
   });
 };
 
-process.on("SIGINT", () => void shutdown());
-process.on("SIGTERM", () => void shutdown());
+process.on('SIGINT', () => void shutdown());
+process.on('SIGTERM', () => void shutdown());

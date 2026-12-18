@@ -2,15 +2,13 @@ services:
   - type: web
     name: tracepath-api
     runtime: node
-    plan: starter
+    plan: free
     buildCommand: npm ci && npm run build --workspace @tracepath/shared && npm run build --workspace @tracepath/engine && npm run build --workspace @tracepath/api
     startCommand: npm run start --workspace @tracepath/api
     healthCheckPath: /api/v1/health
     envVars:
       - key: NODE_ENV
         value: production
-      - key: PORT
-        value: "4000"
       - key: WEB_ORIGIN
         sync: false
       - key: MONGODB_URI

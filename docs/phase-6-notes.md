@@ -15,6 +15,7 @@
 - Added profile-page sign-up, sign-in, and self-service account deletion controls.
 - Documented that pre-existing anonymous recommendation snapshots remain bearer-ID controlled and expire within 30 days; account deletion cannot retroactively associate or delete them. The current-device intake draft remains local browser data and is not server-side account data.
 - Updated the deployment checklist with the account-erasure contract and target-environment verification steps.
+- Changed the Render API blueprint to the Free plan and removed its fixed `PORT` override so Render's runtime `PORT` is used; the API binds to `0.0.0.0`. Documented Atlas M0/Render Free setup, private environment variables, GitHub deployment steps, and free-tier limitations.
 
 ## Validation completed
 
@@ -26,6 +27,8 @@
 - Dependency audit reported zero vulnerabilities, including the production-only audit.
 - GitHub Actions run [50294291911](https://github.com/ifrahsiddiqui310/AI-Career-Recommendation/actions/runs/50294291911) passed clean `npm ci`, audit, lint, typecheck, unit/API tests, data validation, production builds, the 135.91 KiB landing-route budget check, and all 28 Playwright browser tests.
 - Current local lint, workspace typechecks, tests, and data validation pass.
+- For the free-hosting update, the Render YAML parsed and passed assertions for the Free API plan, Render-provided port, private database URI, generated JWT secret, and unchanged static-site service. Lint, typecheck, tests, data validation, and the API build passed.
+- The frontend build could not run locally because Windows Application Control blocked Rollup's native module. No live Atlas URI or hosted service was used, so database connectivity and hosted cookie behavior remain unverified.
 
 ## Validation still blocked or outstanding
 
