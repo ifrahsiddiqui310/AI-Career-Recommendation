@@ -23,36 +23,34 @@ const recommendation = {
   },
   engineVersion: '1.0.0',
   dataVersion: 'phase4-test',
-  results: careers
-    .slice(0, 3)
-    .map(
-      (career: {
-        slug: string;
-        title: string;
-        requirements: {
-          skillId: string;
-          requiredLevel: number;
-          tier: 'core' | 'important' | 'bonus';
-        }[];
-      }) => ({
-        careerSlug: career.slug,
-        title: career.title,
-        matchPercent: 32,
-        projectedPercent: 58,
-        deltaPercent: 26,
-        confidence: 'low',
-        strengths: [],
-        partial: [],
-        gaps: career.requirements.map((item) => ({
-          skillId: item.skillId,
-          level: 0,
-          required: item.requiredLevel,
-          tier: item.tier,
-        })),
-        gateApplied: true,
-        nextBestActions: [],
-      }),
-    ),
+  results: careers.slice(0, 3).map(
+    (career: {
+      slug: string;
+      title: string;
+      requirements: {
+        skillId: string;
+        requiredLevel: number;
+        tier: 'core' | 'important' | 'bonus';
+      }[];
+    }) => ({
+      careerSlug: career.slug,
+      title: career.title,
+      matchPercent: 32,
+      projectedPercent: 58,
+      deltaPercent: 26,
+      confidence: 'low',
+      strengths: [],
+      partial: [],
+      gaps: career.requirements.map((item) => ({
+        skillId: item.skillId,
+        level: 0,
+        required: item.requiredLevel,
+        tier: item.tier,
+      })),
+      gateApplied: true,
+      nextBestActions: [],
+    }),
+  ),
 };
 
 async function mockCatalogue(page: Page, semanticSkills = false) {
@@ -78,14 +76,12 @@ async function mockCatalogue(page: Page, semanticSkills = false) {
     if (pathname.endsWith('/recommendations/simulate'))
       return route.fulfill({
         json: {
-          deltas: careers
-            .slice(0, 3)
-            .map((career: { slug: string }) => ({
-              careerSlug: career.slug,
-              beforePercent: 32,
-              afterPercent: 40,
-              deltaPercent: 8,
-            })),
+          deltas: careers.slice(0, 3).map((career: { slug: string }) => ({
+            careerSlug: career.slug,
+            beforePercent: 32,
+            afterPercent: 40,
+            deltaPercent: 8,
+          })),
         },
       });
     if (pathname.endsWith(`/recommendations/${recommendationId}/explain`))
@@ -301,7 +297,7 @@ test.describe('student page accessibility', () => {
   test('results error is announced accessibly', async ({ page }) => {
     await mockCatalogue(page);
     await page.goto('/results/ffffffffffffffffffffffff');
-    await expect(page.getByRole('alert')).toContainText('We couldn’t load your results.');
+    await expect(page.getByRole('alert')).toContainText("We couldn't load your results.");
     const results = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'])
       .analyze();
