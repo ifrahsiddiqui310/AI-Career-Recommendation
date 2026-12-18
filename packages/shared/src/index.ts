@@ -11,6 +11,7 @@ export const CourseSeedSchema = z
     kind: CourseKind,
     placementVerified: z.boolean(),
     needsReview: z.boolean().optional(),
+    description: z.string().optional(),
   })
   .strict();
 export const ProgramSeedSchema = z

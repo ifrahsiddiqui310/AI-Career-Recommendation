@@ -7,9 +7,23 @@ import { config } from '../src/config.js';
 import { createApp } from '../src/app.js';
 import { containsOnlyEngineNumbers } from '../src/routes/intelligence.js';
 import { buildTemplateExplanation } from '../src/routes/intelligence.js';
-import { ConfigSchema, ExplanationSchema } from '@tracepath/shared';
+import { readdirSync, readFileSync } from 'node:fs';
+import { ConfigSchema, ExplanationSchema, ProgramSeedSchema } from '@tracepath/shared';
 import type { AuthUser, DataRepository, JsonRecord, ProfileRecord } from '../src/types.js';
 import type { DegreeFitDataset, EngineDataset, StudentInput } from '@tracepath/engine';
+
+describe('seed programs', () => {
+  it('match the schema the web app uses to read /programs', () => {
+    const directory = new URL('../../../data/seed/programs/', import.meta.url);
+    const files = readdirSync(directory).filter((file) => file.endsWith('.json'));
+    expect(files.length).toBeGreaterThan(0);
+    for (const file of files) {
+      const program: unknown = JSON.parse(readFileSync(new URL(file, directory), 'utf8'));
+      const result = ProgramSeedSchema.safeParse(program);
+      expect(result.success, `${file}: ${result.error?.message ?? ''}`).toBe(true);
+    }
+  });
+});
 
 describe('configuration schema', () => {
   it('applies feature-flag defaults before parsing string values', () => {
