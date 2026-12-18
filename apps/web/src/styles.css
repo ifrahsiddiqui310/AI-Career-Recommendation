@@ -187,12 +187,13 @@ code, .mono, time { font-family: "JetBrains Mono Variable", monospace; font-size
 .page-intro { padding: 52px 0 36px; }
 .page-intro h1 { max-width: 15ch; margin-bottom: 16px; }
 .page-intro p { color: var(--ink-2); font-size: var(--step-1); }
+.stepper-fragment { display: flex; flex: 0 0 auto; align-items: center; }
 .stepper { display: flex; align-items: center; gap: 0; margin: 12px 0 40px; overflow-x: auto; }
-.stepper-item { display: flex; align-items: center; white-space: nowrap; gap: 10px; color: var(--ink-3); }
+.stepper-item { display: flex; flex: 0 0 auto; align-items: center; white-space: nowrap; gap: 10px; color: var(--ink-3); }
 .stepper-item strong { font-family: "JetBrains Mono Variable", monospace; font-weight: 400; }
 .stepper-item[aria-current="step"] { color: var(--board); }
 .stepper-item.done { color: var(--ink-2); }
-.stepper-line { width: clamp(22px, 6vw, 74px); height: 1px; background: var(--rule); margin: 0 12px; flex: 0 0 auto; }
+.stepper-line { display: block; width: clamp(22px, 6vw, 74px); height: 1px; background: var(--rule); margin: 0 12px; flex: 0 0 auto; }
 .stepper-item.done + .stepper-line { background: var(--copper); }
 .step-content { min-height: 330px; }
 .intake-layout { display: grid; grid-template-columns: minmax(0, 7fr) minmax(240px, 5fr); gap: 44px; }
@@ -402,8 +403,10 @@ input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--board); 
   .section { padding: 34px 0; }
   .page-intro { padding-top: 38px; }
   .stepper { margin-bottom: 26px; }
-  .stepper-line { width: 20px; margin-inline: 7px; }
-  .stepper-item { gap: 5px; font-size: 0.78rem; }
+  .stepper { overflow: visible; }
+  .stepper-fragment { flex: 1 1 0; justify-content: center; min-width: 0; }
+  .stepper-line { display: none; }
+  .stepper-item { flex-direction: column; gap: 2px; text-align: center; white-space: normal; font-size: 0.78rem; }
   .step-content { min-height: 280px; }
   .intake-actions { display: none; }
   .sticky-actions { display: flex; position: sticky; bottom: 0; z-index: 5; background: var(--paper); border-top: 1px solid var(--rule); padding: 10px 0 max(10px, env(safe-area-inset-bottom)); justify-content: space-between; gap: 12px; }

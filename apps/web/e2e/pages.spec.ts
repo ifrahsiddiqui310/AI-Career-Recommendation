@@ -104,6 +104,28 @@ test.describe("student page accessibility", () => {
   });
 });
 
+test("intake steps stay aligned without overlapping at narrow and desktop widths", async ({ page }) => {
+  await mockCatalogue(page);
+  await page.goto("/start");
+  await expect(page.getByRole("heading", { name: "Build a picture from what you know." })).toBeVisible();
+
+  for (const width of [320, 768, 813, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    const steps = await page.getByRole("navigation", { name: "Intake steps" }).locator(".stepper-item").evaluateAll((items) =>
+      items.map((item) => {
+        const rect = item.getBoundingClientRect();
+        return { left: rect.left, top: rect.top, right: rect.right };
+      }),
+    );
+
+    expect(steps).toHaveLength(4);
+    expect(Math.max(...steps.map((step) => step.top)) - Math.min(...steps.map((step) => step.top))).toBeLessThan(1);
+    for (let index = 1; index < steps.length; index += 1) {
+      expect(steps[index].left).toBeGreaterThanOrEqual(steps[index - 1].right);
+    }
+  }
+});
+
 test.describe("responsive screenshots", () => {
   for (const width of [320, 768, 1440]) {
     for (const colorScheme of ["light", "dark"] as const) {
