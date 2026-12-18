@@ -30,10 +30,15 @@ function validateAgainstDataset(
     );
   }
   const courses = new Set(dataset.program.courses.map((course) => toCourseId(course.title)));
-  const skills = new Set(dataset.skills.map((skill) => skill.id));
-  const unknownCourse = [...Object.keys(input.courseStatus), ...input.selectedElectives].find(
-    (id) => !courses.has(id),
+  // Elective pools list options that are not always repeated in the semester roadmap,
+  // and the intake form offers them, so a selected elective may come from either list.
+  const electives = new Set(
+    dataset.program.electivePools.flatMap((pool) => pool.courses.map(toCourseId)),
   );
+  const skills = new Set(dataset.skills.map((skill) => skill.id));
+  const unknownCourse =
+    Object.keys(input.courseStatus).find((id) => !courses.has(id)) ??
+    input.selectedElectives.find((id) => !courses.has(id) && !electives.has(id));
   if (unknownCourse)
     throw new HttpError(
       400,

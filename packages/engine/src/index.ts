@@ -403,10 +403,17 @@ export function recommend(student: StudentInput, dataset: EngineDataset): Engine
   const courseIds = new Set(dataset.program.courses.map((course) => courseId(course.title)));
   for (const id of [
     ...Object.keys(student.courseStatus),
-    ...student.selectedElectives,
     ...Object.keys(student.gradeBand ?? {}),
   ]) {
     if (!courseIds.has(id)) throw new Error(`Unknown course ID: ${id}`);
+  }
+  // A selected elective may be listed only in an elective pool. It is accepted, but it only
+  // affects scores once it also appears as a roadmap course with skill mappings.
+  const poolIds = new Set(
+    dataset.program.electivePools.flatMap((pool) => pool.courses.map(courseId)),
+  );
+  for (const id of student.selectedElectives) {
+    if (!courseIds.has(id) && !poolIds.has(id)) throw new Error(`Unknown course ID: ${id}`);
   }
   const skillIds = new Set(dataset.skills.map((skill) => skill.id));
   for (const entry of student.selfSkills) {

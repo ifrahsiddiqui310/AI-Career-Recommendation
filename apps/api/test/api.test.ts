@@ -248,6 +248,33 @@ describe('Tracepath API Phase 2', () => {
     });
   });
 
+  it('accepts electives chosen from a pool that the semester roadmap does not repeat', async () => {
+    const { app, repository } = createHarness();
+    repository.engineDataset.program.electivePools = [
+      { name: 'Technical electives', pickCount: 1, courses: ['Edge AI'] },
+    ];
+    const student = {
+      programSlug: 'bs-embedded-systems',
+      currentSemester: 1,
+      courseStatus: {},
+      selfSkills: [],
+    };
+    await request(app)
+      .post('/api/v1/recommendations')
+      .send({ ...student, selectedElectives: ['edge-ai'] })
+      .expect(201);
+    const unknown = await request(app)
+      .post('/api/v1/recommendations')
+      .send({ ...student, selectedElectives: ['not-offered'] })
+      .expect(400);
+    expect(unknown.body.error.code).toBe('UNKNOWN_COURSE');
+    const unknownStatus = await request(app)
+      .post('/api/v1/recommendations')
+      .send({ ...student, selectedElectives: [], courseStatus: { 'edge-ai': 'completed' } })
+      .expect(400);
+    expect(unknownStatus.body.error.code).toBe('UNKNOWN_COURSE');
+  });
+
   it('serves non-official course ideas without adding them to roadmaps or recommendation scores', async () => {
     const { app, repository } = createHarness();
     const student = {
