@@ -8,7 +8,7 @@
 - Added architecture and data-model diagrams, API summary, demo script, user guide, deployment instructions, and limitations in the delivery pack.
 - Added an evaluation export command that omits feedback comments and recommendation identifiers.
 - Replaced the legacy Zod-to-JSON-Schema adapter with Zod 4's native JSON Schema conversion and migrated enum records and transformed feature-flag defaults.
-- Added route-level lazy loading and an accessible page-loading status. A Vite-manifest check in CI measures and enforces the 180 KiB gzipped JavaScript budget for the landing route; the measured total is 133.99 KiB.
+- Added route-level lazy loading and an accessible page-loading status. A Vite-manifest check in CI measures and enforces the 180 KiB gzipped JavaScript budget for the landing route; the latest measured total is 135.91 KiB.
 - Corrected ESLint's global ignores so generated `dist` output is not linted.
 - Clarified that the web and API should use same-site sibling subdomains, or a tested same-origin proxy, for `SameSite=Lax` session cookies.
 - Added password-confirmed account deletion that removes account-owned profiles, recommendation snapshots, linked feedback, admin audit records, and the current browser's anonymous profile. New recommendations created in an authenticated session are account-owned and inaccessible from other sessions.
@@ -24,12 +24,13 @@
 - Data validation passed: 63 skills, 40 course mappings, 20 careers, 12 programs, and 48 non-official course ideas.
 - API production compilation passed.
 - Dependency audit reported zero vulnerabilities, including the production-only audit.
-- GitHub Actions run [50290522423](https://github.com/ifrahsiddiqui310/AI-Career-Recommendation/actions/runs/50290522423) passed clean `npm ci`, audit, lint, typecheck, unit/API tests, data validation, production builds, the 133.99 KiB landing-route budget check, and all 27 Playwright browser tests.
+- GitHub Actions run [50294291911](https://github.com/ifrahsiddiqui310/AI-Career-Recommendation/actions/runs/50294291911) passed clean `npm ci`, audit, lint, typecheck, unit/API tests, data validation, production builds, the 135.91 KiB landing-route budget check, and all 28 Playwright browser tests.
 - Current local lint, workspace typechecks, tests, and data validation pass.
 
 ## Validation still blocked or outstanding
 
 - Local Windows clean-install/build attempts are limited by running development processes and Application Control blocking Rollup's native module. Do not stop the owner's processes; use the Linux CI build for release verification.
+- The new Playwright account lifecycle test passed in Linux CI; the local Windows browser suite cannot start because the same Application Control policy blocks Rollup.
 - The already-running Vite preview still serves its pre-upgrade Zod prebundle and reports that `prefault` is unavailable. Direct Zod 4 runtime checks and API tests pass; the existing dev process was left running. Restart the preview after a clean dependency install before using it.
 - Lighthouse, API p95, and coverage-threshold measurements remain outstanding.
 - No live Atlas database was available, so seeding against production, API health checks against Atlas, administrator bootstrap, and browser smoke checks remain undone.
