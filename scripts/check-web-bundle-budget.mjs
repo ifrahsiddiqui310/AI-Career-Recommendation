@@ -7,10 +7,17 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(root, 'apps', 'web', 'dist');
 const manifest = JSON.parse(await readFile(path.join(dist, '.vite', 'manifest.json'), 'utf8'));
 const entries = Object.entries(manifest);
-const mainEntry = entries.find(([, asset]) => asset.src === 'src/main.tsx' && asset.isEntry);
-const landingPage = entries.find(
-  ([key, asset]) => asset.src === 'src/pages/catalogue.tsx' || key.endsWith('/pages/catalogue.tsx'),
-);
+const mainEntry =
+  entries.find(([key]) => key === 'index.html') ??
+  entries.find(([, asset]) => asset.src === 'src/main.tsx' && asset.isEntry);
+const landingPage = entries.find(([key, asset]) => {
+  const source = (asset.src ?? key).replaceAll('\\', '/');
+  return (
+    asset.name === 'catalogue' ||
+    source.endsWith('/src/pages/catalogue.tsx') ||
+    source === 'src/pages/catalogue.tsx'
+  );
+});
 
 if (!mainEntry || !landingPage) {
   throw new Error(
