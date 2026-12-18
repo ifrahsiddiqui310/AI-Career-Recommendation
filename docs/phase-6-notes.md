@@ -81,7 +81,7 @@ Through https://tracepath-plum.vercel.app: SPA home and deep links return 200; `
 
 ### Trade-offs and known gaps
 
-- Catalogue responses carry `Cache-Control: public, max-age=300, stale-while-revalidate=600`, so Vercel's edge can serve pre-seed or pre-edit catalogue data for up to about 15 minutes after a reseed or admin change.
+- Catalogue responses were `public, max-age=300, stale-while-revalidate=600`. After going live, Vercel's edge kept serving the empty pre-seed program list (`X-Vercel-Cache: STALE`), so the intake page showed no degrees. They are now `private, max-age=60`: browsers cache briefly, and the shared edge does not cache them at all. The trade-off is that every visitor's first catalogue request goes to Railway.
 - With `TRUST_PROXY_HOPS=2`, a client calling the Railway URL directly can choose its own rate-limit key by forging one `X-Forwarded-For` entry. Origin checks and authentication are unaffected. Closing this needs a shared-secret header from Vercel or a private Railway endpoint.
 - Vercel preview deployments use other origins and are rejected by the API until they are added to `WEB_ORIGIN`.
 - The administrator account has not been bootstrapped; that needs the owner's credentials (see the deployment guide).

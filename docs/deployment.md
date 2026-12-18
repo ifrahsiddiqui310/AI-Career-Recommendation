@@ -44,7 +44,7 @@ These run inside Railway's private network, through `railway ssh` (which needs a
   `mongosh -u "$MONGO_INITDB_ROOT_USERNAME" -p "$MONGO_INITDB_ROOT_PASSWORD" --authenticationDatabase admin --eval "db.getSiblingDB('tracepath').createUser({user:'tracepath_app',pwd:'<password from MONGODB_URI>',roles:[{role:'readWrite',db:'tracepath'}]})"`
 - **Seed the catalogue** (on `tracepath-api`): `node scripts/seed.mjs`. Seeding replaces catalogue records wholesale, including any review-status edits made in the admin console, so it is run deliberately and never as part of each deploy.
 - **Bootstrap the administrator** (on `tracepath-api`): set `ADMIN_EMAIL`, `ADMIN_NAME` and `ADMIN_PASSWORD` in the shell only, then run `node apps/api/dist/scripts/create-admin.js` (locally: `npm run admin:create`). Public administrator registration stays disabled.
-- **After reseeding or admin edits**, expect cached catalogue responses at the Vercel edge for up to about 15 minutes (`max-age=300, stale-while-revalidate=600`).
+- **After reseeding or admin edits**, browsers may show the previous catalogue for up to 60 seconds. Catalogue responses are `private, max-age=60`, so Vercel's edge never stores them.
 - **Redeploy.** API: `railway up --service tracepath-api`. Web: `vercel deploy --prod`. If the Railway domain ever changes, update the `/api/:path*` destination in `vercel.json` (Vercel rewrites cannot read environment variables).
 
 ### Railway Free and Vercel Hobby limitations

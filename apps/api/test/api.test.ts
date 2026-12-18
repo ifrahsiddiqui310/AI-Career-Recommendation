@@ -222,7 +222,7 @@ describe('Tracepath API Phase 2', () => {
     const { app } = createHarness();
     const response = await request(app).get('/api/v1/programs').expect(200);
     expect(response.body).toHaveLength(1);
-    expect(response.headers['cache-control']).toContain('max-age=300');
+    expect(response.headers['cache-control']).toBe('private, max-age=60');
     expect(response.headers['x-request-id']).toBeTruthy();
     await request(app).get('/api/v1/programs/bs-embedded-systems').expect(200);
     await request(app).get('/api/v1/careers/embedded-firmware-engineer').expect(200);
