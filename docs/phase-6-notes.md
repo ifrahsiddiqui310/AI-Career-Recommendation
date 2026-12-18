@@ -1,5 +1,12 @@
 # Phase 6 notes — Hardening, evaluation, deployment, and delivery
 
+## Current hosting decision and status
+
+- The selected target is Railway Free for the API and MongoDB, with Vercel Hobby for the frontend. The current Railway workspace is a temporary Trial ($5 or 30 days); the user approved using it without a card or paid upgrade. The earlier Render Free blueprint remains as historical configuration.
+- Added Vercel's supported `vercel.json` config and `proxy.ts` routing middleware so `/api/*` stays same-origin in the browser while forwarding to Railway. `RAILWAY_API_ORIGIN` is validated as an HTTPS origin.
+- Atlas remains unchanged; the user deferred migrating its records. Its currently listed database user has broad `atlasAdmin` access and must not be used by the app or a future migration.
+- No Railway or Vercel service has been created, no data has been migrated, and hosted connectivity, cookies, backups, and recovery remain unverified. Keep deployment on the no-paid-services path; do not add a card, expose MongoDB publicly, or upgrade.
+
 ## Prepared
 
 - Added a Render blueprint for the static web service and Node API, with an API health path and production configuration.
@@ -15,7 +22,7 @@
 - Added profile-page sign-up, sign-in, and self-service account deletion controls.
 - Documented that pre-existing anonymous recommendation snapshots remain bearer-ID controlled and expire within 30 days; account deletion cannot retroactively associate or delete them. The current-device intake draft remains local browser data and is not server-side account data.
 - Updated the deployment checklist with the account-erasure contract and target-environment verification steps.
-- Changed the Render API blueprint to the Free plan and removed its fixed `PORT` override so Render's runtime `PORT` is used; the API binds to `0.0.0.0`. Documented Atlas M0/Render Free setup, private environment variables, GitHub deployment steps, and free-tier limitations.
+- Earlier deployment preparation changed the Render API blueprint to the Free plan and removed its fixed `PORT` override so Render's runtime `PORT` is used; the API binds to `0.0.0.0`. The current deployment guide documents Railway Free/Vercel Hobby instead.
 
 ## Validation completed
 
@@ -28,7 +35,9 @@
 - GitHub Actions run [50294291911](https://github.com/ifrahsiddiqui310/AI-Career-Recommendation/actions/runs/50294291911) passed clean `npm ci`, audit, lint, typecheck, unit/API tests, data validation, production builds, the 135.91 KiB landing-route budget check, and all 28 Playwright browser tests.
 - Current local lint, workspace typechecks, tests, and data validation pass.
 - For the free-hosting update, the Render YAML parsed and passed assertions for the Free API plan, Render-provided port, private database URI, generated JWT secret, and unchanged static-site service. Lint, typecheck, tests, data validation, and the API build passed.
-- The frontend build could not run locally because Windows Application Control blocked Rollup's native module. No live Atlas URI or hosted service was used, so database connectivity and hosted cookie behavior remain unverified.
+- For the Railway/Vercel configuration, lint, typecheck, all root/engine/API tests, and data validation passed. The focused Vercel proxy tests confirm same-origin routing and forwarding of paths, query strings, cookies, request bodies, and response cookies.
+- The Vercel frontend build command was attempted locally; shared compiled successfully, but Windows Application Control blocked Rollup's native module. The proxy TypeScript check passed. Run the Vercel build in its Linux deployment environment before considering the frontend build verified.
+- No live Atlas URI or hosted service was used, so database connectivity and hosted cookie behavior remain unverified.
 
 ## Validation still blocked or outstanding
 
@@ -36,13 +45,13 @@
 - The new Playwright account lifecycle test passed in Linux CI; the local Windows browser suite cannot start because the same Application Control policy blocks Rollup.
 - The already-running Vite preview still serves its pre-upgrade Zod prebundle and reports that `prefault` is unavailable. Direct Zod 4 runtime checks and API tests pass; the existing dev process was left running. Restart the preview after a clean dependency install before using it.
 - Lighthouse, API p95, and coverage-threshold measurements remain outstanding.
-- No live Atlas database was available, so seeding against production, API health checks against Atlas, administrator bootstrap, and browser smoke checks remain undone.
+- No live Atlas or Railway connection was used, so migration, seeding, Railway API health checks, administrator bootstrap, and hosted browser smoke checks remain undone.
 - No production deployment or release tag has been made. The implementation changes are tracked on the `main` branch.
 
 ## Remaining release blockers
 
-- The owner must configure Atlas, Render environment values, the rotated NVIDIA key (if enabling AI), initial administrator access, backups, monitoring, and recovery procedures. Never paste production secrets into source files or chat.
+- The owner must configure Railway/Vercel environment values, a least-privilege Railway MongoDB application user, the rotated NVIDIA key (if enabling AI), initial administrator access, backups, monitoring, and recovery procedures. Never paste production secrets into source files or chat.
 - The data still contains roadmap gaps and draft/unreviewed mappings and career evidence. Faculty or senior-student review and student evaluation have not occurred; the human-ranking fixture has no entries.
-- Account deletion and ownership semantics are implemented in the API and profile page, but the cascade still needs a hosted Atlas smoke test.
-- Confirm cookie behavior on the chosen production domains, pass the enforced landing-route bundle budget, measure Lighthouse/API performance, and run production browser/accessibility smoke tests before public release.
+- Account deletion and ownership semantics are implemented in the API and profile page, but the cascade still needs a hosted database smoke test.
+- Confirm same-origin cookie behavior through the Vercel proxy, pass the enforced landing-route bundle budget, measure Lighthouse/API performance, and run production browser/accessibility smoke tests before public release.
 - Deployment acceptance remains open until the external setup and release checks above are complete.
