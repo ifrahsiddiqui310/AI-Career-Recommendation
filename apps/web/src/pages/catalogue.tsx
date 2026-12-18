@@ -22,6 +22,13 @@ export function LandingPage() {
     queryKey: ['careers'],
     queryFn: async () => (await import('../lib/api.js')).getCareers(),
   });
+  const programsQuery = useQuery({ queryKey: ['programs'], queryFn: getPrograms });
+  const programs = programsQuery.data ?? [];
+  const departmentCount = new Set(
+    programs.map((program) => program.department?.slug).filter(Boolean),
+  ).size;
+  const courseCount = programs.reduce((total, program) => total + program.courses.length, 0);
+  const pad = (value: number) => String(value).padStart(2, '0');
   return (
     <>
       <section className="hero container">
@@ -44,17 +51,19 @@ export function LandingPage() {
                 Explore programs
               </Link>
             </div>
-            <div className="hero-meta mono-label">
-              <span>
-                <strong>08</strong> semesters
-              </span>
-              <span>
-                <strong>142</strong> credit hours
-              </span>
-              <span>
-                <strong>BSES</strong> seed roadmap
-              </span>
-            </div>
+            {programs.length > 0 && (
+              <div className="hero-meta mono-label">
+                <span>
+                  <strong>{pad(programs.length)}</strong> UOL degrees
+                </span>
+                <span>
+                  <strong>{pad(departmentCount)}</strong> departments
+                </span>
+                <span>
+                  <strong>{courseCount}</strong> roadmap courses
+                </span>
+              </div>
+            )}
           </div>
           <div className="hero-visual">
             <TraceMap
@@ -63,7 +72,7 @@ export function LandingPage() {
                 .map(({ slug, title }) => ({ slug, title }))}
             />
             <div className="hero-visual-caption small">
-              <span>One degree. Many routes.</span>
+              <span>Every degree. Many routes.</span>
               <span className="mono-label">
                 01 / {String(Math.min(3, careersQuery.data?.length ?? 0)).padStart(2, '0')}
               </span>
@@ -135,10 +144,22 @@ export function LandingPage() {
           <div className="col-5 bordered">
             <p className="mono-label">ROADMAP SOURCE</p>
             <p>
-              The BS Embedded Systems roadmap is a partial seed from UOL’s official program page.
-              Unread credits and placements are marked for review.
+              {programs.length > 0
+                ? `All ${programs.length} degree roadmaps`
+                : 'Every degree roadmap'}{' '}
+              come from UOL’s official program pages. Credits and placements that could not be
+              confirmed are marked for review.
             </p>
-            <Link to="/programs/bs-embedded-systems">Inspect the BSES roadmap →</Link>
+            {programs.length > 0 && (
+              <ul className="small">
+                {programs.map((program) => (
+                  <li key={program.slug}>
+                    <Link to={`/programs/${program.slug}`}>{program.name}</Link>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <Link to="/programs">Browse all degree roadmaps →</Link>
           </div>
         </div>
       </section>
