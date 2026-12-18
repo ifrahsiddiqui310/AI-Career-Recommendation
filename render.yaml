@@ -3,7 +3,7 @@ services:
     name: tracepath-api
     runtime: node
     plan: starter
-    buildCommand: npm install && npm run build --workspace @tracepath/shared && npm run build --workspace @tracepath/engine && npm run build --workspace @tracepath/api
+    buildCommand: npm ci && npm run build --workspace @tracepath/shared && npm run build --workspace @tracepath/engine && npm run build --workspace @tracepath/api
     startCommand: npm run start --workspace @tracepath/api
     healthCheckPath: /api/v1/health
     envVars:
@@ -34,7 +34,7 @@ services:
   - type: web
     name: tracepath-web
     runtime: static
-    buildCommand: npm install && npm run build --workspace @tracepath/web
+    buildCommand: npm ci && npm run build --workspace @tracepath/web
     staticPublishPath: apps/web/dist
     envVars:
       - key: VITE_API_BASE

@@ -6,7 +6,7 @@
 
 1. Create a MongoDB Atlas database and a database user with access only to the Tracepath database. Allow network access from the API host and set `MONGODB_URI` as a private API environment variable.
 2. Create the Render services from the blueprint. The API builds shared and engine packages before compiling the API. Its health path is `/api/v1/health`.
-3. Copy the deployed static-site origin into the API's `WEB_ORIGIN` value. Set `VITE_API_BASE` on the static service to the API origin plus `/api/v1`, then redeploy the static service because Vite embeds this value at build time.
+3. Use a custom domain with the web app and API on sibling subdomains (for example, `app.example.com` and `api.example.com`). The session cookie uses `SameSite=Lax`; unrelated hosting domains may be treated as cross-site by browsers and break cookie-backed authentication. If sibling subdomains are not available, configure a same-origin reverse proxy or validate an alternative cookie policy in real browsers before release. Copy the web origin into the API's `WEB_ORIGIN` value. Set `VITE_API_BASE` on the static service to the API origin plus `/api/v1`, then redeploy the static service because Vite embeds this value at build time.
 4. Render generates `JWT_SECRET`. Keep it private. `NVIDIA_API_KEY` is optional; LLM features are disabled in the blueprint. Set `LLM_MODEL` and enable each relevant flag only after reviewing provider settings and testing the fallback path.
 5. Bootstrap the first administrator in a trusted environment with `ADMIN_EMAIL`, `ADMIN_NAME`, `ADMIN_PASSWORD`, and `MONGODB_URI`, then run `npm run admin:create`. Do not enable public administrator registration.
 6. Run the seed command once from a trusted environment pointed at the Atlas database. Verify `/api/v1/health`, the API docs, and browser origin configuration before sharing the URL.
@@ -20,8 +20,9 @@
 - Seed and inspect the completeness dashboard. Do not mark unverified data reviewed to clear warnings.
 - Run the repository CI and browser accessibility suite from a Node 22 environment.
 - Verify secure, HTTP-only session cookies, CORS, API rate limits, admin bootstrap, backup policy, and recovery procedure.
+- Do not claim account-erasure support until account deletion and the ownership/deletion policy for recommendation snapshots are implemented and tested.
 - Set up hosting-provider alerts and log retention. Sentry or equivalent error tracking is not configured in this repository yet.
 
 ## Local production build
 
-Use Node.js 22 or newer, install workspaces with `npm install`, build shared and engine before API, then build the web workspace. Set the API environment values from `.env.example`; configure `VITE_API_BASE` to the deployed API path at web build time. For local development, Docker Compose starts MongoDB only; the app processes run through `npm run dev`.
+Use Node.js 22 or newer, install the locked workspaces with `npm ci`, build shared and engine before API, then build the web workspace. Set the API environment values from `.env.example`; configure `VITE_API_BASE` to the deployed API path at web build time. For local development, Docker Compose starts MongoDB only; the app processes run through `npm run dev`.

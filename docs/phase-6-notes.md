@@ -2,25 +2,39 @@
 
 ## Prepared
 
-- Added a Render blueprint for a static web service and Node API, including API health checks, production flags, and non-synchronized secret/config values.
-- Added the API production start command and trusted one reverse proxy in production so rate limiting can use the forwarded client address on Render.
-- Added architecture and data-model diagrams, API summary, demo script, user guide, deployment instructions, and limitations in `docs/delivery-pack.md` and `docs/deployment.md`.
-- Added `docs/open-data-items.md` as a complete snapshot of the generated seed completeness report. It lists the current per-program course gaps and all draft skill mappings and career evidence items.
-- Added an evaluation export command. It writes feedback without recommendation IDs or comments and compares deterministic fixture rankings with anonymized human rank entries, reporting top-1, top-3, and Kendall's tau when reviews exist.
-- Added the high/critical dependency audit to CI.
+- Added a Render blueprint for the static web service and Node API, with an API health path and production configuration.
+- Switched CI and Render builds to `npm ci`; CI now includes the production build.
+- Added API production start support and trusted one reverse proxy in production for Render rate limiting.
+- Added architecture and data-model diagrams, API summary, demo script, user guide, deployment instructions, and limitations in the delivery pack.
+- Added an evaluation export command that omits feedback comments and recommendation identifiers.
+- Replaced the legacy Zod-to-JSON-Schema adapter with Zod 4's native JSON Schema conversion and migrated enum records and transformed feature-flag defaults.
+- Added route-level lazy loading and an accessible page-loading status. Landing-route bundle size still needs a production measurement against the 180 KB gzip budget.
+- Corrected ESLint's global ignores so generated `dist` output is not linted.
+- Clarified that the web and API should use same-site sibling subdomains, or a tested same-origin proxy, for `SameSite=Lax` session cookies.
+- Updated the deployment checklist to call out the still-unimplemented account-deletion behavior.
 
-## Static security review
+## Validation completed
 
-- The API uses Helmet with a restrictive script policy, explicit CORS origins, request-size and rate limits, cookie redaction in Pino, Zod boundary validation, origin checks for cookie-authenticated writes, and httpOnly/SameSite cookies set Secure in production.
-- Admin routes require authentication and the admin role; edit flows validate data and write audit records.
-- The evaluation exporter omits feedback comments and recommendation identifiers to reduce exported personal information.
-- The hosting template keeps database URI and web origin as manual environment values and generates a JWT secret. NVIDIA features default off.
-- No Sentry/error-tracking configuration or automated secret-scanning workflow is included. Enable GitHub secret scanning for the repository and configure PII scrubbing if error tracking is added.
+- ESLint passed.
+- TypeScript checks passed independently for shared, engine, API, and web workspaces. The root Turbo command could not spawn its child process in this Windows environment.
+- API tests passed: 18 tests. Engine tests passed: 20 tests. Root data/seeder tests passed: 6 tests.
+- Data validation passed: 63 skills, 40 course mappings, 20 careers, 12 programs, and 48 non-official course ideas.
+- API production compilation passed.
+- Dependency audit reported zero vulnerabilities, including the production-only audit.
+
+## Validation still blocked or outstanding
+
+- A clean `npm ci` collided with files held by already-running development processes. A regular install restored dependencies; do not stop those processes without the owner's direction.
+- The web production build could not load Rollup's Windows native module because the machine's Application Control policy blocked it. Playwright and the landing bundle budget therefore remain unverified after the dependency updates.
+- The already-running Vite preview still serves its pre-upgrade Zod prebundle and reports that `prefault` is unavailable. Direct Zod 4 runtime checks and API tests pass; the existing dev process was left running. Restart the preview after a clean dependency install before using it.
+- The generated OpenAPI document is covered by API tests, but a full local monorepo build could not run because Turbo could not spawn a child process.
+- No live Atlas database was available, so seeding against production, API health checks against Atlas, administrator bootstrap, and browser smoke checks remain undone.
+- No production deployment or release tag has been made. The implementation changes are tracked on the `main` branch.
 
 ## Remaining release blockers
 
-- This workspace has no `.git` metadata, so release tagging and remote deployment cannot be performed from here.
-- Node.js/npm are unavailable in the recorded environment. CI, `npm audit`, lint, typecheck, unit/API tests, browser tests, production builds, and Lighthouse/accessibility scores have not been executed during this phase. The Render blueprint and evaluation exporter have not been run.
-- Production hosting and MongoDB Atlas need owner credentials and service setup. No live URL, monitoring, backup, or restore check exists yet.
-- `docs/open-data-items.md` still includes unknown BSES roadmap details and unreviewed skills, mappings, and careers. Faculty/senior data review and student evaluation have not occurred; `human-rankings.csv` contains only its header.
-- Deployment acceptance therefore remains open. This phase records prepared work separately from externally dependent release tasks.
+- The owner must configure Atlas, Render environment values, the rotated NVIDIA key (if enabling AI), initial administrator access, backups, monitoring, and recovery procedures. Never paste production secrets into source files or chat.
+- The data still contains roadmap gaps and draft/unreviewed mappings and career evidence. Faculty or senior-student review and student evaluation have not occurred; the human-ranking fixture has no entries.
+- Account deletion is not implemented. Recommendation snapshots are not account-owned, so deletion semantics need to be decided before promising complete account erasure.
+- Confirm cookie behavior on the chosen production domains, measure the compressed landing-route JavaScript against the performance budget, and run production browser/accessibility smoke tests before public release.
+- Deployment acceptance remains open until the external setup and release checks above are complete.

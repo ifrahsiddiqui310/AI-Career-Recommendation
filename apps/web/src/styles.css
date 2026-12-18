@@ -124,7 +124,7 @@ code, .mono, time { font-family: "JetBrains Mono Variable", monospace; font-size
 .theme-toggle:hover, .icon-button:hover { background: var(--paper-2); }
 .site-footer { margin-top: 88px; border-top: 1px solid var(--rule); padding: 28px 0 40px; color: var(--ink-2); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
-.footer-links { display: flex; gap: 18px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
 .footer-links a { font-size: var(--step--1); }
 
 .section { padding: 48px 0; border-top: 1px solid var(--rule); }
@@ -358,6 +358,22 @@ input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--board); 
 .feedback-options label { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
 .explanation { margin: 16px 0; padding: 16px; border-left: 2px solid var(--copper); background: var(--paper-2); }
 .explanation h3 { margin-top: 12px; }
+.degree-fit-page .degree-fit-notice { max-width: 90ch; }
+.degree-fit-page .section-marker strong { color: var(--board); }
+.degree-ai-suggest { margin: 26px 0; padding: 18px 0; border-block: 1px solid var(--rule); display: grid; gap: 12px; }
+.degree-selected-skills, .degree-interest-list, .degree-suggestions { list-style: none; padding: 0; margin: 16px 0; }
+.degree-selected-skills li { display: grid; grid-template-columns: minmax(140px, 1fr) repeat(2, minmax(130px, 0.8fr)) auto; align-items: end; gap: 14px; padding: 14px 0; border-top: 1px solid var(--rule); }
+.degree-interest-list li, .degree-suggestions li { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 0; border-top: 1px solid var(--rule); }
+.degree-suggestions li > span { display: grid; gap: 4px; }
+.degree-interests-heading { margin-top: 42px; }
+.degree-fit-action { margin-top: 24px; }
+.degree-match-list { list-style: none; padding: 0; margin: 24px 0; }
+.degree-match-list > li { border-top: 1px solid var(--rule); padding: 24px 0; }
+.degree-match-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.degree-fit-score { font: 400 var(--step-3)/1 "Fraunces Variable", Georgia, serif; }
+.degree-match-list h3 { margin: 12px 0 6px; }
+.degree-match-list p { margin: 8px 0; }
+.degree-fit-page .interest-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .what-if-controls { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 14px; margin: 22px 0; }
 .simulation-results { margin-top: 20px; border-top: 1px solid var(--rule); padding-top: 16px; }
 .simulation-results ul { list-style: none; padding: 0; }
@@ -394,6 +410,8 @@ input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--board); 
   .what-if-controls { grid-template-columns: 1fr; }
   .admin-metrics { grid-template-columns: 1fr 1fr; }
   .suggestion-list li { align-items: flex-start; flex-direction: column; }
+  .degree-selected-skills li { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .degree-selected-skills li > strong { grid-column: 1 / -1; }
 }
 @media (max-width: 560px) {
   .container { width: calc(100% - 32px); }
@@ -414,6 +432,11 @@ input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--board); 
   .skill-choice { grid-template-columns: 1fr; gap: 8px; }
   .interest-row { grid-template-columns: 1fr 100px; }
   .interest-row .interest-weight { grid-column: 2; }
+  .degree-fit-page .interest-row { grid-template-columns: 1fr; }
+  .degree-fit-page .interest-row .interest-weight { grid-column: auto; }
+  .degree-selected-skills li { grid-template-columns: 1fr; align-items: start; }
+  .degree-selected-skills li > strong { grid-column: auto; }
+  .degree-interest-list li, .degree-suggestions li { align-items: flex-start; flex-direction: column; }
   .match-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
   .match-main { grid-column: span 2; }
   .result-columns { grid-template-columns: 1fr; gap: 18px; }

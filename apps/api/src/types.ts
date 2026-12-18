@@ -1,4 +1,4 @@
-import type { EngineDataset, StudentInput } from "@tracepath/engine";
+import type { DegreeFitDataset, EngineDataset, StudentInput } from '@tracepath/engine';
 
 export type JsonRecord = Record<string, unknown>;
 
@@ -6,7 +6,7 @@ export interface AuthUser {
   id: string;
   email: string;
   name: string;
-  role: "student" | "admin";
+  role: 'student' | 'admin';
   passwordHash?: string;
 }
 
@@ -31,7 +31,14 @@ export interface DataRepository {
   getCareer(slug: string): Promise<JsonRecord | null>;
   getDataVersion(): Promise<string | null>;
   getEngineDataset(programSlug: string): Promise<EngineDataset | null>;
-  createRecommendation(input: { profileSnapshot: StudentInput; engineVersion: string; dataVersion: string; results: unknown[]; expiresAt: Date }): Promise<string>;
+  getDegreeFitDataset(): Promise<DegreeFitDataset | null>;
+  createRecommendation(input: {
+    profileSnapshot: StudentInput;
+    engineVersion: string;
+    dataVersion: string;
+    results: unknown[];
+    expiresAt: Date;
+  }): Promise<string>;
   getRecommendation(id: string): Promise<JsonRecord | null>;
   deleteRecommendation(id: string): Promise<boolean>;
   findUserByEmail(email: string): Promise<AuthUser | null>;
@@ -40,6 +47,6 @@ export interface DataRepository {
   getProfile(owner: { userId?: string; anonymousToken?: string }): Promise<ProfileRecord | null>;
   saveProfile(
     owner: { userId?: string; anonymousToken?: string },
-    profile: Omit<ProfileRecord, "id" | "updatedAt" | "userId" | "anonymousToken">,
+    profile: Omit<ProfileRecord, 'id' | 'updatedAt' | 'userId' | 'anonymousToken'>,
   ): Promise<ProfileRecord>;
 }

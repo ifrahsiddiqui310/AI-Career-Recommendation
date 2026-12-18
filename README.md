@@ -4,7 +4,7 @@ Tracepath is a degree-aware career mapping app for University of Lahore students
 
 ## Current build
 
-The student-facing experience includes the landing page, four-step intake with a local draft, roadmap explorer, results, career details, compare, method, profile, what-if simulator, and feedback. The internal design route is `/design`.
+The student-facing experience includes the landing page, four-step intake with a local draft, roadmap explorer, results, career details, compare, method, profile, what-if simulator, feedback, and an exploratory degree-fit page at `/degree-fit`. Degree-fit rankings use deterministic curriculum alignment; optional AI only suggests catalogue skills after free-text input, and students must confirm suggestions. The internal design route is `/design`.
 
 ## Local development
 
