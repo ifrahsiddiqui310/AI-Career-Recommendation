@@ -26,7 +26,7 @@
     "seed": "node scripts/seed.mjs",
     "admin:create": "tsx apps/api/src/scripts/create-admin.ts",
     "format": "prettier --write .",
-    "prepare": "husky"
+    "prepare": "husky || true"
   },
   "devDependencies": {
     "@eslint/js": "^9.0.0",
