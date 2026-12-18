@@ -184,6 +184,7 @@ code, .mono, time { font-family: "JetBrains Mono Variable", monospace; font-size
 .feature-list li { border-top: 1px solid var(--rule); padding: 14px 0; display: grid; grid-template-columns: 42px 1fr; gap: 12px; }
 .feature-list li:first-child { border-top: 0; }
 .feature-list .num { color: var(--copper); font-family: "JetBrains Mono Variable", monospace; }
+.feature-list .course-idea-label { color: var(--ink-2); }
 .page-intro { padding: 52px 0 36px; }
 .page-intro h1 { max-width: 15ch; margin-bottom: 16px; }
 .page-intro p { color: var(--ink-2); font-size: var(--step-1); }

@@ -12,10 +12,34 @@
   "level": "BS",
   "durationSemesters": 8,
   "totalCreditHours": 138,
-  "sourceUrl": "https://dce.uol.edu.pk/",
-  "verifiedAt": "2026-12-17",
+  "sourceUrl": "https://dce.uol.edu.pk/course/bachelor-of-science-in-computer-engineering/",
+  "verifiedAt": "2026-12-18",
   "dataConfidence": "partial",
   "courses": [
+    {
+      "title": "Calculus and Analytical Geometry",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Islamic Studies",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Information and Communications Technologies",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
     {
       "title": "Applied Physics",
       "semester": 1,
@@ -25,73 +49,49 @@
       "needsReview": false
     },
     {
-      "title": "Calculus and Analytical Geometry",
-      "semester": 1,
-      "creditHours": 3,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": false
-    },
-    {
-      "title": "Chemistry",
-      "semester": 1,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
       "title": "Functional English",
       "semester": 1,
       "creditHours": 3,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": false
-    },
-    {
-      "title": "Information and Communications Technologies",
-      "semester": 1,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Islamic Studies",
-      "semester": 1,
-      "creditHours": 2,
-      "kind": "core",
+      "kind": "general",
       "placementVerified": true,
       "needsReview": false
     },
     {
       "title": "Occupational Health and Safety",
       "semester": 1,
-      "creditHours": null,
+      "creditHours": 1,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
       "title": "Pakistan Studies",
       "semester": 1,
       "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Chemistry",
+      "semester": 1,
+      "creditHours": 0,
       "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Complex Variables and Transforms",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "math",
       "placementVerified": true,
       "needsReview": false
     },
     {
       "title": "Circuit Analysis",
       "semester": 2,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Complex Variables and Transforms",
-      "semester": 2,
-      "creditHours": 3,
+      "creditHours": 4,
       "kind": "core",
       "placementVerified": true,
       "needsReview": false
@@ -107,42 +107,178 @@
     {
       "title": "Digital Logic Design",
       "semester": 2,
-      "creditHours": null,
+      "creditHours": 4,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Ideology and Constitution of Pakistan",
+      "semester": 2,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Computer Engineering Workshop",
+      "semester": 2,
+      "creditHours": 1,
+      "kind": "lab",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Expository Writing",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Object Oriented Programming",
+      "semester": 3,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Discrete Structures",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Linear Algebra",
+      "semester": 3,
+      "creditHours": 2,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Creative Arts",
+      "semester": 3,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Electronic Devices and Circuits",
+      "semester": 3,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Management Sciences / Non-Engineering",
+      "semester": 3,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Differential Equations",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Engineering Project Management (MS-Elective - I)",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Data Structures and Algorithms",
+      "semester": 4,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Signals & Systems",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Computer Architecture and Organization",
-      "semester": 5,
-      "creditHours": null,
+      "semester": 4,
+      "creditHours": 4,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Computer Communication Networks",
-      "semester": 5,
-      "creditHours": null,
-      "kind": "core",
+      "title": "Humanities - Culture (Semester 4 listing)",
+      "semester": 4,
+      "creditHours": 1,
+      "kind": "general",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
       "title": "Microprocessors and Interfacing",
       "semester": 5,
-      "creditHours": null,
+      "creditHours": 4,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "CEDE -I",
+      "semester": 5,
+      "creditHours": 4,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Computer Communication Networks",
+      "semester": 5,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Operating Systems",
       "semester": 5,
-      "creditHours": null,
+      "creditHours": 4,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Engineering Economics (Social Science-Elective I)",
+      "semester": 5,
+      "creditHours": 2,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Humanities - Culture (Semester 5 listing)",
+      "semester": 5,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Database Management Systems",
@@ -153,13 +289,159 @@
       "needsReview": false
     },
     {
+      "title": "CEDE -II",
+      "semester": 6,
+      "creditHours": 4,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
       "title": "Digital Signal Processing",
       "semester": 6,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Entrepreneurship (MS-Elective - II)",
+      "semester": 6,
+      "creditHours": 2,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Probability and Statistics",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Software Engineering",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Digital System Design (CEDE-III)",
+      "semester": 7,
+      "creditHours": 4,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "MDEE -I",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Numerical Analysis",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Final Year Design Project 1",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "CEDE -IV",
+      "semester": 8,
+      "creditHours": 4,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "MDEE - II",
+      "semester": 8,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Final Year Design Project 2",
+      "semester": 8,
+      "creditHours": 3,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Cloud and Distributed Computing (CEDE-V)",
+      "semester": 8,
+      "creditHours": 4,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Social Science Elective-II",
+      "semester": 8,
+      "creditHours": 2,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
     }
   ],
-  "electivePools": []
+  "electivePools": [
+    {
+      "name": "Computer Engineering Depth Electives (CEDE)",
+      "pickCount": 5,
+      "courses": [
+        "Cloud and Distributed Computing",
+        "Embedded System Design",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "System and Network Security",
+        "Image Processing and Analysis",
+        "Simulation and Modeling",
+        "Medical Image Processing",
+        "Web Engineering",
+        "FPGA-Based System Design",
+        "Internet of Things",
+        "Computer Vision",
+        "Data Science Tools and Techniques",
+        "Control Engineering",
+        "System Programming"
+      ]
+    },
+    {
+      "name": "Multidisciplinary Engineering Electives (MDEE)",
+      "pickCount": 2,
+      "courses": [
+        "Neural Networks and Deep Learning",
+        "Mobile Application Development",
+        "Game Development",
+        "Blockchain Technologies and Applications",
+        "Big Data Analytics",
+        "Human-Computer Interaction",
+        "Neural Networks and Fuzzy Logic",
+        "Robotics and Automation",
+        "Wireless and Mobile Communication",
+        "Renewable and Alternate Energy Systems",
+        "Industrial Electronics",
+        "VLSI System Design",
+        "Communication Systems"
+      ]
+    }
+  ],
+  "needsReview": true
 }

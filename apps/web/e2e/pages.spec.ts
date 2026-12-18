@@ -38,6 +38,7 @@ async function mockCatalogue(page: Page) {
     if (pathname.endsWith(`/recommendations/${recommendationId}/explain`)) return route.fulfill({ json: { summary: Array.from({ length: 120 }, () => "Evidence").join(" "), fourWeekPlan: ["Review the listed requirement descriptions and note what you already know.", "Choose one course or project idea that gives you useful practice.", "Build a small example and ask someone to review your approach.", "Update your evidence and revisit the comparison when your work changes."], mode: "template", cached: false } });
     if (pathname.endsWith("/feedback")) return route.fulfill({ status: 201, json: { saved: true } });
     if (pathname.endsWith("/programs")) return route.fulfill({ json: [program] });
+    if (pathname.endsWith(`/programs/${program.slug}/course-ideas`)) return route.fulfill({ json: { programSlug: program.slug, status: "suggested_not_official", notice: "These are brainstorming ideas, not confirmed UOL course offerings. They have no semester or credit-hour values, are not part of the official roadmap, and never affect recommendation scores.", ideas: [{ title: "Suggested subject idea", rationale: "A possible topic to discuss with UOL." }] } });
     if (pathname.endsWith(`/programs/${program.slug}`)) return route.fulfill({ json: program });
     if (pathname.endsWith("/skills")) return route.fulfill({ json: skills });
     if (pathname.endsWith("/careers")) return route.fulfill({ json: careers });
@@ -74,6 +75,17 @@ test.describe("student page accessibility", () => {
       expect(results.violations.filter((item) => ["serious", "critical"].includes(item.impact ?? ""))).toEqual([]);
     });
   }
+
+  test("program course ideas are labeled non-official and kept separate from its roadmap", async ({ page }) => {
+    await mockCatalogue(page);
+    await page.goto(`/programs/${program.slug}`);
+    await expect(page.getByRole("heading", { name: "Possible course ideas to discuss with UOL (not official)" })).toBeVisible();
+    await expect(page.getByText("Suggested subject idea")).toBeVisible();
+    await expect(page.getByText(/not confirmed UOL course offerings/)).toBeVisible();
+    await expect(page.getByRole("region", { name: "Semester course roadmap" }).getByText("Suggested subject idea")).toHaveCount(0);
+    const results = await new AxeBuilder({ page }).include('section[aria-labelledby="course-ideas-heading"]').withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
+    expect(results.violations.filter((item) => ["serious", "critical"].includes(item.impact ?? ""))).toEqual([]);
+  });
 
   test("results error is announced accessibly", async ({ page }) => {
     await mockCatalogue(page);

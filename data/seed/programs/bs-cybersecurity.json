@@ -12,20 +12,12 @@
   "level": "BS",
   "durationSemesters": 8,
   "totalCreditHours": 137,
-  "sourceUrl": "https://cs.uol.edu.pk/",
-  "verifiedAt": "2026-12-17",
+  "sourceUrl": "https://cs.uol.edu.pk/course/bachelor-of-science-in-cybersecurity/",
+  "verifiedAt": "2026-12-18",
   "dataConfidence": "partial",
   "courses": [
     {
-      "title": "Application of Information and Communication Technologies",
-      "semester": 1,
-      "creditHours": 3,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": false
-    },
-    {
-      "title": "Applied Physics",
+      "title": "Application of Information & Communication Technologies",
       "semester": 1,
       "creditHours": 3,
       "kind": "core",
@@ -36,7 +28,7 @@
       "title": "Discrete Structures",
       "semester": 1,
       "creditHours": 3,
-      "kind": "core",
+      "kind": "math",
       "placementVerified": true,
       "needsReview": false
     },
@@ -44,55 +36,39 @@
       "title": "Functional English",
       "semester": 1,
       "creditHours": 3,
-      "kind": "core",
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Islamic Studies/Ethics",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "general",
       "placementVerified": true,
       "needsReview": false
     },
     {
       "title": "Ideology and Constitution of Pakistan",
       "semester": 1,
-      "creditHours": null,
-      "kind": "core",
+      "creditHours": 2,
+      "kind": "general",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Islamic Studies/Ethics",
+      "title": "Natural Science (Applied Physics)",
       "semester": 1,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Pre-Calculus I",
-      "semester": 1,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Arts and Humanities (Professional Practices)",
-      "semester": 2,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Digital Logic Design",
-      "semester": 2,
       "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
       "needsReview": false
     },
     {
-      "title": "Probability and Statistics",
-      "semester": 2,
-      "creditHours": 3,
-      "kind": "core",
+      "title": "Pre-Calculus I",
+      "semester": 1,
+      "creditHours": 0,
+      "kind": "math",
       "placementVerified": true,
       "needsReview": false
     },
@@ -105,93 +81,397 @@
       "needsReview": false
     },
     {
-      "title": "Analysis of Algorithms",
-      "semester": 5,
-      "creditHours": null,
-      "kind": "core",
+      "title": "Probability & Statistics",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "math",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Artificial Intelligence",
-      "semester": 5,
-      "creditHours": null,
+      "title": "Digital Logic Design",
+      "semester": 2,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Cybersecurity",
-      "semester": 5,
-      "creditHours": null,
-      "kind": "core",
+      "title": "Arts & Humanities (Professional Practices)",
+      "semester": 2,
+      "creditHours": 2,
+      "kind": "general",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Domain Elective 1",
-      "semester": 5,
-      "creditHours": null,
-      "kind": "core",
+      "title": "Civics and Community Engagement",
+      "semester": 2,
+      "creditHours": 2,
+      "kind": "general",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Information Assurance",
-      "semester": 5,
-      "creditHours": null,
+      "title": "Expository Writing",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Understanding of Holy Quran - I / Fehm-e-Quran - I",
+      "semester": 2,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Pre-Calculus II",
+      "semester": 2,
+      "creditHours": 0,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Object Oriented Programming",
+      "semester": 3,
+      "creditHours": 4,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Computer Networks",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Calculus and Analytic Geometry",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Software Engineering",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Computer Organization & Assembly Language",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Understanding of Holy Quran - II / Fehm-e-Quran - II",
+      "semester": 3,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Data Structures",
+      "semester": 4,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Database Systems",
+      "semester": 4,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Linear Algebra",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Social Science (Introduction to Management)",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Information Security",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Entrepreneurship",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Internship",
+      "semester": 4,
+      "creditHours": 1,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Operating Systems",
       "semester": 5,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Digital Forensics",
-      "semester": 6,
-      "creditHours": null,
+      "title": "Artificial Intelligence",
+      "semester": 5,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Domain Elective 2",
-      "semester": 6,
-      "creditHours": null,
+      "title": "Cybersecurity",
+      "semester": 5,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Analysis of Algorithms",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Information Assurance",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 1",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Multivariable Calculus",
       "semester": 6,
-      "creditHours": null,
-      "kind": "core",
+      "creditHours": 3,
+      "kind": "math",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
       "title": "Network Security",
       "semester": 6,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
       "title": "Secure Software Design and Development",
       "semester": 6,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Digital Forensics",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 2",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 3",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Technical & Business Writing",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Core 6 (Parallel and Distributed Computing)",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Elective Supporting Course",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 4",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 5",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Capstone Project I",
+      "semester": 7,
+      "creditHours": 2,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Career Development Course",
+      "semester": 7,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 6",
+      "semester": 8,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 7",
+      "semester": 8,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Pakistan Studies",
+      "semester": 8,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Capstone Project II",
+      "semester": 8,
+      "creditHours": 4,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Microcredentials-Based Skill Development",
+      "semester": 8,
+      "creditHours": 1,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
     }
   ],
-  "electivePools": []
+  "electivePools": [
+    {
+      "name": "Domain Elective Courses",
+      "pickCount": 7,
+      "courses": [
+        "Vulnerability Assessment & Reverse Engineering",
+        "Basic Electronics",
+        "Hardware Security",
+        "Malware Analysis",
+        "Wireless and Mobile Security",
+        "Theory of Automata",
+        "HCI & Computer Graphics",
+        "Penetration Testing",
+        "Computer Architecture",
+        "Advanced Digital Logic Design",
+        "Embedded Systems",
+        "Cyber Law & Cyber Crime (Cyber Warfare)",
+        "Control System Security"
+      ]
+    },
+    {
+      "name": "Elective Supporting Courses",
+      "pickCount": 1,
+      "courses": [
+        "Financial Accounting",
+        "Introduction to Marketing",
+        "Introduction to Management",
+        "Human Resource Management",
+        "New Product Development",
+        "Project Planning and Monitoring",
+        "Introduction to Psychology",
+        "International Relations",
+        "French",
+        "German",
+        "Arabic",
+        "Chinese"
+      ]
+    }
+  ],
+  "description": "UOL's course list totals 137 credits, but semester 4's listed rows total 19 while its fee-table row reports 18 and a separate one-credit summer term is listed. Keep the published course rows and credit values; confirm the semester accounting with UOL.",
+  "needsReview": true
 }

@@ -11,29 +11,37 @@
   "shortName": "BET",
   "level": "BET",
   "durationSemesters": 8,
-  "totalCreditHours": 138,
-  "sourceUrl": "https://tech.uol.edu.pk/",
-  "verifiedAt": "2026-12-17",
-  "dataConfidence": "partial",
+  "totalCreditHours": null,
+  "sourceUrl": "https://tech.uol.edu.pk/course/betis/",
+  "verifiedAt": "2026-12-18",
+  "dataConfidence": "needs_review",
   "courses": [
     {
-      "title": "Digital Electronics",
+      "title": "Islamic Studies/Ethics",
       "semester": 1,
-      "creditHours": null,
-      "kind": "core",
+      "creditHours": 2,
+      "kind": "general",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "English Composition and Comprehension",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Basic Mathematics",
+      "semester": 1,
+      "creditHours": 0,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Introduction to Information Security",
-      "semester": 1,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Programming Fundamentals",
       "semester": 1,
       "creditHours": 3,
       "kind": "core",
@@ -41,69 +49,359 @@
       "needsReview": false
     },
     {
-      "title": "Web Technologies",
+      "title": "Introduction to Information and Communication Technologies",
       "semester": 1,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Applied Mathematics I and II",
-      "semester": 2,
-      "creditHours": null,
-      "kind": "core",
+      "title": "Pakistan Studies",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "general",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Artificial Intelligence",
-      "semester": 2,
-      "creditHours": null,
-      "kind": "core",
+      "title": "IDE-I",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "elective",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Data and Computer Networks I",
-      "semester": 2,
-      "creditHours": null,
-      "kind": "core",
+      "title": "Understanding of the Holy Quran - I",
+      "semester": 1,
+      "creditHours": 1,
+      "kind": "general",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Fundamentals of Economics and Management",
+      "title": "Applied Mathematics I",
       "semester": 2,
-      "creditHours": null,
-      "kind": "core",
+      "creditHours": 3,
+      "kind": "math",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Information Security",
+      "title": "Web Technologies",
       "semester": 2,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Programming Fundamentals",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Digital Electronics",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Physics of Semiconductor Devices",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Communication and Presentation Skills",
+      "semester": 2,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Ideology and Constitution of Pakistan",
+      "semester": 2,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Object-Oriented Programming",
-      "semester": 2,
-      "creditHours": null,
+      "semester": 3,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Applied Mathematics II",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Civics and Community Engagement",
+      "semester": 3,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Entrepreneurship",
+      "semester": 3,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Data and Computer Networks I",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Software Engineering",
-      "semester": 2,
-      "creditHours": null,
+      "semester": 3,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Fundamentals of Economics and Management",
+      "semester": 3,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Operating Systems",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Information Security",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Probability and Statistics",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Computer Architecture and Organization",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Data Structures and Algorithms",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Technical Report Writing",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Understanding of the Holy Quran - II",
+      "semester": 4,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Database Management Systems",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "IDTE-I",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Systems and Network Administration",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective - I",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective - II",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Artificial Intelligence",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "IDTE-II",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Ethical Hacking and Penetration Testing",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective - III",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective - IV",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Project - I",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Security in Web Applications",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective - V",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Digital Forensics and Laws",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective - VI",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "IDE-II",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Project - II",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Career Development Course",
+      "semester": 7,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Supervised Industrial Training - II",
+      "semester": 8,
+      "creditHours": 16,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
     }
   ],
-  "electivePools": []
+  "electivePools": [],
+  "description": "UOL's overview says 139 credit hours, the roadmap heading says 138, and the semester fee totals add to 139. The aggregate is left unknown until UOL clarifies the discrepancy.",
+  "needsReview": true
 }

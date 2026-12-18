@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
-import { getCareer, getProgram, getPrograms } from "../lib/api.js";
+import { getCareer, getCourseIdeas, getProgram, getPrograms } from "../lib/api.js";
 import { ErrorNotice, LoadingBlock, SectionMarker } from "../components/ui.js";
 import { TraceMap } from "../components/trace-map.js";
 import { RoadmapTimeline } from "../components/roadmap.js";
@@ -42,12 +42,19 @@ export function ProgramsPage() {
 export function ProgramDetailPage() {
   const { slug = "" } = useParams();
   const query = useQuery({ queryKey: ["program", slug], queryFn: () => getProgram(slug), enabled: Boolean(slug) });
+  const ideasQuery = useQuery({ queryKey: ["program-course-ideas", slug], queryFn: () => getCourseIdeas(slug), enabled: Boolean(slug) });
   if (query.isLoading) return <div className="container"><header className="page-intro"><LoadingBlock /></header></div>;
   if (query.isError || !query.data) return <div className="container page-intro"><ErrorNotice message="We couldn't load this roadmap. Try again in a moment." onRetry={() => void query.refetch()} /></div>;
   const program = query.data;
   return <div className="container"><header className="page-intro"><p className="mono-label eyebrow">{program.shortName} · {program.department.name}</p><h1>{program.name}</h1><p>{program.durationSemesters} semesters · {program.totalCreditHours ?? "Credit hours under review"} credit hours · <span className="mono">{program.dataConfidence.replace("_", " ")}</span></p>{program.description && <p>{program.description}</p>}</header>
     {program.admissionNote && <div className="notice small">{program.admissionNote}</div>}
     <section className="section"><SectionMarker number="01" label="Roadmap" /><RoadmapTimeline program={program} statuses={{}} interactive={false} /></section>
+    <section className="section" aria-labelledby="course-ideas-heading"><h2 id="course-ideas-heading">Possible course ideas to discuss with UOL (not official)</h2>
+      {ideasQuery.isLoading ? <LoadingBlock /> : ideasQuery.isError || !ideasQuery.data ? <ErrorNotice message="We couldn't load the suggested topics. Try again in a moment." onRetry={() => void ideasQuery.refetch()} /> : <>
+        <p className="notice small">{ideasQuery.data.notice}</p>
+        <ol className="feature-list">{ideasQuery.data.ideas.map((idea) => <li key={idea.title}><span className="num course-idea-label" aria-hidden="true">IDEA</span><span><strong>{idea.title}</strong><br /><span className="muted">{idea.rationale}</span></span></li>)}</ol>
+      </>}
+    </section>
     <p className="small muted">Source: <a href={program.sourceUrl} target="_blank" rel="noreferrer">official program page</a>. Verified {program.verifiedAt}. Course entries retain their individual review flags.</p>
   </div>;
 }

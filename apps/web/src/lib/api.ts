@@ -1,5 +1,5 @@
 import { z, type ZodType } from "zod";
-import { CareerSchema, ExplanationSchema, FeatureFlagsSchema, ProgramSeedSchema, SkillSchema } from "@tracepath/shared";
+import { CareerSchema, CourseIdeasResponseSchema, ExplanationSchema, FeatureFlagsSchema, ProgramSeedSchema, SkillSchema } from "@tracepath/shared";
 
 const base = import.meta.env.VITE_API_BASE ?? "http://localhost:4000/api/v1";
 
@@ -33,6 +33,7 @@ export const careersSchema = z.array(CareerSchema);
 
 export const getPrograms = () => requestJson("/programs", programsSchema);
 export const getProgram = (slug: string) => requestJson(`/programs/${encodeURIComponent(slug)}`, ProgramSeedSchema);
+export const getCourseIdeas = (slug: string) => requestJson(`/programs/${encodeURIComponent(slug)}/course-ideas`, CourseIdeasResponseSchema);
 export const getSkills = () => requestJson("/skills", skillsSchema);
 export const getCareers = () => requestJson("/careers", careersSchema);
 export const getCareer = (slug: string) => requestJson(`/careers/${encodeURIComponent(slug)}`, CareerSchema);

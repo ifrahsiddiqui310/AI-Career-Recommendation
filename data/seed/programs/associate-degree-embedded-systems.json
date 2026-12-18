@@ -11,11 +11,313 @@
   "shortName": "ADP",
   "level": "ADP",
   "durationSemesters": 5,
-  "totalCreditHours": null,
-  "sourceUrl": "https://is.uol.edu.pk/",
-  "verifiedAt": "2026-12-17",
-  "dataConfidence": "needs_review",
-  "courses": [],
-  "electivePools": [],
+  "totalCreditHours": 91,
+  "sourceUrl": "https://is.uol.edu.pk/course/adp-in-embedded-systems/",
+  "verifiedAt": "2026-12-18",
+  "dataConfidence": "partial",
+  "courses": [
+    {
+      "title": "Calculus and Analytical Geometry",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Linear Circuit and Network Analysis",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "English Composition and Comprehension",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "ICT and Prompt Engineering",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Ideology and Constitution of Pakistan",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Islamic Studies",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Pre-Calculus",
+      "semester": 1,
+      "creditHours": 0,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Understanding of the Holy Qur'an - I/ Translation of the Holy Qur'an - I",
+      "semester": 1,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Programming Fundamentals",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Digital Logic Design",
+      "semester": 2,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Civics and Community Engagement",
+      "semester": 2,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Functional English",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Pakistan Studies",
+      "semester": 2,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Linear Algebra and Differential Equations",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Digital System Design",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Electronic Devices and Applications",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Introduction to Embedded Systems",
+      "semester": 3,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Object-Oriented Design",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Numerical Computing Systems",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Software Architecture",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Understanding of the Holy Qur'an - II/ Translation of the Holy Qur'an - II",
+      "semester": 3,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Data Structures and Algorithms",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Computer Architecture",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Integrated Circuits",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Embedded Software System Lab",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "lab",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Entrepreneurship",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Exploratory Data Analysis",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Expository Writing",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Internship I",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Introduction to Artificial Intelligence",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Embedded System Architecture",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Embedded System Development",
+      "semester": 5,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Operating Systems",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Cyber Networks and Security",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "System on Chip Design",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Translation of the Holy Qur'an - III",
+      "semester": 5,
+      "creditHours": 0,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    }
+  ],
+  "electivePools": [
+    {
+      "name": "Advanced topic options mentioned in program overview",
+      "pickCount": null,
+      "courses": [
+        "Machine Learning",
+        "Deep Learning",
+        "Artificial Intelligence",
+        "Generative AI",
+        "Natural Language Processing"
+      ]
+    }
+  ],
+  "description": "The roadmap heading says 91 credit hours, while the displayed course rows add to 90. The overview says a compulsory internship is in the final semester, but the roadmap places Internship I in semester 4 and shows no internship in semester 5; confirm the credit and placement details.",
   "needsReview": true
 }

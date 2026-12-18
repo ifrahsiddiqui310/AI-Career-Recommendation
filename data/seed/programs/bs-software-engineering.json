@@ -12,20 +12,12 @@
   "level": "BS",
   "durationSemesters": 8,
   "totalCreditHours": 137,
-  "sourceUrl": "https://se.uol.edu.pk/",
-  "verifiedAt": "2026-12-17",
+  "sourceUrl": "https://se.uol.edu.pk/course/bachelor-of-science-in-software-engineering/",
+  "verifiedAt": "2026-12-18",
   "dataConfidence": "partial",
   "courses": [
     {
       "title": "Applications of Information and Communication Technology",
-      "semester": 1,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Functional English",
       "semester": 1,
       "creditHours": 3,
       "kind": "core",
@@ -33,52 +25,60 @@
       "needsReview": false
     },
     {
-      "title": "Ideology and Constitution of Pakistan",
+      "title": "QR1 (Discrete Structures)",
       "semester": 1,
-      "creditHours": null,
-      "kind": "core",
+      "creditHours": 3,
+      "kind": "math",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
       "title": "Islamic Studies/Ethics",
       "semester": 1,
-      "creditHours": null,
-      "kind": "core",
+      "creditHours": 2,
+      "kind": "general",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Natural Sciences (for example Applied Physics)",
+      "title": "Natural Sciences (e.g., Applied Physics)",
       "semester": 1,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Functional English",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Ideology and Constitution of Pakistan",
+      "semester": 1,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Pre-Calculus I",
       "semester": 1,
-      "creditHours": null,
-      "kind": "core",
+      "creditHours": 3,
+      "kind": "math",
       "placementVerified": true,
       "needsReview": true
     },
     {
-      "title": "QR1 (Discrete Structures)",
-      "semester": 1,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Arts and Humanities (for example Professional Practices)",
+      "title": "Programming Fundamentals",
       "semester": 2,
-      "creditHours": null,
+      "creditHours": 4,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
       "title": "Digital Logic Design",
@@ -91,19 +91,349 @@
     {
       "title": "Expository Writing",
       "semester": 2,
-      "creditHours": null,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Arts & Humanities (e.g., Professional Practices)",
+      "semester": 2,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Civics and Community Engagement",
+      "semester": 2,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Probability & Statistics",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Understanding of the Holy Quran - I / Féhm-e-Quran",
+      "semester": 2,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Pre-Calculus II",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Computer Organization and Assembly Language",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Object Oriented Programming",
+      "semester": 3,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Computer Networks",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Software Engineering (Semester 3 listing)",
+      "semester": 3,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
       "needsReview": true
     },
     {
-      "title": "Programming Fundamentals",
-      "semester": 2,
+      "title": "QR2 (Calculus and Analytic Geometry)",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Understanding of the Holy Quran - II / Fehm-e-Quran - II",
+      "semester": 3,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Data Structures",
+      "semester": 4,
       "creditHours": 4,
       "kind": "core",
       "placementVerified": true,
       "needsReview": false
+    },
+    {
+      "title": "Linear Algebra",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Database Systems",
+      "semester": 4,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Entrepreneurship",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Information Security",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Social Science (e.g., Psychology)",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Internship",
+      "semester": 4,
+      "creditHours": 1,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Operating Systems",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Artificial Intelligence",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Software Engineering (Semester 5 listing)",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": true
+    },
+    {
+      "title": "Analysis of Algorithms",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Software Architecture",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 1",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Multivariable Calculus",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Software Development",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Software Quality Engineering",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Software Project Management",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 2",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 3",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Technical and Business Writing",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Parallel and Distributed Computing",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Elective Supporting Course",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 4",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 5",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Final Year Project I",
+      "semester": 7,
+      "creditHours": 2,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Career Development*",
+      "semester": 7,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 6",
+      "semester": 8,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Domain Elective 7",
+      "semester": 8,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Pakistan Studies",
+      "semester": 8,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Microcredential-Based Development",
+      "semester": 8,
+      "creditHours": 1,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Capstone Project II",
+      "semester": 8,
+      "creditHours": 4,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
     }
   ],
-  "electivePools": []
+  "electivePools": [],
+  "description": "The page repeats Software Engineering in semesters 3 and 5; semester labels distinguish the two source rows pending confirmation. The listed credits total 143 including two three-credit Pre-Calculus entries, while UOL states 137 total credits, so the aggregate requires clarification.",
+  "needsReview": true
 }

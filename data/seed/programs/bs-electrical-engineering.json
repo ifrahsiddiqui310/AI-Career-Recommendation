@@ -12,15 +12,47 @@
   "level": "BS",
   "durationSemesters": 8,
   "totalCreditHours": 140,
-  "sourceUrl": "https://ee.uol.edu.pk/",
-  "verifiedAt": "2026-12-17",
+  "sourceUrl": "https://ee.uol.edu.pk/course/bachelor-of-science-in-electrical-engineering/",
+  "verifiedAt": "2026-12-18",
   "dataConfidence": "partial",
   "courses": [
+    {
+      "title": "Functional English",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Calculus and Analytical Geometry",
+      "semester": 1,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Linear Circuit Analysis",
+      "semester": 1,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
     {
       "title": "Applications of ICT",
       "semester": 1,
       "creditHours": 3,
       "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Computer-Aided Drawing",
+      "semester": 1,
+      "creditHours": 1,
+      "kind": "lab",
       "placementVerified": true,
       "needsReview": false
     },
@@ -33,32 +65,8 @@
       "needsReview": false
     },
     {
-      "title": "Calculus and Analytical Geometry",
-      "semester": 1,
-      "creditHours": 3,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": false
-    },
-    {
-      "title": "Computer-Aided Drawing",
-      "semester": 1,
-      "creditHours": 1,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": false
-    },
-    {
-      "title": "Functional English",
-      "semester": 1,
-      "creditHours": 3,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": false
-    },
-    {
-      "title": "Linear Circuit Analysis",
-      "semester": 1,
+      "title": "Electrical Network Analysis",
+      "semester": 2,
       "creditHours": 4,
       "kind": "core",
       "placementVerified": true,
@@ -76,52 +84,52 @@
       "title": "Differential Equations",
       "semester": 2,
       "creditHours": 3,
-      "kind": "core",
+      "kind": "math",
       "placementVerified": true,
       "needsReview": false
     },
     {
-      "title": "Electrical Network Analysis",
+      "title": "Linear Algebra",
       "semester": 2,
-      "creditHours": 4,
-      "kind": "core",
+      "creditHours": 3,
+      "kind": "math",
       "placementVerified": true,
       "needsReview": false
     },
     {
       "title": "Ideology and Constitution of Pakistan",
       "semester": 2,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Islamic Studies/Ethics",
-      "semester": 2,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Linear Algebra",
-      "semester": 2,
-      "creditHours": 3,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": false
-    },
-    {
-      "title": "Communication and Presentation Skills",
-      "semester": 3,
       "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Islamic Studies / Ethics",
+      "semester": 2,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Occupational Health and Safety",
+      "semester": 2,
+      "creditHours": 1,
       "kind": "core",
       "placementVerified": true,
       "needsReview": false
     },
     {
-      "title": "Complex Variables and Transforms",
+      "title": "Translation of the Holy Quran-I",
+      "semester": 2,
+      "creditHours": 0,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Electronic Devices and Circuits",
       "semester": 3,
       "creditHours": 3,
       "kind": "core",
@@ -145,14 +153,6 @@
       "needsReview": false
     },
     {
-      "title": "Electronic Devices and Circuits",
-      "semester": 3,
-      "creditHours": 3,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": false
-    },
-    {
       "title": "Introduction to Embedded Systems",
       "semester": 3,
       "creditHours": 2,
@@ -161,21 +161,358 @@
       "needsReview": false
     },
     {
-      "title": "Artificial Intelligence and Agents",
-      "semester": 5,
-      "creditHours": null,
+      "title": "Complex Variables and Transforms",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Communication and Presentation Skills",
+      "semester": 3,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "PCB Design Workshop",
+      "semester": 3,
+      "creditHours": 1,
+      "kind": "lab",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Integrated Electronic Circuits",
+      "semester": 4,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Probability and Data Science for Engineers",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Digital System Design",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Embedded System Design",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Numerical Computing",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Electromagnetic Field Theory",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Translation of the Holy Quran-II",
+      "semester": 4,
+      "creditHours": 0,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Communication Systems",
       "semester": 5,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Artificial Intelligence and Agents",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Computer Architecture",
+      "semester": 5,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Electrical Machines and Digital Twins",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Tiny ML (MDEE-I)",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Civics and Community Engagement",
+      "semester": 5,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Pakistan Studies",
+      "semester": 5,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Power Electronics",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective (Core)-I",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective-II",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Expository Writing",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Linear Control Systems",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Physical Design Automation (MDEE-II)",
+      "semester": 6,
+      "creditHours": 2,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Translation of the Holy Quran-III",
+      "semester": 6,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective (Core) - III",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective - IV",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective - V",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "UAV Design (Flexible Engineering Elective - I)",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Project Management",
+      "semester": 7,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Sociology for Engineers (Social Science Elective)",
+      "semester": 7,
+      "creditHours": 2,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Final Year Design Project - I",
+      "semester": 7,
+      "creditHours": 2,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Depth Elective - VI",
+      "semester": 8,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Autonomous System Design (Flexible Engineering Elective - II)",
+      "semester": 8,
+      "creditHours": 2,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Artificial General Intelligence (Flexible Engineering Elective - III)",
+      "semester": 8,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Entrepreneurship",
+      "semester": 8,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Career Development Course",
+      "semester": 8,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Final Year Design Project - II",
+      "semester": 8,
+      "creditHours": 4,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Translation of the Holy Quran-IV",
+      "semester": 8,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Internship",
+      "semester": null,
+      "creditHours": null,
+      "kind": "project",
+      "placementVerified": false,
+      "description": "UOL states 140 total credits, but the roadmap's listed course rows add to 138. The page also requires a 6–8 week internship without listing its semester or credit hours; those values remain unknown.",
       "needsReview": true
     }
   ],
-  "electivePools": []
+  "electivePools": [
+    {
+      "name": "Electrical Engineering electives",
+      "pickCount": 6,
+      "courses": [
+        "System-on-Chip Design",
+        "System-on-Chip Design Verification",
+        "Edge AI",
+        "Federated Learning",
+        "Quantization and Model Compression",
+        "ASIC Design",
+        "AI Hardware Accelerators",
+        "Cybersecurity",
+        "Robotics and Control",
+        "Intelligent VLSI Design",
+        "Power Generation",
+        "Power System Analysis",
+        "Power Distribution and Utilization",
+        "Power System Protection",
+        "Electrical Power Transmission",
+        "Power System Operation and Control",
+        "Renewable Energy Systems",
+        "Smart Grid",
+        "Industrial Drives",
+        "High Voltage Engineering",
+        "FACTS and HVDC Transmission",
+        "Electric and Hybrid Vehicles",
+        "Control of AC and DC Drives",
+        "Advanced Electrical Machines",
+        "Biomedical Instrumentation",
+        "Biomedical Signal Processing",
+        "Blockchain",
+        "Computer Vision",
+        "Data Warehousing and Data Mining",
+        "Digital Image Processing",
+        "Digital Signal Processing",
+        "RF and Microwave Engineering"
+      ]
+    }
+  ],
+  "needsReview": true
 }

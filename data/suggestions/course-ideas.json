@@ -1,0 +1,218 @@
+{
+  "associate-degree-embedded-systems": [
+    {
+      "title": "Microcontroller Programming and Interfacing",
+      "rationale": "A hands-on topic for connecting firmware with sensors and peripheral devices."
+    },
+    {
+      "title": "Embedded C and Firmware Foundations",
+      "rationale": "A practical foundation for writing and debugging software close to hardware."
+    },
+    {
+      "title": "Digital Systems Prototyping",
+      "rationale": "An idea for applying digital logic through small hardware prototypes."
+    },
+    {
+      "title": "Connected Device Fundamentals",
+      "rationale": "A topic for exploring how embedded devices exchange data with other systems."
+    }
+  ],
+  "bet-information-security": [
+    {
+      "title": "Security Operations and Incident Response",
+      "rationale": "A practice-oriented topic for monitoring events and organizing response workflows."
+    },
+    {
+      "title": "Cloud Security Principles",
+      "rationale": "A topic for understanding identity, configuration, and risk in hosted systems."
+    },
+    {
+      "title": "Security Governance and Risk",
+      "rationale": "An idea for connecting technical controls with policy and risk assessment."
+    },
+    {
+      "title": "Applied Security Testing",
+      "rationale": "A controlled, defensive topic for checking systems against security requirements."
+    }
+  ],
+  "bs-artificial-intelligence": [
+    {
+      "title": "Knowledge Representation and Reasoning",
+      "rationale": "A topic for modeling facts and building systems that reason over them."
+    },
+    {
+      "title": "Applied Machine Learning",
+      "rationale": "A project-focused area for training, evaluating, and comparing predictive models."
+    },
+    {
+      "title": "Natural Language Processing",
+      "rationale": "An idea for exploring computational methods for text and language."
+    },
+    {
+      "title": "Responsible AI and Model Evaluation",
+      "rationale": "A topic for examining model quality, limitations, fairness, and appropriate use."
+    }
+  ],
+  "bs-computer-engineering": [
+    {
+      "title": "FPGA-Based Digital System Design",
+      "rationale": "A practical extension of digital logic and computer architecture concepts."
+    },
+    {
+      "title": "Hardware-Software Co-Design",
+      "rationale": "A topic for reasoning about how hardware and software components work together."
+    },
+    {
+      "title": "Embedded Linux and Device Drivers",
+      "rationale": "An idea for exploring operating systems and software interfaces to hardware."
+    },
+    {
+      "title": "Computer System Verification",
+      "rationale": "A practice area for checking digital systems against intended behavior."
+    }
+  ],
+  "bs-computer-science": [
+    {
+      "title": "Database Systems Design",
+      "rationale": "A topic for modeling data and building reliable data-backed applications."
+    },
+    {
+      "title": "Software Testing and Quality",
+      "rationale": "An idea for designing tests and assessing software behavior systematically."
+    },
+    {
+      "title": "Distributed Systems",
+      "rationale": "A topic for understanding software components that coordinate across machines."
+    },
+    {
+      "title": "Programming Languages and Compilers",
+      "rationale": "An area for exploring how programming languages are designed and executed."
+    }
+  ],
+  "bs-cybersecurity": [
+    {
+      "title": "Threat Intelligence and Incident Response",
+      "rationale": "A defensive topic for interpreting threat information and planning response."
+    },
+    {
+      "title": "Cloud and Infrastructure Security",
+      "rationale": "An idea for reviewing identity, configuration, and protection of hosted systems."
+    },
+    {
+      "title": "Security Monitoring and Detection",
+      "rationale": "A practice area for identifying and investigating suspicious system activity."
+    },
+    {
+      "title": "Digital Identity and Access Management",
+      "rationale": "A topic for understanding authentication, authorization, and account lifecycle."
+    }
+  ],
+  "bs-data-science": [
+    {
+      "title": "Statistical Learning",
+      "rationale": "A topic for connecting statistical reasoning with predictive modeling."
+    },
+    {
+      "title": "Data Engineering Pipelines",
+      "rationale": "An idea for preparing, validating, and moving data for analysis."
+    },
+    {
+      "title": "Experimental Design and Causal Inference",
+      "rationale": "A topic for designing studies and interpreting cause-and-effect claims."
+    },
+    {
+      "title": "Data Ethics and Governance",
+      "rationale": "An area for examining privacy, quality, stewardship, and responsible data use."
+    }
+  ],
+  "bs-electrical-engineering": [
+    {
+      "title": "Battery Management Systems for Electric Vehicles",
+      "rationale": "A topic for monitoring cell health, balancing packs, and protecting electrified systems."
+    },
+    {
+      "title": "Control Engineering Laboratory",
+      "rationale": "A hands-on area for measuring and tuning feedback systems."
+    },
+    {
+      "title": "Renewable Energy Systems",
+      "rationale": "An idea for exploring generation, conversion, and integration of renewable power."
+    },
+    {
+      "title": "Electrical Instrumentation and Measurement",
+      "rationale": "A practical topic for acquiring and interpreting electrical measurements."
+    }
+  ],
+  "bs-embedded-systems": [
+    {
+      "title": "Real-Time Operating Systems and Concurrency",
+      "rationale": "A topic for coordinating time-sensitive work on embedded devices."
+    },
+    {
+      "title": "Embedded Linux and Device Drivers",
+      "rationale": "An idea for connecting operating-system services with hardware interfaces."
+    },
+    {
+      "title": "Hardware-Software Co-Design",
+      "rationale": "A topic for balancing hardware capabilities with firmware and software needs."
+    },
+    {
+      "title": "Secure Boot and Device Lifecycle Security",
+      "rationale": "A defensive area for considering trust from startup through device retirement."
+    }
+  ],
+  "bs-information-engineering-technology": [
+    {
+      "title": "Systems Administration and Automation",
+      "rationale": "A practice area for configuring and maintaining computing environments."
+    },
+    {
+      "title": "Cloud Infrastructure Fundamentals",
+      "rationale": "A topic for understanding hosted compute, networking, and access controls."
+    },
+    {
+      "title": "Industrial IoT and Telemetry",
+      "rationale": "An idea for connecting information systems with sensors and operational data."
+    },
+    {
+      "title": "Network Services and Management",
+      "rationale": "A practical area for planning, operating, and monitoring network services."
+    }
+  ],
+  "bs-robotics-and-ai": [
+    {
+      "title": "Robot Kinematics and Motion Planning",
+      "rationale": "A topic for describing robot movement and planning feasible paths."
+    },
+    {
+      "title": "Robot Perception and Sensor Fusion",
+      "rationale": "An idea for combining sensor data to estimate a robot's surroundings."
+    },
+    {
+      "title": "Robot Operating Systems and Simulation",
+      "rationale": "A practice area for structuring robot software and testing it in simulation."
+    },
+    {
+      "title": "Autonomous Systems Safety",
+      "rationale": "A topic for considering constraints, testing, and safety in autonomous behavior."
+    }
+  ],
+  "bs-software-engineering": [
+    {
+      "title": "Software Architecture and Design",
+      "rationale": "An area for organizing software components around quality and change."
+    },
+    {
+      "title": "Automated Testing",
+      "rationale": "A practice topic for checking software behavior continuously."
+    },
+    {
+      "title": "Requirements Engineering",
+      "rationale": "An idea for eliciting, documenting, and validating stakeholder needs."
+    },
+    {
+      "title": "Continuous Delivery and DevOps",
+      "rationale": "A topic for improving repeatable builds, releases, and operational feedback."
+    }
+  ]
+}

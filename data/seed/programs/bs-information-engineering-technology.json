@@ -12,22 +12,14 @@
   "level": "BS",
   "durationSemesters": 8,
   "totalCreditHours": 138,
-  "sourceUrl": "https://tech.uol.edu.pk/",
-  "verifiedAt": "2026-12-17",
+  "sourceUrl": "https://tech.uol.edu.pk/course/bachelor-of-science-in-information-engineering-technology/",
+  "verifiedAt": "2026-12-18",
   "dataConfidence": "partial",
   "courses": [
     {
-      "title": "Basic Electrical and Electronics",
+      "title": "Introduction to ICT",
       "semester": 1,
       "creditHours": 4,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": false
-    },
-    {
-      "title": "Basic Mathematics (for Pre-Medical)",
-      "semester": 1,
-      "creditHours": 0,
       "kind": "core",
       "placementVerified": true,
       "needsReview": false
@@ -36,20 +28,20 @@
       "title": "English Composition and Comprehension",
       "semester": 1,
       "creditHours": 2,
-      "kind": "core",
+      "kind": "general",
       "placementVerified": true,
       "needsReview": false
     },
     {
-      "title": "Entrepreneurship",
+      "title": "Basic Mathematics (for Pre-Medical Students)",
       "semester": 1,
-      "creditHours": 2,
-      "kind": "core",
+      "creditHours": 0,
+      "kind": "math",
       "placementVerified": true,
       "needsReview": false
     },
     {
-      "title": "Introduction to ICT",
+      "title": "Basic Electrical and Electronics",
       "semester": 1,
       "creditHours": 4,
       "kind": "core",
@@ -60,7 +52,7 @@
       "title": "Islamic Studies",
       "semester": 1,
       "creditHours": 2,
-      "kind": "core",
+      "kind": "general",
       "placementVerified": true,
       "needsReview": false
     },
@@ -68,31 +60,15 @@
       "title": "Pakistan Studies",
       "semester": 1,
       "creditHours": 2,
-      "kind": "core",
+      "kind": "general",
       "placementVerified": true,
       "needsReview": false
     },
     {
-      "title": "Communication and Presentation Skills",
-      "semester": 2,
+      "title": "Entrepreneurship",
+      "semester": 1,
       "creditHours": 2,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": false
-    },
-    {
-      "title": "Digital Electronics",
-      "semester": 2,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Discrete Structures",
-      "semester": 2,
-      "creditHours": 3,
-      "kind": "core",
+      "kind": "general",
       "placementVerified": true,
       "needsReview": false
     },
@@ -103,7 +79,233 @@
       "kind": "core",
       "placementVerified": true,
       "needsReview": false
+    },
+    {
+      "title": "Discrete Structures",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Digital Electronics",
+      "semester": 2,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Communication and Presentation Skills",
+      "semester": 2,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Applied Mathematics I",
+      "semester": 2,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Object Oriented Programming",
+      "semester": 3,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Operating Systems",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Data Communication and Computer Networks",
+      "semester": 3,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Applied Mathematics II",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Embedded Systems",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Data Structures and Algorithms",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Web Programming",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Probability and Statistics",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Numerical Analysis",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "math",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "IT Project Management",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Software Engineering",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Database Management System",
+      "semester": 5,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Elective I",
+      "semester": 5,
+      "creditHours": 6,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Mobile Applications Development",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Artificial Intelligence",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Elective II",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Technical and Business Writing",
+      "semester": 5,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "System and Network Administration",
+      "semester": 6,
+      "creditHours": 4,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Elective III",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Elective IV",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "elective",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Project",
+      "semester": 6,
+      "creditHours": 6,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Fundamentals of Economics and Management",
+      "semester": 6,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Supervised Industrial / Field Training I",
+      "semester": 7,
+      "creditHours": 16,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Supervised Industrial / Field Training II",
+      "semester": 8,
+      "creditHours": 16,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
     }
   ],
-  "electivePools": []
+  "electivePools": [],
+  "description": "UOL lists 138 total credit hours, but the displayed course rows add to 137 and several fee-table semester totals differ from the roadmap. The source values are retained and the aggregate needs confirmation.",
+  "needsReview": true
 }

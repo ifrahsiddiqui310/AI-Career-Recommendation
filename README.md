@@ -12,6 +12,10 @@ Use Node.js 22 or newer and install workspace dependencies with `npm install`. C
 
 The web app expects the API at `http://localhost:4000/api/v1` by default. Set `VITE_API_BASE` to override it. Playwright accessibility and screenshot checks are available through `npm run test:e2e --workspace @tracepath/web` after installing the Playwright Chromium browser.
 
+## Curriculum data
+
+All 12 seeded program entries now show courses in every semester. The BS Artificial Intelligence entry displays the UOL BS Robotics and Artificial Intelligence roadmap it links to; this is not a distinct, verified BS AI curriculum, so its separate total credit hours remain under review. Other published credit or placement discrepancies remain flagged. Speculative course ideas stay separate from official courses and recommendation scoring. See [docs/data-report.md](docs/data-report.md) and [docs/open-data-items.md](docs/open-data-items.md).
+
 Phase 5 adds optional explanations and semantic skill suggestions behind API feature flags. Template explanations work without an AI key. To enable NVIDIA NIM features, set `NVIDIA_API_KEY`, `LLM_MODEL`, and the matching `ENABLE_*` flags in an untracked `.env`. Never put API keys in source files or commit them. Create or rotate an administrator using `ADMIN_EMAIL`, `ADMIN_NAME`, and `ADMIN_PASSWORD` in the local environment, then run `npm run admin:create`; public registration cannot grant administrator access.
 
 ## Phase 6 delivery and deployment

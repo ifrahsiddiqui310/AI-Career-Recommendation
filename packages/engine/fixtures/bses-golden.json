@@ -24,7 +24,7 @@
         "ict-and-prompt-engineering": "completed",
         "ideology-and-constitution-of-pakistan": "completed",
         "islamic-studies": "completed",
-        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "pre-calculus": "completed",
         "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed"
       },
       "selectedElectives": [],
@@ -46,7 +46,7 @@
         "ict-and-prompt-engineering": "completed",
         "ideology-and-constitution-of-pakistan": "completed",
         "islamic-studies": "completed",
-        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "pre-calculus": "completed",
         "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
         "programming-fundamentals": "in_progress",
         "digital-logic-design": "in_progress",
@@ -78,7 +78,7 @@
         "ict-and-prompt-engineering": "completed",
         "ideology-and-constitution-of-pakistan": "completed",
         "islamic-studies": "completed",
-        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "pre-calculus": "completed",
         "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
         "programming-fundamentals": "completed",
         "digital-logic-design": "completed",
@@ -111,7 +111,7 @@
         "ict-and-prompt-engineering": "completed",
         "ideology-and-constitution-of-pakistan": "completed",
         "islamic-studies": "completed",
-        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "pre-calculus": "completed",
         "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
         "programming-fundamentals": "completed",
         "digital-logic-design": "completed",
@@ -126,7 +126,12 @@
         "numerical-computing-systems": "completed",
         "data-structures-and-algorithms": "completed",
         "embedded-software-system-lab": "completed",
-        "remaining-semester-4-courses-not-read": "completed"
+        "computer-architecture": "completed",
+        "integrated-circuits": "completed",
+        "entrepreneurship": "completed",
+        "exploratory-data-analysis": "completed",
+        "expository-writing": "completed",
+        "internship-i": "completed"
       },
       "selectedElectives": [],
       "selfSkills": [],
@@ -147,7 +152,7 @@
         "ict-and-prompt-engineering": "completed",
         "ideology-and-constitution-of-pakistan": "completed",
         "islamic-studies": "completed",
-        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "pre-calculus": "completed",
         "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
         "programming-fundamentals": "completed",
         "digital-logic-design": "completed",
@@ -162,7 +167,12 @@
         "numerical-computing-systems": "completed",
         "data-structures-and-algorithms": "completed",
         "embedded-software-system-lab": "completed",
-        "remaining-semester-4-courses-not-read": "completed",
+        "computer-architecture": "completed",
+        "integrated-circuits": "completed",
+        "entrepreneurship": "completed",
+        "exploratory-data-analysis": "completed",
+        "expository-writing": "completed",
+        "internship-i": "completed",
         "embedded-system-architecture": "completed",
         "embedded-system-development": "completed",
         "operating-systems": "completed",
@@ -192,7 +202,7 @@
         "ict-and-prompt-engineering": "completed",
         "ideology-and-constitution-of-pakistan": "completed",
         "islamic-studies": "completed",
-        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "pre-calculus": "completed",
         "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
         "programming-fundamentals": "completed",
         "digital-logic-design": "completed",
@@ -207,7 +217,12 @@
         "numerical-computing-systems": "completed",
         "data-structures-and-algorithms": "completed",
         "embedded-software-system-lab": "completed",
-        "remaining-semester-4-courses-not-read": "completed",
+        "computer-architecture": "completed",
+        "integrated-circuits": "completed",
+        "entrepreneurship": "completed",
+        "exploratory-data-analysis": "completed",
+        "expository-writing": "completed",
+        "internship-i": "completed",
         "embedded-system-architecture": "completed",
         "embedded-system-development": "completed",
         "operating-systems": "completed",
@@ -223,16 +238,12 @@
         {
           "skillId": "tinyml_edge_ai",
           "level": "strong",
-          "evidence": [
-            "project"
-          ]
+          "evidence": ["project"]
         },
         {
           "skillId": "ml_fundamentals",
           "level": "working",
-          "evidence": [
-            "project"
-          ]
+          "evidence": ["project"]
         }
       ],
       "interests": []
@@ -251,37 +262,27 @@
         {
           "skillId": "ml_fundamentals",
           "level": "strong",
-          "evidence": [
-            "project"
-          ]
+          "evidence": ["project"]
         },
         {
           "skillId": "python",
           "level": "strong",
-          "evidence": [
-            "project"
-          ]
+          "evidence": ["project"]
         },
         {
           "skillId": "deep_learning",
           "level": "working",
-          "evidence": [
-            "project"
-          ]
+          "evidence": ["project"]
         },
         {
           "skillId": "math_foundations",
           "level": "working",
-          "evidence": [
-            "project"
-          ]
+          "evidence": ["project"]
         },
         {
           "skillId": "data_structures_algorithms",
           "level": "working",
-          "evidence": [
-            "project"
-          ]
+          "evidence": ["project"]
         }
       ],
       "interests": []
@@ -301,7 +302,7 @@
         "ict-and-prompt-engineering": "completed",
         "ideology-and-constitution-of-pakistan": "completed",
         "islamic-studies": "completed",
-        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "pre-calculus": "completed",
         "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
         "programming-fundamentals": "completed",
         "digital-logic-design": "completed",
@@ -320,16 +321,12 @@
         {
           "skillId": "microcontrollers",
           "level": "working",
-          "evidence": [
-            "internship"
-          ]
+          "evidence": ["internship"]
         },
         {
           "skillId": "iot_connectivity",
           "level": "aware",
-          "evidence": [
-            "project"
-          ]
+          "evidence": ["project"]
         }
       ],
       "interests": [
@@ -358,7 +355,7 @@
         "ict-and-prompt-engineering": "completed",
         "ideology-and-constitution-of-pakistan": "completed",
         "islamic-studies": "completed",
-        "pre-calculus-deficiency-course-zero-credit": "completed",
+        "pre-calculus": "completed",
         "understanding-of-the-holy-qur-an-i-translation-of-the-holy-qur-an-i": "completed",
         "programming-fundamentals": "completed",
         "digital-logic-design": "completed",
@@ -373,7 +370,12 @@
         "numerical-computing-systems": "completed",
         "data-structures-and-algorithms": "completed",
         "embedded-software-system-lab": "completed",
-        "remaining-semester-4-courses-not-read": "completed",
+        "computer-architecture": "completed",
+        "integrated-circuits": "completed",
+        "entrepreneurship": "completed",
+        "exploratory-data-analysis": "completed",
+        "expository-writing": "completed",
+        "internship-i": "completed",
         "embedded-system-architecture": "completed",
         "embedded-system-development": "completed",
         "operating-systems": "completed",

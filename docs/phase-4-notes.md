@@ -7,6 +7,8 @@
 - Added the landing, intake, results, career, program explorer, compare, method, profile, design-reference, and not-found routes.
 - Typeset the scoring formulas on the Method page with KaTeX.
 - Added a typed API client validated with shared Zod schemas, TanStack Query, local draft persistence, retry/error states, and responsive controls.
+- Added four clearly non-official course-topic ideas for each of the 12 currently seeded programs. They are served separately from program roadmaps, have no semester or credit-hour values, and are excluded from engine scoring.
+- Added data validation to ensure every seeded program has suggestions, suggestions do not duplicate official course titles, and suggestion records remain separate from seed curriculum.
 - Recommendation reads return the stored profile snapshot so results can report the actual completed-course count. Mongoose catalogue responses strip `_id`/`__v` and seed-only `dataVersion` metadata, which are not part of the shared API schemas.
 - Added Playwright page accessibility checks using axe-core and screenshot generation at 320, 768, and 1440 px in light and dark themes.
 
@@ -20,9 +22,9 @@
 
 ## Checks and known gaps
 
-- Playwright + axe checks and six responsive screenshot cases are authored in `apps/web/e2e/pages.spec.ts`; screenshots are written to `docs/phase-4-screenshots/` when the suite runs.
-- Checks were not executable in this workspace session: Node.js/npm are not installed. Therefore axe results, screenshots, lint, typecheck, production build, and Lighthouse scores remain unverified.
+- `npm run lint`, `npm run typecheck`, `npm test`, and `npm run data:validate` pass. The API production build and compiled catalogue-module load also pass. The targeted Playwright course-ideas test passes, including an axe check scoped to the new section; six responsive homepage screenshots were generated at 320, 768, and 1440 px in light and dark themes.
+- The full Playwright suite is not green: 15 tests passed and 8 failed, including color-contrast findings from shared styles on unchanged pages and an existing results-error assertion. Lighthouse scores remain unverified.
 - Results use real recommendation API payloads, but the full recommendation flow still depends on a running, seeded MongoDB-backed API.
 - The API's recommendation snapshot retains anonymous student input for the existing 30-day recommendation lifetime; authentication/profile sync is outside this phase.
 - The `/admin/*` route remains reserved for Phase 5. Career market evidence, faculty review, and incomplete program source extracts remain data work, not UI claims.
-- This workspace has no `.git` directory, so a phase tag cannot be created here.
+- This incremental change does not complete the remaining Phase 4 acceptance criteria; no phase tag was created.

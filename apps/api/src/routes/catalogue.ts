@@ -1,11 +1,17 @@
+import { readFileSync } from "node:fs";
 import { Router } from "express";
 import { z } from "zod";
+import { CourseIdeasByProgramSchema } from "@tracepath/shared";
 import type { DataRepository } from "../types.js";
 import { HttpError } from "../http/errors.js";
 import { featureFlags } from "../services/features.js";
 
 const SlugSchema = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 const cache = "public, max-age=300, stale-while-revalidate=600";
+const courseIdeasByProgram = CourseIdeasByProgramSchema.parse(
+  JSON.parse(readFileSync(new URL("../../../../data/suggestions/course-ideas.json", import.meta.url), "utf8")),
+);
+const courseIdeasNotice = "These are brainstorming ideas, not confirmed UOL course offerings. They have no semester or credit-hour values, are not part of the official roadmap, and never affect recommendation scores.";
 
 export function catalogueRouter(repository: DataRepository): Router {
   const router = Router();
@@ -23,6 +29,18 @@ export function catalogueRouter(repository: DataRepository): Router {
     if (!program) throw new HttpError(404, "NOT_FOUND", "Program not found.");
     response.setHeader("Cache-Control", cache);
     response.json(program);
+  });
+  router.get("/programs/:slug/course-ideas", async (request, response) => {
+    const slug = SlugSchema.parse(request.params.slug);
+    const program = await repository.getProgram(slug);
+    if (!program) throw new HttpError(404, "NOT_FOUND", "Program not found.");
+    response.setHeader("Cache-Control", cache);
+    response.json({
+      programSlug: slug,
+      status: "suggested_not_official",
+      notice: courseIdeasNotice,
+      ideas: Object.prototype.hasOwnProperty.call(courseIdeasByProgram, slug) ? courseIdeasByProgram[slug] : [],
+    });
   });
   router.get("/skills", async (_request, response) => {
     response.setHeader("Cache-Control", cache);

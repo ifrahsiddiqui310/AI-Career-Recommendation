@@ -20,6 +20,7 @@ export const openApiDocument = {
     "/health": { get: { summary: "Health and data version", responses: { "200": { description: "Service health" } } } },
     "/programs": { get: { summary: "List programs", responses: { "200": { description: "Program catalogue" } } } },
     "/programs/{slug}": { get: { summary: "Get a program and roadmap", parameters: [{ in: "path", name: "slug", required: true, schema: { type: "string" } }], responses: { "200": { description: "Program detail" }, "404": { description: "Not found" } } } },
+    "/programs/{slug}/course-ideas": { get: { summary: "Get clearly labeled, non-official course ideas excluded from roadmap and scoring", parameters: [{ in: "path", name: "slug", required: true, schema: { type: "string" } }], responses: { "200": { description: "Suggested course ideas and non-official notice" }, "404": { description: "Program not found" } } } },
     "/skills": { get: { summary: "List skills", responses: { "200": { description: "Skill ontology" } } } },
     "/skills/suggest": { post: { summary: "Suggest ontology skills for user-confirmed free text", responses: { "200": { description: "Candidate skill IDs and reasons" }, "404": { description: "Feature disabled" } } } },
     "/careers": { get: { summary: "List careers", responses: { "200": { description: "Career catalogue" } } } },

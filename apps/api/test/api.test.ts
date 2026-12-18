@@ -13,7 +13,11 @@ import type { EngineDataset, StudentInput } from "@tracepath/engine";
 
 class MemoryRepository implements DataRepository {
   readonly programs: JsonRecord[] = [
-    { slug: "bs-embedded-systems", name: "Bachelor of Science in Embedded Systems" },
+    {
+      slug: "bs-embedded-systems",
+      name: "Bachelor of Science in Embedded Systems",
+      courses: [{ title: "Course One", semester: 1, creditHours: 3, kind: "core", placementVerified: true }],
+    },
   ];
   readonly skills: JsonRecord[] = [{ id: "c_cpp", name: "C/C++" }];
   readonly careers: JsonRecord[] = [
@@ -93,6 +97,28 @@ describe("Tracepath API Phase 2", () => {
       status: "ok",
       dataVersion: "test-data-version",
     });
+  });
+
+  it("serves non-official course ideas without adding them to roadmaps or recommendation scores", async () => {
+    const { app, repository } = createHarness();
+    const student = {
+      programSlug: "bs-embedded-systems",
+      currentSemester: 1,
+      courseStatus: {},
+      selectedElectives: [],
+      selfSkills: [],
+    };
+    const baseline = await request(app).post("/api/v1/recommendations").send(student).expect(201);
+    const ideas = await request(app).get("/api/v1/programs/bs-embedded-systems/course-ideas").expect(200);
+    expect(ideas.body.status).toBe("suggested_not_official");
+    expect(ideas.body.notice).toContain("not confirmed UOL course offerings");
+    expect(ideas.body.ideas.length).toBeGreaterThan(0);
+    expect(repository.engineDataset.program.courses.map((course) => course.title)).toEqual(["Course One"]);
+    const program = await request(app).get("/api/v1/programs/bs-embedded-systems").expect(200);
+    expect(program.body.courses.map((course: { title: string }) => course.title)).toEqual(["Course One"]);
+    const after = await request(app).post("/api/v1/recommendations").send(student).expect(201);
+    expect(after.body.results).toEqual(baseline.body.results);
+    await request(app).get("/api/v1/programs/not-a-program/course-ideas").expect(404);
   });
 
   it("returns standard errors for malformed parameters and Mongo operators", async () => {

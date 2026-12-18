@@ -13,7 +13,7 @@
   "durationSemesters": 8,
   "totalCreditHours": 142,
   "sourceUrl": "https://is.uol.edu.pk/course/bachelor-of-science-in-embedded-systems/",
-  "verifiedAt": "2026-12-17",
+  "verifiedAt": "2026-12-18",
   "dataConfidence": "partial",
   "courses": [
     {
@@ -65,7 +65,7 @@
       "needsReview": false
     },
     {
-      "title": "Pre-Calculus (deficiency course, zero credit)",
+      "title": "Pre-Calculus",
       "semester": 1,
       "creditHours": 0,
       "kind": "math",
@@ -73,7 +73,7 @@
       "needsReview": false
     },
     {
-      "title": "Understanding of the Holy Qur'an I / Translation of the Holy Qur'an I",
+      "title": "Understanding of the Holy Qur'an - I/ Translation of the Holy Qur'an - I",
       "semester": 1,
       "creditHours": 1,
       "kind": "general",
@@ -163,10 +163,26 @@
     {
       "title": "Numerical Computing Systems",
       "semester": 3,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Software Architecture",
+      "semester": 3,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Understanding of the Holy Qur'an - II/ Translation of the Holy Qur'an - II",
+      "semester": 3,
+      "creditHours": 1,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Data Structures and Algorithms",
@@ -177,202 +193,282 @@
       "needsReview": false
     },
     {
-      "title": "Embedded Software System Lab",
+      "title": "Computer Architecture",
       "semester": 4,
-      "creditHours": null,
-      "kind": "lab",
+      "creditHours": 3,
+      "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "(remaining Semester 4 courses not read)",
+      "title": "Integrated Circuits",
       "semester": 4,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
-      "placementVerified": false,
-      "needsReview": true
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Embedded Software System Lab",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "lab",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Entrepreneurship",
+      "semester": 4,
+      "creditHours": 2,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Exploratory Data Analysis",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Expository Writing",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Internship I",
+      "semester": 4,
+      "creditHours": 3,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Introduction to Artificial Intelligence",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Embedded System Architecture",
       "semester": 5,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
       "title": "Embedded System Development",
       "semester": 5,
-      "creditHours": null,
+      "creditHours": 2,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
       "title": "Operating Systems",
       "semester": 5,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Cyber Networks and Security",
+      "semester": 5,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "System on Chip Design",
       "semester": 5,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "Intelligent Database Systems",
-      "semester": 6,
-      "creditHours": null,
-      "kind": "core",
+      "title": "Translation of the Holy Qur'an - III",
+      "semester": 5,
+      "creditHours": 0,
+      "kind": "general",
       "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Python for Embedded Systems",
-      "semester": 6,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "System on Chip Design Verification",
-      "semester": 6,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
-    },
-    {
-      "title": "Secure Embedded Systems",
-      "semester": 6,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
       "title": "Machine Learning Operations",
       "semester": 6,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Artificial Intelligence Accelerators",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Intelligent Database Systems",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Python for Embedded Systems",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "System on Chip Design Verification",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Secure Embedded Systems",
+      "semester": 6,
+      "creditHours": 2,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Internship II",
+      "semester": 6,
+      "creditHours": 3,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Intelligent Vision Systems",
       "semester": 7,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
+    },
+    {
+      "title": "Intelligent Control",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "AI-Driven Security Operations",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Deep and Reinforcement Learning",
+      "semester": 7,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Cybersecurity for IoT Systems",
       "semester": 7,
-      "creditHours": null,
+      "creditHours": 3,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
       "title": "Career Development Workshop",
       "semester": 7,
-      "creditHours": null,
+      "creditHours": 1,
       "kind": "general",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
       "title": "Architecture of AI Agents",
       "semester": 7,
-      "creditHours": null,
+      "creditHours": 2,
       "kind": "core",
       "placementVerified": true,
-      "needsReview": true
+      "needsReview": false
     },
     {
-      "title": "(not read; expected to hold final-year project and remaining electives)",
+      "title": "Understanding of the Holy Qur'an - IV",
+      "semester": 7,
+      "creditHours": 0,
+      "kind": "general",
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Capstone Project",
       "semester": 8,
-      "creditHours": null,
-      "kind": "core",
-      "placementVerified": false,
-      "needsReview": true
+      "creditHours": 3,
+      "kind": "project",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
-      "title": "Intelligent Control",
-      "semester": null,
-      "creditHours": null,
+      "title": "AI Security Ethics",
+      "semester": 8,
+      "creditHours": 2,
       "kind": "core",
-      "placementVerified": false,
-      "needsReview": true
+      "placementVerified": true,
+      "needsReview": false
+    },
+    {
+      "title": "Cloud Computing",
+      "semester": 8,
+      "creditHours": 3,
+      "kind": "core",
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Multi-Agent AI Systems",
-      "semester": null,
-      "creditHours": null,
+      "semester": 8,
+      "creditHours": 3,
       "kind": "core",
-      "placementVerified": false,
-      "needsReview": true
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Real-Time AI Systems",
-      "semester": null,
-      "creditHours": null,
+      "semester": 8,
+      "creditHours": 3,
       "kind": "core",
-      "placementVerified": false,
-      "needsReview": true
+      "placementVerified": true,
+      "needsReview": false
     },
     {
       "title": "Signals and Systems",
       "semester": null,
       "creditHours": null,
       "kind": "core",
-      "placementVerified": false,
-      "needsReview": true
-    },
-    {
-      "title": "Machine Learning",
-      "semester": null,
-      "creditHours": null,
-      "kind": "elective",
-      "placementVerified": false,
-      "needsReview": true
-    },
-    {
-      "title": "Deep Learning",
-      "semester": null,
-      "creditHours": null,
-      "kind": "elective",
-      "placementVerified": false,
-      "needsReview": true
-    },
-    {
-      "title": "Artificial Intelligence",
-      "semester": null,
-      "creditHours": null,
-      "kind": "elective",
-      "placementVerified": false,
-      "needsReview": true
-    },
-    {
-      "title": "Generative AI",
-      "semester": null,
-      "creditHours": null,
-      "kind": "elective",
-      "placementVerified": false,
-      "needsReview": true
-    },
-    {
-      "title": "Natural Language Processing",
-      "semester": null,
-      "creditHours": null,
-      "kind": "elective",
       "placementVerified": false,
       "needsReview": true
     }
@@ -390,6 +486,7 @@
       ]
     }
   ],
-  "description": "The curriculum covers programming fundamentals, digital logic design, signals and systems, embedded system architecture, operating systems, Python for embedded systems, and system-on-chip design. Named career outcomes include embedded systems developer, IoT specialist, and robotics engineer, with higher studies as another pathway across consumer electronics, automotive, aerospace, and healthcare.",
-  "admissionNote": "UOL admission guide: applicants need 12 years of education (FSc Pre-Engineering or Pre-Medical, ICS with Maths, DAE in a relevant field, FA (IT), or equivalent) with minimum 45% marks. Pre-Medical and FA (IT) applicants complete a Pre-Calculus / Mathematics deficiency course. The UOL entry test is mandatory; UOL is HEC recognised; morning classes run Monday to Friday. Display context only; this note is not eligibility logic."
+  "description": "The curriculum covers programming fundamentals, digital logic design, signals and systems, embedded system architecture, operating systems, Python for embedded systems, and system-on-chip design. The overview says a mandatory internship is integrated into the final semester, while the semester list places Internship I in semester 4 and Internship II in semester 6. Named career outcomes include embedded systems developer, IoT specialist, and robotics engineer; clarify the internship statement with UOL.",
+  "admissionNote": "UOL admission guide: applicants need 12 years of education (FSc Pre-Engineering or Pre-Medical, ICS with Maths, DAE in a relevant field, FA (IT), or equivalent) with minimum 45% marks. Pre-Medical and FA (IT) applicants complete a Pre-Calculus / Mathematics deficiency course. The UOL entry test is mandatory; UOL is HEC recognised; morning classes run Monday to Friday. Display context only; this note is not eligibility logic.",
+  "needsReview": true
 }
