@@ -230,6 +230,7 @@ export const ProfileSchema = z.object({
   updatedAt: z.date(),
 });
 export const RecommendationSchema = z.object({
+  userId: z.string().optional(),
   profileSnapshot: z.unknown(),
   engineVersion: z.string(),
   dataVersion: z.string(),
@@ -262,6 +263,7 @@ export const RegisterInputSchema = z
 export const LoginInputSchema = z
   .object({ email: z.string().email().max(254), password: z.string().min(1).max(128) })
   .strict();
+export const DeleteAccountInputSchema = z.object({ password: z.string().min(1).max(128) }).strict();
 export const CourseStatusSchema = z
   .object({
     courseTitle: z.string().min(1).max(200),

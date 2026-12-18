@@ -1,8 +1,19 @@
-import { useState } from 'react';
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { useEffect, useState, type FormEvent } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { useQuery } from '@tanstack/react-query';
-import { getCareer, getCourseIdeas, getProgram, getPrograms } from '../lib/api.js';
-import { ErrorNotice, LoadingBlock, SectionMarker } from '../components/ui.js';
+import {
+  ApiError,
+  deleteAccount,
+  getCareer,
+  getCourseIdeas,
+  getCurrentUser,
+  getProgram,
+  getPrograms,
+  login,
+  logout,
+  register,
+} from '../lib/api.js';
+import { Button, ErrorNotice, LoadingBlock, SectionMarker } from '../components/ui.js';
 import { TraceMap } from '../components/trace-map.js';
 import { RoadmapTimeline } from '../components/roadmap.js';
 
@@ -470,6 +481,64 @@ export function MyProfilePage() {
     queryKey: ['program', draft?.programSlug ?? 'bs-embedded-systems'],
     queryFn: () => getProgram(draft?.programSlug ?? 'bs-embedded-systems'),
   });
+  const queryClient = useQueryClient();
+  const accountQuery = useQuery({ queryKey: ['account'], queryFn: getCurrentUser, retry: false });
+  const [accountUser, setAccountUser] = useState<{
+    id: string;
+    email: string;
+    name: string;
+    role: 'student' | 'admin';
+  } | null>(null);
+  const [accountMode, setAccountMode] = useState<'login' | 'register'>('login');
+  const [accountName, setAccountName] = useState('');
+  const [accountEmail, setAccountEmail] = useState('');
+  const [accountPassword, setAccountPassword] = useState('');
+  const [deletePassword, setDeletePassword] = useState('');
+  const [accountDeleted, setAccountDeleted] = useState(false);
+  useEffect(() => {
+    if (accountQuery.data) setAccountUser(accountQuery.data.user);
+  }, [accountQuery.data]);
+  const accountMutation = useMutation({
+    mutationFn: () =>
+      accountMode === 'register'
+        ? register(accountName, accountEmail, accountPassword)
+        : login(accountEmail, accountPassword),
+    onSuccess: ({ user }) => {
+      setAccountUser(user);
+      setAccountDeleted(false);
+      void queryClient.setQueryData(['account'], { user });
+    },
+  });
+  const logoutMutation = useMutation({
+    mutationFn: logout,
+    onSuccess: () => {
+      setAccountUser(null);
+      void queryClient.removeQueries({ queryKey: ['account'] });
+    },
+  });
+  const deleteMutation = useMutation({
+    mutationFn: () => deleteAccount(deletePassword),
+    onSuccess: () => {
+      setAccountUser(null);
+      setDeletePassword('');
+      setAccountDeleted(true);
+      void queryClient.removeQueries({ queryKey: ['account'] });
+    },
+  });
+  const accountQueryError =
+    accountQuery.error instanceof ApiError && accountQuery.error.status !== 401
+      ? accountQuery.error.message
+      : accountQuery.error && !(accountQuery.error instanceof ApiError)
+        ? 'We could not check your account. Try again.'
+        : null;
+  const submitAccount = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    accountMutation.mutate();
+  };
+  const submitDeletion = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    deleteMutation.mutate();
+  };
   const completed = Object.values(draft?.courseStatus ?? {}).filter(
     (status) => status === 'completed',
   ).length;
@@ -521,6 +590,152 @@ export function MyProfilePage() {
         Tracepath currently stores this draft in local browser storage. Anonymous recommendation
         snapshots expire after 30 days.
       </p>
+      <section className="section account-section" aria-labelledby="account-heading">
+        <SectionMarker number="02" label="Account and privacy" />
+        <h2 id="account-heading">Manage account data.</h2>
+        <p>
+          Recommendations created while signed in are private to your account. You can permanently
+          delete your account and its saved profile, recommendations, and linked feedback.
+        </p>
+        {accountQuery.isLoading && !accountUser ? (
+          <LoadingBlock label="Checking account status" />
+        ) : accountUser ? (
+          <>
+            <p>
+              Signed in as <strong>{accountUser.email}</strong>.
+            </p>
+            {logoutMutation.isError && (
+              <ErrorNotice
+                message={
+                  logoutMutation.error instanceof Error
+                    ? logoutMutation.error.message
+                    : 'We could not end this session.'
+                }
+              />
+            )}
+            {deleteMutation.isError && (
+              <ErrorNotice
+                message={
+                  deleteMutation.error instanceof Error
+                    ? deleteMutation.error.message
+                    : 'We could not delete this account.'
+                }
+              />
+            )}
+            <div className="button-row">
+              <Button
+                className="secondary"
+                type="button"
+                disabled={logoutMutation.isPending}
+                onClick={() => logoutMutation.mutate()}
+              >
+                Sign out
+              </Button>
+            </div>
+            <form className="account-form" onSubmit={submitDeletion}>
+              <h3>Delete account</h3>
+              <p>
+                This cannot be undone. Enter your password to remove your account data. Anonymous
+                results created before signing in remain available by their link until they expire.
+              </p>
+              <div className="field">
+                <label htmlFor="delete-account-password">Current password</label>
+                <input
+                  autoComplete="current-password"
+                  className="input"
+                  id="delete-account-password"
+                  onChange={(event) => setDeletePassword(event.target.value)}
+                  required
+                  type="password"
+                  value={deletePassword}
+                />
+              </div>
+              <Button className="danger" disabled={deleteMutation.isPending} type="submit">
+                {deleteMutation.isPending ? 'Deleting account…' : 'Permanently delete account'}
+              </Button>
+            </form>
+          </>
+        ) : (
+          <>
+            {accountQueryError && <ErrorNotice message={accountQueryError} />}
+            {accountMutation.isError && (
+              <ErrorNotice
+                message={
+                  accountMutation.error instanceof Error
+                    ? accountMutation.error.message
+                    : 'We could not complete account access.'
+                }
+              />
+            )}
+            {accountDeleted && (
+              <p className="notice" role="status">
+                Your account and linked data have been deleted.
+              </p>
+            )}
+            <form className="account-form" onSubmit={submitAccount}>
+              <h3>{accountMode === 'register' ? 'Create an account' : 'Sign in'}</h3>
+              {accountMode === 'register' && (
+                <div className="field">
+                  <label htmlFor="account-name">Name</label>
+                  <input
+                    autoComplete="name"
+                    className="input"
+                    id="account-name"
+                    maxLength={80}
+                    onChange={(event) => setAccountName(event.target.value)}
+                    required
+                    value={accountName}
+                  />
+                </div>
+              )}
+              <div className="field">
+                <label htmlFor="account-email">Email</label>
+                <input
+                  autoComplete="email"
+                  className="input"
+                  id="account-email"
+                  onChange={(event) => setAccountEmail(event.target.value)}
+                  required
+                  type="email"
+                  value={accountEmail}
+                />
+              </div>
+              <div className="field">
+                <label htmlFor="account-password">Password</label>
+                <input
+                  autoComplete={accountMode === 'register' ? 'new-password' : 'current-password'}
+                  className="input"
+                  id="account-password"
+                  minLength={accountMode === 'register' ? 10 : 1}
+                  onChange={(event) => setAccountPassword(event.target.value)}
+                  required
+                  type="password"
+                  value={accountPassword}
+                />
+              </div>
+              <div className="button-row">
+                <Button disabled={accountMutation.isPending} type="submit">
+                  {accountMutation.isPending
+                    ? 'Please wait…'
+                    : accountMode === 'register'
+                      ? 'Create account'
+                      : 'Sign in'}
+                </Button>
+                <Button
+                  className="secondary"
+                  onClick={() => {
+                    setAccountMode(accountMode === 'register' ? 'login' : 'register');
+                    accountMutation.reset();
+                  }}
+                  type="button"
+                >
+                  {accountMode === 'register' ? 'I already have an account' : 'Create an account'}
+                </Button>
+              </div>
+            </form>
+          </>
+        )}
+      </section>
     </div>
   );
 }

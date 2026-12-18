@@ -33,6 +33,7 @@ export interface DataRepository {
   getEngineDataset(programSlug: string): Promise<EngineDataset | null>;
   getDegreeFitDataset(): Promise<DegreeFitDataset | null>;
   createRecommendation(input: {
+    userId?: string;
     profileSnapshot: StudentInput;
     engineVersion: string;
     dataVersion: string;
@@ -43,7 +44,9 @@ export interface DataRepository {
   deleteRecommendation(id: string): Promise<boolean>;
   findUserByEmail(email: string): Promise<AuthUser | null>;
   findUserById(id: string): Promise<AuthUser | null>;
+  findUserByIdWithPasswordHash(id: string): Promise<AuthUser | null>;
   createUser(input: { email: string; passwordHash: string; name: string }): Promise<AuthUser>;
+  deleteAccount(id: string, anonymousToken?: string): Promise<boolean>;
   getProfile(owner: { userId?: string; anonymousToken?: string }): Promise<ProfileRecord | null>;
   saveProfile(
     owner: { userId?: string; anonymousToken?: string },

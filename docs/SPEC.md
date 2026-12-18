@@ -523,7 +523,7 @@ Career       { slug, title, family, summary, requirements:[{skillId,tier,weight,
 User         { email, passwordHash, name, role: "student"|"admin", createdAt }
 Profile      { userId?, anonymousToken?, programId, currentSemester, courseStatus, selectedElectives,
                selfSkills, interests, updatedAt }
-Recommendation{ profileSnapshot, engineVersion, dataVersion, results:[CareerResult], createdAt, expiresAt }
+Recommendation{ userId?, profileSnapshot, engineVersion, dataVersion, results:[CareerResult], createdAt, expiresAt }
 Feedback     { recommendationId, careerSlug, rating(1..5), agrees(boolean), comment?, createdAt }
 ```
 
@@ -541,6 +541,7 @@ Indexes: unique on slugs; `Recommendation.expiresAt` TTL (anonymous snapshots ex
 | `POST /recommendations/:id/explain`                        | Optional LLM narrative for one career (cached, fallback template)                   |
 | `GET /recommendations/:id/export`                          | PDF report (server-rendered)                                                        |
 | `POST /auth/register`, `/login`, `/logout`, `GET /auth/me` | Optional accounts                                                                   |
+| `DELETE /auth/me`                                          | Password-confirmed account deletion and cascade of linked account data              |
 | `GET/PUT /me/profile`                                      | Saved profile                                                                       |
 | `POST /feedback`                                           | Result feedback (feeds evaluation, Section 9)                                       |
 | `POST /admin/programs/import`                              | Validate and upsert a program JSON                                                  |

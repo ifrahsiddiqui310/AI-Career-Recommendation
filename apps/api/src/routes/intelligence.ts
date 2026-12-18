@@ -12,6 +12,9 @@ import { config } from '../config.js';
 import { featureFlags } from '../services/features.js';
 import { nvidiaChatCompletion } from '../services/nvidia.js';
 import { HttpError } from '../http/errors.js';
+import { optionalAuth } from '../http/middleware.js';
+import { assertRecommendationAccess } from '../services/recommendation-access.js';
+import type { DataRepository } from '../types.js';
 
 const ExplainInput = z.object({ careerSlug: z.string().min(1).max(100) }).strict();
 const SkillSuggestionInput = z.object({ text: z.string().trim().min(3).max(240) }).strict();
@@ -174,7 +177,7 @@ async function explanationFor(result: Record<string, unknown>) {
   return { ...value, cached: false };
 }
 
-export function intelligenceRouter(): Router {
+export function intelligenceRouter(repository: DataRepository): Router {
   const router = Router();
   router.post('/skills/suggest', async (request, response) => {
     if (!featureFlags.semanticSkills || !config.NVIDIA_API_KEY)
@@ -219,7 +222,7 @@ export function intelligenceRouter(): Router {
     }
   });
 
-  router.post('/feedback', async (request, response) => {
+  router.post('/feedback', optionalAuth(repository), async (request, response) => {
     if (!featureFlags.feedback) throw new HttpError(404, 'NOT_FOUND', 'Route not found.');
     const input = FeedbackInputSchema.parse(request.body);
     if (!/^[a-f\d]{24}$/i.test(input.recommendationId))
@@ -227,6 +230,7 @@ export function intelligenceRouter(): Router {
     const recommendation = await RecommendationModel.findById(input.recommendationId).lean().exec();
     if (!recommendation || new Date(recommendation.expiresAt).getTime() <= Date.now())
       throw new HttpError(404, 'NOT_FOUND', 'Recommendation not found.');
+    assertRecommendationAccess(recommendation, request.authUser?.id);
     if (!recommendation.results.some((item) => item.careerSlug === input.careerSlug))
       throw new HttpError(400, 'CAREER_NOT_IN_RESULT', 'Choose a career from this result.');
     const { comment, ...feedback } = input;
@@ -234,18 +238,24 @@ export function intelligenceRouter(): Router {
     response.status(201).json({ saved: true });
   });
 
-  router.post('/recommendations/:id/explain', async (request, response) => {
-    if (!/^[a-f\d]{24}$/i.test(request.params.id))
-      throw new HttpError(404, 'NOT_FOUND', 'Recommendation not found.');
-    const { careerSlug } = ExplainInput.parse(request.body);
-    const recommendation = await RecommendationModel.findById(request.params.id).lean().exec();
-    if (!recommendation || new Date(recommendation.expiresAt).getTime() <= Date.now())
-      throw new HttpError(404, 'NOT_FOUND', 'Recommendation not found.');
-    const result = recommendation.results.find((item) => item.careerSlug === careerSlug);
-    if (!result)
-      throw new HttpError(404, 'CAREER_NOT_IN_RESULT', 'Career not found in this result.');
-    response.setHeader('Cache-Control', 'private, no-store');
-    response.json(await explanationFor(result as Record<string, unknown>));
-  });
+  router.post(
+    '/recommendations/:id/explain',
+    optionalAuth(repository),
+    async (request, response) => {
+      const id = request.params.id;
+      if (typeof id !== 'string' || !/^[a-f\d]{24}$/i.test(id))
+        throw new HttpError(404, 'NOT_FOUND', 'Recommendation not found.');
+      const { careerSlug } = ExplainInput.parse(request.body);
+      const recommendation = await RecommendationModel.findById(id).lean().exec();
+      if (!recommendation || new Date(recommendation.expiresAt).getTime() <= Date.now())
+        throw new HttpError(404, 'NOT_FOUND', 'Recommendation not found.');
+      assertRecommendationAccess(recommendation, request.authUser?.id);
+      const result = recommendation.results.find((item) => item.careerSlug === careerSlug);
+      if (!result)
+        throw new HttpError(404, 'CAREER_NOT_IN_RESULT', 'Career not found in this result.');
+      response.setHeader('Cache-Control', 'private, no-store');
+      response.json(await explanationFor(result as Record<string, unknown>));
+    },
+  );
   return router;
 }

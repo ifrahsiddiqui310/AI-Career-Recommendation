@@ -282,6 +282,23 @@ export const suggestSkills = (text: string) =>
       body: JSON.stringify({ text }),
     },
   );
+export const register = (name: string, email: string, password: string) =>
+  requestJson(
+    '/auth/register',
+    z.object({
+      user: z.object({
+        id: z.string(),
+        email: z.string(),
+        name: z.string(),
+        role: z.enum(['student', 'admin']),
+      }),
+    }),
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, email, password }),
+    },
+  );
 export const login = (email: string, password: string) =>
   requestJson(
     '/auth/login',
@@ -299,6 +316,34 @@ export const login = (email: string, password: string) =>
       body: JSON.stringify({ email, password }),
     },
   );
+export async function deleteAccount(password: string): Promise<void> {
+  let response: Response;
+  try {
+    response = await fetch(`${base}/auth/me`, {
+      method: 'DELETE',
+      credentials: 'include',
+      headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+      body: JSON.stringify({ password }),
+    });
+  } catch {
+    throw new ApiError(
+      "We couldn't reach Tracepath. Your account was not deleted; try again in a moment.",
+    );
+  }
+  if (!response.ok) {
+    const body: unknown = await response.json().catch(() => null);
+    const parsedError = z
+      .object({ error: z.object({ message: z.string(), code: z.string() }) })
+      .safeParse(body);
+    throw new ApiError(
+      parsedError.success
+        ? parsedError.data.error.message
+        : 'The account could not be deleted. Try again.',
+      response.status,
+      parsedError.success ? parsedError.data.error.code : 'API_ERROR',
+    );
+  }
+}
 export const getCurrentUser = () =>
   requestJson(
     '/auth/me',

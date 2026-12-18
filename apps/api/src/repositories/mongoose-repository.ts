@@ -1,8 +1,10 @@
 import mongoose from 'mongoose';
 import { Confidence } from '@tracepath/shared';
 import {
+  AuditLogModel,
   CareerModel,
   CourseSkillModel,
+  FeedbackModel,
   ProfileModel,
   ProgramModel,
   RecommendationModel,
@@ -156,6 +158,18 @@ export const mongooseRepository: DataRepository = {
         }
       : null;
   },
+  async findUserByIdWithPasswordHash(id) {
+    const value = await UserModel.findById(id).select('+passwordHash').lean().exec();
+    return value
+      ? {
+          id: String(value._id),
+          email: value.email,
+          name: value.name,
+          role: value.role as AuthUser['role'],
+          passwordHash: value.passwordHash,
+        }
+      : null;
+  },
   async createUser(input) {
     const value = await UserModel.create({ ...input, role: 'student' });
     return {
@@ -164,6 +178,24 @@ export const mongooseRepository: DataRepository = {
       name: value.name,
       role: value.role as AuthUser['role'],
     };
+  },
+  async deleteAccount(id, anonymousToken) {
+    // Keep the user until dependent records are gone so a failed cascade can be retried.
+    const recommendations = await RecommendationModel.find({ userId: id })
+      .select('_id')
+      .lean()
+      .exec();
+    const recommendationIds = recommendations.map((recommendation) => String(recommendation._id));
+    if (recommendationIds.length > 0) {
+      await FeedbackModel.deleteMany({ recommendationId: { $in: recommendationIds } }).exec();
+    }
+    await RecommendationModel.deleteMany({ userId: id }).exec();
+    await ProfileModel.deleteMany({
+      $or: [{ userId: id }, ...(anonymousToken ? [{ anonymousToken }] : [])],
+    }).exec();
+    await AuditLogModel.deleteMany({ actorId: id }).exec();
+    const result = await UserModel.deleteOne({ _id: id }).exec();
+    return result.deletedCount > 0;
   },
   async getProfile(owner) {
     const value = await ProfileModel.findOne(owner).select('+anonymousToken').lean().exec();

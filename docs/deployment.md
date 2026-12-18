@@ -20,7 +20,9 @@
 - Seed and inspect the completeness dashboard. Do not mark unverified data reviewed to clear warnings.
 - Run the repository CI and browser accessibility suite from a Node 22 environment.
 - Verify secure, HTTP-only session cookies, CORS, API rate limits, admin bootstrap, backup policy, and recovery procedure.
-- Do not claim account-erasure support until account deletion and the ownership/deletion policy for recommendation snapshots are implemented and tested.
+- Students can register, sign in, and delete their account from `/me`; the API operation is `DELETE /api/v1/auth/me` and requires the signed-in user's password. It deletes the account, saved profile, the current browser's anonymous profile if present, account-owned recommendation snapshots, linked feedback, and audit records for that actor; retries can finish a partial cascade because the user record is removed last.
+- Recommendations created while signed in belong to that account and are hidden from other sessions. Anonymous snapshots remain bearer-ID controlled, expire after 30 days, and cannot be retroactively associated with an account. Deleting an account does not clear local browser drafts or anonymous snapshots created before signing in.
+- Test account deletion and ownership behavior in the target environment before launch; MongoDB child collections are deleted in sequence, so investigate and retry any reported deletion failure before confirming erasure.
 - Set up hosting-provider alerts and log retention. Sentry or equivalent error tracking is not configured in this repository yet.
 
 ## Local production build

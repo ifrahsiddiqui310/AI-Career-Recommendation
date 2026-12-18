@@ -68,6 +68,20 @@ async function mockCatalogue(page: Page, semanticSkills = false) {
           adminConsole: true,
         },
       });
+    if (pathname.endsWith('/auth/register') || pathname.endsWith('/auth/login'))
+      return route.fulfill({
+        status: pathname.endsWith('/auth/register') ? 201 : 200,
+        json: {
+          user: {
+            id: 'student-1',
+            email: 'student@example.com',
+            name: 'Student',
+            role: 'student',
+          },
+        },
+      });
+    if (pathname.endsWith('/auth/me') && route.request().method() === 'DELETE')
+      return route.fulfill({ status: 204 });
     if (pathname.endsWith('/auth/me'))
       return route.fulfill({
         status: 401,
@@ -205,6 +219,24 @@ test.describe('student page accessibility', () => {
       ).toEqual([]);
     });
   }
+
+  test('profile can register an account and delete it with password confirmation', async ({
+    page,
+  }) => {
+    await mockCatalogue(page);
+    await page.goto('/me');
+    await page.getByRole('button', { name: 'Create an account', exact: true }).click();
+    await page.getByLabel('Name').fill('Student');
+    await page.getByLabel('Email').fill('student@example.com');
+    await page.getByLabel('Password').fill('a-long-test-password');
+    await page.getByRole('button', { name: 'Create account', exact: true }).click();
+    await expect(page.getByText('Signed in as student@example.com.')).toBeVisible();
+    await page.getByLabel('Current password').fill('a-long-test-password');
+    await page.getByRole('button', { name: 'Permanently delete account' }).click();
+    await expect(page.getByRole('status')).toContainText(
+      'Your account and linked data have been deleted.',
+    );
+  });
 
   test('program course ideas are labeled non-official and kept separate from its roadmap', async ({
     page,

@@ -53,6 +53,7 @@ class MemoryRepository implements DataRepository {
   readonly users = new Map<string, AuthUser>();
   readonly profiles = new Map<string, ProfileRecord>();
   readonly recommendations = new Map<string, JsonRecord>();
+  readonly feedback = new Map<string, { recommendationId: string; comment?: string }>();
   readonly engineDataset: EngineDataset = {
     program: {
       slug: 'bs-embedded-systems',
@@ -133,6 +134,7 @@ class MemoryRepository implements DataRepository {
     return this.degreeFitDataset;
   }
   async createRecommendation(input: {
+    userId?: string;
     profileSnapshot: StudentInput;
     engineVersion: string;
     dataVersion: string;
@@ -155,6 +157,9 @@ class MemoryRepository implements DataRepository {
   async findUserById(id: string) {
     return this.users.get(id) ?? null;
   }
+  async findUserByIdWithPasswordHash(id: string) {
+    return this.users.get(id) ?? null;
+  }
   async createUser(input: { email: string; passwordHash: string; name: string }) {
     if (await this.findUserByEmail(input.email)) {
       throw Object.assign(new Error('duplicate'), { code: 11000 });
@@ -162,6 +167,20 @@ class MemoryRepository implements DataRepository {
     const user: AuthUser = { id: randomBytes(8).toString('hex'), ...input, role: 'student' };
     this.users.set(user.id, user);
     return user;
+  }
+  async deleteAccount(id: string, anonymousToken?: string) {
+    const recommendationIds = [...this.recommendations.entries()]
+      .filter(([, recommendation]) => recommendation.userId === id)
+      .map(([recommendationId]) => recommendationId);
+    for (const recommendationId of recommendationIds) {
+      this.recommendations.delete(recommendationId);
+      for (const [feedbackId, item] of this.feedback) {
+        if (item.recommendationId === recommendationId) this.feedback.delete(feedbackId);
+      }
+    }
+    this.profiles.delete(id);
+    if (anonymousToken) this.profiles.delete(anonymousToken);
+    return this.users.delete(id);
   }
   async getProfile(owner: { userId?: string; anonymousToken?: string }) {
     return this.profiles.get(owner.userId ?? owner.anonymousToken ?? '') ?? null;
@@ -309,6 +328,114 @@ describe('Tracepath API Phase 2', () => {
       .expect(409);
   });
 
+  it('associates signed-in recommendations with their account and hides them from other sessions', async () => {
+    const { app, repository } = createHarness();
+    const student = await request(app)
+      .post('/api/v1/auth/register')
+      .send({ email: 'owner@example.com', password: 'a-long-test-password', name: 'Owner' })
+      .expect(201);
+    const ownerCookie = student.headers['set-cookie'][0] as string;
+    const other = await request(app)
+      .post('/api/v1/auth/register')
+      .send({ email: 'other@example.com', password: 'a-long-test-password', name: 'Other' })
+      .expect(201);
+    const saved = await request(app)
+      .post('/api/v1/recommendations')
+      .set('Cookie', ownerCookie)
+      .send({
+        programSlug: 'bs-embedded-systems',
+        currentSemester: 1,
+        courseStatus: {},
+        selectedElectives: [],
+        selfSkills: [],
+      })
+      .expect(201);
+    expect(repository.recommendations.get(saved.body.id)?.userId).toBe(student.body.user.id);
+    await request(app).get(`/api/v1/recommendations/${saved.body.id}`).expect(404);
+    await request(app)
+      .get(`/api/v1/recommendations/${saved.body.id}`)
+      .set('Cookie', other.headers['set-cookie'][0] as string)
+      .expect(404);
+    await request(app)
+      .get(`/api/v1/recommendations/${saved.body.id}`)
+      .set('Cookie', ownerCookie)
+      .expect(200);
+  });
+
+  it('deletes an account and its owned profile, recommendations, and feedback after password confirmation', async () => {
+    const { app, repository } = createHarness();
+    const anonymousProfile = await request(app)
+      .put('/api/v1/me/profile')
+      .send({
+        programId: 'bs-embedded-systems',
+        currentSemester: 1,
+        courseStatus: [],
+        selectedElectives: [],
+        selfSkills: [],
+        interests: [],
+      })
+      .expect(200);
+    const anonymousCookie = (anonymousProfile.headers['set-cookie'][0] as string).split(';')[0];
+    const anonymousToken = anonymousCookie.split('=')[1];
+    const registered = await request(app)
+      .post('/api/v1/auth/register')
+      .send({ email: 'erase@example.com', password: 'a-long-test-password', name: 'Erase Me' })
+      .expect(201);
+    const cookie = (registered.headers['set-cookie'][0] as string).split(';')[0];
+    await request(app)
+      .put('/api/v1/me/profile')
+      .set('Cookie', cookie)
+      .send({
+        programId: 'bs-embedded-systems',
+        currentSemester: 1,
+        courseStatus: [],
+        selectedElectives: [],
+        selfSkills: [],
+        interests: [],
+      })
+      .expect(200);
+    const recommendation = await request(app)
+      .post('/api/v1/recommendations')
+      .set('Cookie', cookie)
+      .send({
+        programSlug: 'bs-embedded-systems',
+        currentSemester: 1,
+        courseStatus: {},
+        selectedElectives: [],
+        selfSkills: [],
+      })
+      .expect(201);
+    repository.feedback.set('feedback-1', {
+      recommendationId: recommendation.body.id,
+      comment: 'A personal note',
+    });
+
+    await request(app)
+      .delete('/api/v1/auth/me')
+      .set('Cookie', `${cookie}; ${anonymousCookie}`)
+      .send({ password: 'incorrect-password' })
+      .expect(401);
+    expect(repository.users.has(registered.body.user.id)).toBe(true);
+
+    const deleted = await request(app)
+      .delete('/api/v1/auth/me')
+      .set('Cookie', `${cookie}; ${anonymousCookie}`)
+      .send({ password: 'a-long-test-password' })
+      .expect(204);
+    expect(deleted.headers['set-cookie']).toEqual(
+      expect.arrayContaining([
+        expect.stringContaining('tracepath_session=;'),
+        expect.stringContaining('tracepath_profile=;'),
+      ]),
+    );
+    expect(repository.users.has(registered.body.user.id)).toBe(false);
+    expect(repository.profiles.has(registered.body.user.id)).toBe(false);
+    expect(repository.profiles.has(anonymousToken)).toBe(false);
+    expect(repository.recommendations.has(recommendation.body.id)).toBe(false);
+    expect(repository.feedback.has('feedback-1')).toBe(false);
+    await request(app).get('/api/v1/auth/me').set('Cookie', cookie).expect(401);
+  });
+
   it('uses generic credential failures and rejects expired sessions', async () => {
     const { app, repository } = createHarness();
     const passwordHash = await bcrypt.hash('correct-horse-battery', 4);
@@ -363,6 +490,7 @@ describe('Tracepath API Phase 2', () => {
     const docs = await request(app).get('/api/docs/openapi.json').expect(200);
     expect(docs.body.openapi).toBe('3.1.0');
     expect(docs.body.paths['/auth/register']).toBeTruthy();
+    expect(docs.body.paths['/auth/me'].delete).toBeTruthy();
     expect(docs.body.paths['/recommendations']).toBeTruthy();
     expect(docs.body.paths['/degree-recommendations']).toBeTruthy();
     await request(app).get('/api/docs').expect(200);

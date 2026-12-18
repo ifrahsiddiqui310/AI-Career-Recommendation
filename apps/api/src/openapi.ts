@@ -1,5 +1,6 @@
 import { toJSONSchema, type ZodType } from 'zod';
 import {
+  DeleteAccountInputSchema,
   LoginInputSchema,
   ProfileInputSchema,
   RegisterInputSchema,
@@ -109,6 +110,21 @@ export const openApiDocument = {
         responses: {
           '200': { description: 'Current user' },
           '401': { description: 'Unauthenticated' },
+        },
+      },
+      delete: {
+        summary:
+          'Permanently delete the current account, account-owned profile and recommendations, and linked feedback',
+        security: [{ sessionCookie: [] }],
+        requestBody: {
+          required: true,
+          content: {
+            'application/json': { schema: { $ref: '#/components/schemas/DeleteAccountInput' } },
+          },
+        },
+        responses: {
+          '204': { description: 'Account and linked data deleted' },
+          '401': { description: 'Unauthenticated or password confirmation failed' },
         },
       },
     },
@@ -282,6 +298,7 @@ export const openApiDocument = {
     schemas: {
       RegisterInput: schemaToJson(RegisterInputSchema),
       LoginInput: schemaToJson(LoginInputSchema),
+      DeleteAccountInput: schemaToJson(DeleteAccountInputSchema),
       ProfileInput: schemaToJson(ProfileInputSchema),
       StudentInput: schemaToJson(StudentInputSchema),
       DegreeFitInput: schemaToJson(DegreeFitInputSchema),

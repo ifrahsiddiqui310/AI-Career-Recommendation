@@ -114,7 +114,7 @@ export function createApp(repository: DataRepository = mongooseRepository): expr
       standardHeaders: 'draft-7',
       legacyHeaders: false,
     }),
-    intelligenceRouter(),
+    intelligenceRouter(repository),
   );
   app.use('/api/v1/admin', adminRouter(repository));
   app.get('/api/docs/openapi.json', (_request, response) => response.json(openApiDocument));

@@ -1,28 +1,61 @@
-import mongoose, { Schema, model } from "mongoose";
+import mongoose, { Schema, model } from 'mongoose';
 
 const options = { timestamps: false as const, versionKey: false as const };
 const provenance = {
   sourceUrl: { type: String, required: true },
   verifiedAt: { type: String, required: true },
-  dataConfidence: { type: String, enum: ["verified", "partial", "needs_review"], required: true },
+  dataConfidence: { type: String, enum: ['verified', 'partial', 'needs_review'], required: true },
 };
 
 const universitySchema = new Schema(
-  { slug: { type: String, unique: true, required: true }, name: { type: String, required: true }, siteUrl: { type: String, required: true }, ...provenance },
-  { ...options, collection: "universities" },
+  {
+    slug: { type: String, unique: true, required: true },
+    name: { type: String, required: true },
+    siteUrl: { type: String, required: true },
+    ...provenance,
+  },
+  { ...options, collection: 'universities' },
 );
 const departmentSchema = new Schema(
-  { university: { type: String, required: true }, slug: { type: String, required: true }, name: { type: String, required: true }, faculty: { type: String, required: true }, siteUrl: { type: String, required: true }, sourceUrl: { type: String, required: true }, verifiedAt: { type: String, required: true }, dataConfidence: { type: String, required: true } },
-  { ...options, collection: "departments" },
+  {
+    university: { type: String, required: true },
+    slug: { type: String, required: true },
+    name: { type: String, required: true },
+    faculty: { type: String, required: true },
+    siteUrl: { type: String, required: true },
+    sourceUrl: { type: String, required: true },
+    verifiedAt: { type: String, required: true },
+    dataConfidence: { type: String, required: true },
+  },
+  { ...options, collection: 'departments' },
 );
 departmentSchema.index({ university: 1, slug: 1 }, { unique: true });
 const courseSchema = new Schema(
-  { slug: { type: String, unique: true, required: true }, title: { type: String, required: true }, kind: { type: String, required: true }, defaultCreditHours: { type: Number }, sourceUrl: { type: String, required: true }, verifiedAt: { type: String, required: true }, dataConfidence: { type: String, required: true } },
-  { ...options, collection: "courses" },
+  {
+    slug: { type: String, unique: true, required: true },
+    title: { type: String, required: true },
+    kind: { type: String, required: true },
+    defaultCreditHours: { type: Number },
+    sourceUrl: { type: String, required: true },
+    verifiedAt: { type: String, required: true },
+    dataConfidence: { type: String, required: true },
+  },
+  { ...options, collection: 'courses' },
 );
 const courseSkillSchema = new Schema(
-  { courseId: { type: String, required: true }, skillId: { type: String, required: true }, contribution: { type: Number, min: 0, max: 1, required: true }, rationale: { type: String, required: true }, reviewStatus: { type: String, enum: ["draft", "reviewed"], required: true }, reviewedBy: { type: String }, reviewedAt: { type: String }, sourceUrl: { type: String, required: true }, verifiedAt: { type: String, required: true }, dataConfidence: { type: String, required: true } },
-  { ...options, collection: "courseSkills" },
+  {
+    courseId: { type: String, required: true },
+    skillId: { type: String, required: true },
+    contribution: { type: Number, min: 0, max: 1, required: true },
+    rationale: { type: String, required: true },
+    reviewStatus: { type: String, enum: ['draft', 'reviewed'], required: true },
+    reviewedBy: { type: String },
+    reviewedAt: { type: String },
+    sourceUrl: { type: String, required: true },
+    verifiedAt: { type: String, required: true },
+    dataConfidence: { type: String, required: true },
+  },
+  { ...options, collection: 'courseSkills' },
 );
 courseSkillSchema.index({ courseId: 1, skillId: 1 }, { unique: true });
 
@@ -33,7 +66,7 @@ const programSchema = new Schema(
     department: { type: Schema.Types.Mixed, required: true },
     name: { type: String, required: true },
     shortName: { type: String, required: true },
-    level: { type: String, enum: ["BS", "ADP", "BET"], required: true },
+    level: { type: String, enum: ['BS', 'ADP', 'BET'], required: true },
     durationSemesters: { type: Number, required: true },
     totalCreditHours: { type: Number, default: null },
     admissionNote: { type: String },
@@ -43,7 +76,7 @@ const programSchema = new Schema(
     electivePools: { type: [Schema.Types.Mixed], default: [] },
     ...provenance,
   },
-  { ...options, collection: "programs" },
+  { ...options, collection: 'programs' },
 );
 
 const skillSchema = new Schema(
@@ -53,10 +86,10 @@ const skillSchema = new Schema(
     category: { type: String, required: true },
     description: { type: String, required: true },
     rubric: { type: Schema.Types.Mixed, required: true },
-    reviewStatus: { type: String, enum: ["draft", "reviewed"], default: "draft" },
+    reviewStatus: { type: String, enum: ['draft', 'reviewed'], default: 'draft' },
     ...provenance,
   },
-  { ...options, collection: "skills" },
+  { ...options, collection: 'skills' },
 );
 
 const careerSchema = new Schema(
@@ -71,11 +104,11 @@ const careerSchema = new Schema(
     resources: { type: [Schema.Types.Mixed], default: [] },
     evidenceNotes: { type: [Schema.Types.Mixed], default: [] },
     evidenceNotesTodo: { type: Boolean, default: true },
-    conditionalBonus: { type: String, enum: ["highest_domain_skill"] },
-    reviewStatus: { type: String, enum: ["draft", "reviewed"], required: true },
+    conditionalBonus: { type: String, enum: ['highest_domain_skill'] },
+    reviewStatus: { type: String, enum: ['draft', 'reviewed'], required: true },
     ...provenance,
   },
-  { ...options, collection: "careers" },
+  { ...options, collection: 'careers' },
 );
 
 const userSchema = new Schema(
@@ -83,10 +116,10 @@ const userSchema = new Schema(
     email: { type: String, unique: true, index: true, lowercase: true, required: true },
     passwordHash: { type: String, required: true, select: false },
     name: { type: String, required: true },
-    role: { type: String, enum: ["student", "admin"], default: "student", required: true },
+    role: { type: String, enum: ['student', 'admin'], default: 'student', required: true },
     createdAt: { type: Date, default: Date.now },
   },
-  { ...options, collection: "users" },
+  { ...options, collection: 'users' },
 );
 
 const profileSchema = new Schema(
@@ -101,11 +134,12 @@ const profileSchema = new Schema(
     interests: { type: [String], default: [] },
     updatedAt: { type: Date, default: Date.now },
   },
-  { ...options, collection: "profiles" },
+  { ...options, collection: 'profiles' },
 );
 
 const recommendationSchema = new Schema(
   {
+    userId: { type: String, index: true, sparse: true },
     profileSnapshot: { type: Schema.Types.Mixed, required: true },
     engineVersion: { type: String, required: true },
     dataVersion: { type: String, required: true },
@@ -113,7 +147,7 @@ const recommendationSchema = new Schema(
     createdAt: { type: Date, default: Date.now },
     expiresAt: { type: Date, required: true, index: { expires: 0 } },
   },
-  { ...options, collection: "recommendations" },
+  { ...options, collection: 'recommendations' },
 );
 
 const feedbackSchema = new Schema(
@@ -125,7 +159,7 @@ const feedbackSchema = new Schema(
     comment: { type: String },
     createdAt: { type: Date, default: Date.now },
   },
-  { ...options, collection: "feedback" },
+  { ...options, collection: 'feedback' },
 );
 
 const auditLogSchema = new Schema(
@@ -137,7 +171,7 @@ const auditLogSchema = new Schema(
     after: { type: Schema.Types.Mixed, default: null },
     createdAt: { type: Date, default: Date.now, index: true },
   },
-  { ...options, collection: "auditLogs" },
+  { ...options, collection: 'auditLogs' },
 );
 
 const explanationCacheSchema = new Schema(
@@ -146,7 +180,7 @@ const explanationCacheSchema = new Schema(
     value: { type: Schema.Types.Mixed, required: true },
     expiresAt: { type: Date, required: true, index: { expires: 0 } },
   },
-  { ...options, collection: "explanationCache" },
+  { ...options, collection: 'explanationCache' },
 );
 
 const programCourseSchema = new Schema(
@@ -160,24 +194,24 @@ const programCourseSchema = new Schema(
     needsReview: { type: Boolean, default: false },
     sourceUrl: { type: String, required: true },
     verifiedAt: { type: String, required: true },
-    dataConfidence: { type: String, enum: ["verified", "partial", "needs_review"], required: true },
+    dataConfidence: { type: String, enum: ['verified', 'partial', 'needs_review'], required: true },
   },
-  { ...options, collection: "programCourses" },
+  { ...options, collection: 'programCourses' },
 );
 programCourseSchema.index({ programId: 1, semester: 1 });
 
-export const ProgramModel = model("Program", programSchema);
-export const UniversityModel = model("University", universitySchema);
-export const DepartmentModel = model("Department", departmentSchema);
-export const CourseModel = model("Course", courseSchema);
-export const CourseSkillModel = model("CourseSkill", courseSkillSchema);
-export const SkillModel = model("Skill", skillSchema);
-export const CareerModel = model("Career", careerSchema);
-export const UserModel = model("User", userSchema);
-export const ProfileModel = model("Profile", profileSchema);
-export const RecommendationModel = model("Recommendation", recommendationSchema);
-export const FeedbackModel = model("Feedback", feedbackSchema);
-export const AuditLogModel = model("AuditLog", auditLogSchema);
-export const ExplanationCacheModel = model("ExplanationCache", explanationCacheSchema);
-export const ProgramCourseModel = model("ProgramCourse", programCourseSchema);
+export const ProgramModel = model('Program', programSchema);
+export const UniversityModel = model('University', universitySchema);
+export const DepartmentModel = model('Department', departmentSchema);
+export const CourseModel = model('Course', courseSchema);
+export const CourseSkillModel = model('CourseSkill', courseSkillSchema);
+export const SkillModel = model('Skill', skillSchema);
+export const CareerModel = model('Career', careerSchema);
+export const UserModel = model('User', userSchema);
+export const ProfileModel = model('Profile', profileSchema);
+export const RecommendationModel = model('Recommendation', recommendationSchema);
+export const FeedbackModel = model('Feedback', feedbackSchema);
+export const AuditLogModel = model('AuditLog', auditLogSchema);
+export const ExplanationCacheModel = model('ExplanationCache', explanationCacheSchema);
+export const ProgramCourseModel = model('ProgramCourse', programCourseSchema);
 export const isDatabaseReady = (): boolean => mongoose.connection.readyState === 1;

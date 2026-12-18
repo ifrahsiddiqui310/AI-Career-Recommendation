@@ -11,13 +11,16 @@
 - Added route-level lazy loading and an accessible page-loading status. A Vite-manifest check in CI measures and enforces the 180 KiB gzipped JavaScript budget for the landing route; the measured total is 133.99 KiB.
 - Corrected ESLint's global ignores so generated `dist` output is not linted.
 - Clarified that the web and API should use same-site sibling subdomains, or a tested same-origin proxy, for `SameSite=Lax` session cookies.
-- Updated the deployment checklist to call out the still-unimplemented account-deletion behavior.
+- Added password-confirmed account deletion that removes account-owned profiles, recommendation snapshots, linked feedback, admin audit records, and the current browser's anonymous profile. New recommendations created in an authenticated session are account-owned and inaccessible from other sessions.
+- Added profile-page sign-up, sign-in, and self-service account deletion controls.
+- Documented that pre-existing anonymous recommendation snapshots remain bearer-ID controlled and expire within 30 days; account deletion cannot retroactively associate or delete them. The current-device intake draft remains local browser data and is not server-side account data.
+- Updated the deployment checklist with the account-erasure contract and target-environment verification steps.
 
 ## Validation completed
 
 - ESLint passed.
 - TypeScript checks passed independently for shared, engine, API, and web workspaces. The root Turbo command could not spawn its child process in this Windows environment.
-- API tests passed: 18 tests. Engine tests passed: 20 tests. Root data/seeder tests passed: 6 tests.
+- API tests passed: 20 tests, including account ownership and deletion cases. Engine tests passed: 20 tests. Root data/seeder tests passed: 6 tests.
 - Data validation passed: 63 skills, 40 course mappings, 20 careers, 12 programs, and 48 non-official course ideas.
 - API production compilation passed.
 - Dependency audit reported zero vulnerabilities, including the production-only audit.
@@ -36,6 +39,6 @@
 
 - The owner must configure Atlas, Render environment values, the rotated NVIDIA key (if enabling AI), initial administrator access, backups, monitoring, and recovery procedures. Never paste production secrets into source files or chat.
 - The data still contains roadmap gaps and draft/unreviewed mappings and career evidence. Faculty or senior-student review and student evaluation have not occurred; the human-ranking fixture has no entries.
-- Account deletion is not implemented. Recommendation snapshots are not account-owned, so deletion semantics need to be decided before promising complete account erasure.
+- Account deletion and ownership semantics are implemented in the API and profile page, but the cascade still needs a hosted Atlas smoke test.
 - Confirm cookie behavior on the chosen production domains, pass the enforced landing-route bundle budget, measure Lighthouse/API performance, and run production browser/accessibility smoke tests before public release.
 - Deployment acceptance remains open until the external setup and release checks above are complete.
